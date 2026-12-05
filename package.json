@@ -34,21 +34,21 @@
     "audit": "npm run audit:content && npm run build && npm run audit:html && npm run audit:links"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "3.7.6",
-    "astro": "^7.4.13",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "3.7.7",
+    "astro": "^7.4.14",
     "entities": "^9.0.0",
     "minisearch": "^7.2.0",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "@types/node": "^22.20.6",
+    "@types/node": "^22.20.7",
     "@types/yargs": "^17.0.35",
     "axios": "^1.21.1",
     "dotenv": "^18.0.10",
-    "html-validate": "^11.22.1",
+    "html-validate": "^11.24.0",
     "node-html-parser": "^9.0.7",
-    "oxlint": "^1.95.0",
+    "oxlint": "^1.96.0",
     "rehype-parse": "^9.0.1",
     "rehype-remark": "^10.0.1",
     "rehype-stringify": "^10.0.1",
