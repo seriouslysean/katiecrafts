@@ -72,7 +72,9 @@ const panelId = 'site-search-panel';
           },
         });
         index.addAll(documents);
-      })();
+      })().finally(() => {
+        loading = undefined; // after a failed load, the next key press tries again
+      });
       return loading;
     }
 

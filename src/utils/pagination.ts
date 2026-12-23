@@ -24,5 +24,6 @@ export function formatPublishedDate(isoDate: string, locale = 'en-US') {
     year: 'numeric',
     month: 'long',
     day: 'numeric',
+    timeZone: 'UTC',
   });
 }
