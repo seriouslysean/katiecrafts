@@ -62,7 +62,7 @@ const panelId = 'site-search-panel';
           fetch('/search-index.json'),
         ]);
         const documents = (await response.json()) as Doc[];
-        index = new MiniSearch<Doc>({
+        const loaded = new MiniSearch<Doc>({
           fields: ['title', 'excerpt', 'categories', 'tags'],
           storeFields: ['id', 'title'],
           searchOptions: {
@@ -71,8 +71,11 @@ const panelId = 'site-search-panel';
             boost: { title: 2, tags: 1.2 },
           },
         });
-        index.addAll(documents);
-      })();
+        loaded.addAll(documents);
+        index = loaded;
+      })().finally(() => {
+        loading = undefined; // after a failed load, the next key press tries again
+      });
       return loading;
     }
 

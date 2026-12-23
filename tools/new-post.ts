@@ -31,7 +31,7 @@ if (!slug) {
   process.exit(1);
 }
 
-const today = new Date().toISOString().slice(0, 10);
+const today = new Date().toLocaleDateString('en-CA'); // YYYY-MM-DD, in the author's own time zone
 const targetDir = path.join(process.cwd(), 'src', 'content', 'blog', slug);
 const targetFile = path.join(targetDir, 'index.md');
 

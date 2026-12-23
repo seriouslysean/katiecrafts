@@ -7,6 +7,7 @@ import Paginator from '~components/Paginator.astro';
 import {
   getTagSummaries,
   getPostsByTag,
+  shareImage,
   type BlogEntry,
 } from '~utils/taxonomy';
 import { paginatePosts, POSTS_PER_PAGE } from '~utils/pagination';
@@ -54,7 +55,6 @@ const title = `Posts tagged ${name} – Page ${pageNumber} | Katie Crafts`;
 const description = `Posts tagged ${name} on Katie Crafts (page ${pageNumber}).`;
 const countLabel = `${totalCount} ${totalCount === 1 ? 'post' : 'posts'}`;
 const leadPost = posts[0];
-const leadTitle = leadPost?.data.title;
 const makeHref = (page: number) => (page === 1 ? `/tag/${slug}/` : `/tag/${slug}/page/${page}/`);
 ---
 
@@ -62,7 +62,7 @@ const makeHref = (page: number) => (page === 1 ? `/tag/${slug}/` : `/tag/${slug}
   title={title}
   description={description}
   canonical={canonicalPath}
-  imageAlt={leadTitle}
+  {...shareImage(leadPost)}
 >
   <SectionHero
     title={name}
