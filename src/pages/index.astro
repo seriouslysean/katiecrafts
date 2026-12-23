@@ -2,21 +2,20 @@
 import { getCollection } from 'astro:content';
 import Layout from '~layouts/Layout.astro';
 import PostCard from '~components/PostCard.astro';
-import { sortByPublishedDate, getCategorySummaries } from '~utils/taxonomy';
+import { shareImage, sortByPublishedDate, getCategorySummaries } from '~utils/taxonomy';
 import { HOME_POSTS_LIMIT } from '~utils/pagination';
 
 const posts = sortByPublishedDate(await getCollection('blog'));
 const featuredPosts = posts.slice(0, HOME_POSTS_LIMIT);
 const categories = getCategorySummaries(posts).slice(0, 6);
 const primaryFeatured = featuredPosts[0];
-const primaryTitle = primaryFeatured?.data.title;
 ---
 
 <Layout
   title="Katie Crafts | Handmade Inspiration, DIY Projects, and Creative Living"
   description="Explore Katie Crafts for handmade projects, recipes, and inspiration from Katie's creative world."
   canonical="/"
-  imageAlt={primaryTitle}
+  {...shareImage(primaryFeatured)}
 >
   <section class="listing">
     <h2 class="listing__title">Latest Posts</h2>

@@ -8,6 +8,18 @@ export interface TaxonomySummary {
   count: number;
 }
 
+/** The Layout props that make a post's featured image the picture shown when a page is shared. */
+export function shareImage(post?: BlogEntry) {
+  const featured = post?.data.featuredImage;
+  if (!featured) return {};
+  return {
+    image: featured.src.src,
+    imageAlt: featured.alt ?? post.data.title,
+    imageWidth: featured.src.width,
+    imageHeight: featured.src.height,
+  };
+}
+
 type TaxonomyKey = 'categories' | 'tags';
 
 const publishedDateSorter = (a: BlogEntry, b: BlogEntry) =>

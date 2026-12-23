@@ -4,7 +4,7 @@ import { Image } from 'astro:assets';
 import Layout from '~layouts/Layout.astro';
 import PostNav from '~components/PostNav.astro';
 import ShareButtons from '~components/ShareButtons.astro';
-import { sortByPublishedDate, type BlogEntry } from '~utils/taxonomy';
+import { shareImage, sortByPublishedDate, type BlogEntry } from '~utils/taxonomy';
 import { formatPublishedDate } from '~utils/pagination';
 
 interface Props {
@@ -41,6 +41,7 @@ const shareUrl = Astro.site ? new URL(canonical, Astro.site).href : canonical;
   title={`${title} | Katie Crafts`}
   description={description}
   canonical={canonical}
+  {...shareImage(post)}
   isArticle
   publishedTime={publishedIso}
   modifiedTime={publishedIso}

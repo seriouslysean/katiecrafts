@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import Layout from '~layouts/Layout.astro';
 import PostCard from '~components/PostCard.astro';
 import Paginator from '~components/Paginator.astro';
-import { sortByPublishedDate, type BlogEntry } from '~utils/taxonomy';
+import { shareImage, sortByPublishedDate, type BlogEntry } from '~utils/taxonomy';
 import { paginatePosts, POSTS_PER_PAGE } from '~utils/pagination';
 
 interface Props {
@@ -34,7 +34,6 @@ export async function getStaticPaths() {
 const { pageNumber, posts, totalPages } = Astro.props as Props;
 const canonicalPath = `/blog/page/${pageNumber}/`;
 const leadPost = posts[0];
-const leadTitle = leadPost?.data.title;
 const makeHref = (page: number) => (page === 1 ? '/blog/' : `/blog/page/${page}/`);
 ---
 
@@ -42,7 +41,7 @@ const makeHref = (page: number) => (page === 1 ? '/blog/' : `/blog/page/${page}/
   title={`Blog - Page ${pageNumber} | Katie Crafts`}
   description={`Page ${pageNumber} of the Katie Crafts blog archives.`}
   canonical={canonicalPath}
-  imageAlt={leadTitle}
+  {...shareImage(leadPost)}
 >
   <section class="listing">
     <h1 class="listing__title">Blog Archives – Page {pageNumber}</h1>
