@@ -21,9 +21,6 @@
     "build": "astro build",
     "preview": "astro preview",
     "deploy": "npm run build && cp CNAME dist/CNAME",
-    "tool:import-wordpress": "tsx tools/import-wordpress.ts",
-    "tool:cleanup-posts": "tsx tools/cleanup-posts.ts",
-    "tool:export-posts": "tsx tools/export-posts.ts",
     "new-post": "tsx tools/new-post.ts",
     "lint": "oxlint . --ignore-path .oxlintignore",
     "lint:fix": "oxlint . --fix --ignore-path .oxlintignore",
@@ -37,26 +34,16 @@
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "3.7.8",
     "astro": "^7.5.2",
-    "entities": "^9.0.0",
     "minisearch": "^7.2.0",
     "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@types/node": "^22.20.8",
     "@types/yargs": "^17.0.35",
-    "axios": "^1.22.0",
-    "dotenv": "^18.0.10",
     "html-validate": "^11.29.0",
-    "node-html-parser": "^9.0.22",
     "oxlint": "^1.98.0",
-    "rehype-parse": "^9.0.1",
-    "rehype-remark": "^10.0.1",
-    "rehype-stringify": "^10.0.1",
-    "remark-gfm": "^4.0.1",
-    "remark-stringify": "^11.0.0",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2",
-    "unist-util-visit": "^5.2.0",
     "yargs": "^18.2.1"
   }
 }

@@ -25,17 +25,9 @@ Quality gates (also run in CI before deploy):
 - `npm run audit:links` — `lychee --offline` over built `dist/` (config in `lychee.toml`; install with `brew install lychee`, CI pins v0.24.2). Resolves every internal link and asset plus any absolute `katiecrafts.com` URL (remapped to `dist/`). No server and no network. External hosts are skipped — link rot on someone else's site can't block deploys. `404.html` is excluded: nothing links to it and its canonical points at `/404/`.
   - Fallback: if lychee is dropped, the linkinator audit (own `dist/` server, header and request timeouts off to avoid random 408s) is `git show b8b403b:tools/audit-links.ts` (seriouslysean/katiecrafts#38, #39); it needs `linkinator@^7.6.1` back in devDependencies.
 
-WordPress migration pipeline (one-shot tooling, retained for re-imports):
-- `npm run tool:import-wordpress` — fetches `/wp-json/wp/v2/posts?_embed` from `www.katiecrafts.com`, writes `data/posts/<slug>/{post.json,wordpress.json,images/}` and updates `data/import-manifest.json`. Flags: `--dry-run`, `--start-page=N`, `--max-pages=N`.
-- `npm run tool:cleanup-posts -- --all` (or `--slug <slug>`) — runs the post HTML through unified (rehype-parse → cleanup passes → rehype-remark → remark-gfm → remark-stringify) and writes the resulting Markdown back into `post.json`. Warns when the output still contains non-trivial raw HTML.
-- `npm run tool:export-posts` — emits `src/content/blog/<slug>/index.md` plus co-located images from `data/posts/`. Rewrites body image refs (markdown + raw `<img>`) to local filenames.
-
-`data/posts/` and `data/import-manifest.json` are gitignored — they are scratch state for the import pipeline. The published source of truth is `src/content/blog/`.
-
 One-shot content maintenance scripts (run by hand, kept for re-use):
 - `tools/fix-internal-link-prefix.ts` — walks every post, builds the slug allow-list from disk, and prefixes `/blog/` to any markdown link href that points at a bare-slug internal target. Idempotent.
 - `tools/fix-broken-links.ts` — explicit list of per-post URL rewrites (Wayback snapshots for dead external links, scheme repairs for malformed bare URLs, unlinks for dead local routes). Each `replace-url` op is href-aware so re-runs don't double-rewrite.
-- `tools/lib/scrub-wp-urls.ts` — shared library used by `cleanup-posts` and `export-posts` to strip/relativize legacy WordPress URLs from post bodies and frontmatter alt text. Markdown link hrefs and autolinks that point at our own host are rewritten to internal paths so client-side navigation works.
 
 ## Content model
 
@@ -77,14 +69,14 @@ Pages query the collection directly — there's no central `posts.ts` aggregator
 
 Defined in both `tsconfig.json` (for TS) and `astro.config.mjs` `vite.resolve.alias` (for runtime). Keep them in sync:
 
-`~` → `src`, `~components`/`~layouts`/`~utils`/`~styles` → `src/*`; `~data` → `data`; `~tools` → `tools`.
+`~` → `src`, `~components`/`~layouts`/`~utils`/`~styles` → `src/*`; `~tools` → `tools`.
 
 ## Principles
 
-- **Markdown is the authoring surface.** Post bodies are plain markdown; the WordPress HTML→MD conversion in `tools/cleanup-posts.ts` is one-way and authoritative.
+- **Markdown is the authoring surface.** Post bodies are plain markdown, edited in `src/content/blog/`.
 - **Metadata lives in the layout.** `Layout.astro` owns Open Graph / Twitter card / canonical / `article:*` meta and the RSS link tag. Pages pass data as props.
 - **Dynamic routes own their templates.** `[...slug].astro` *is* the post template — frontmatter carries data, not view config.
-- **Trust the closed data path.** The pipeline is WP → cleanup → export → render. Excerpts and other legacy HTML can be injected with `set:html` because the inputs are ours.
+- **Trust the closed data path.** Every input is a file in this repository. Excerpts and other legacy HTML can be injected with `set:html` because the inputs are ours.
 - **Elements own their spacing.** A `<section>` carries its own `margin-bottom`; rhythm is composed from each element's own rule, not from sibling selectors reaching across the document.
 - **Component styles scope themselves; only coordination is global.** Per-component CSS lives in Astro `<style>` blocks (auto-hashed). `src/styles/styles.css` carries only the primitives multiple components reference: `.main`, `.listing`, `.taxonomy-index`, `.hero`.
 - **Strict TypeScript, lint the whole tree.** `tsc --noEmit` against `astro/tsconfigs/strict`; oxlint over everything except `.astro/`.
