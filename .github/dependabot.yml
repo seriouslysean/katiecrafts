@@ -25,9 +25,9 @@ updates:
     groups:
       # A new linter version can report new problems. When this PR is red, read them.
       linters:
-        patterns: ["oxlint"]
+        patterns: ["oxlint", "html-validate"]
         update-types: [minor, patch]
       npm:
         patterns: ["*"]
-        exclude-patterns: ["oxlint"]
+        exclude-patterns: ["oxlint", "html-validate"]
         update-types: [minor, patch]
