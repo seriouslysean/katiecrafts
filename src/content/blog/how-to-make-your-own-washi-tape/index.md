@@ -31,15 +31,7 @@ tags:
 
 Project: How To Make Your Own Washi Tape.. . in 3 different ways!
 
-Did you
-
-[_read Monday’s post_](/blog/5-uses-for-washi-tape/ "5 Uses For: Washi Tape")
-
-about how completely awesome washi tape is? No? You should probably check it out now, so that you have ideas in your head on what you will use this tape for as you’re making it! My sister is visiting for the next week and a half, and she and I tried out
-
-**THREE**
-
-different ways to make it. They are all very similar, using similar materials, but the process differs slightly. Let’s take a look at each of them below!
+Did you [_read Monday’s post_](/blog/5-uses-for-washi-tape/ "5 Uses For: Washi Tape") about how completely awesome washi tape is? No? You should probably check it out now, so that you have ideas in your head on what you will use this tape for as you’re making it! My sister is visiting for the next week and a half, and she and I tried out **THREE** different ways to make it. They are all very similar, using similar materials, but the process differs slightly. Let’s take a look at each of them below!
 
 We had a lot of fun with this project! We decided to “battle it out” and see which way would be the winner in future washi tape creations. There were advantages and disadvantages to each. My tutorial is the first. Jessica’s is the second. The last one is one we came up with afterward. Hopefully you find one of these helpful! Now it’s time for Sister vs. Sister in the Great Washi Battle of ’14!
 
@@ -53,9 +45,7 @@ We had a lot of fun with this project! We decided to “battle it out” and see
 
 - Scissors
 
-- [Therm O Web iCraft Tape Sheets](http://amzn.to/1pFZ7YA "Therm O Web iCrafts Tape Sheets")
-
-  \*\*\*OR\*\*\* Double sided tape + Wax paper
+- [Therm O Web iCraft Tape Sheets](http://amzn.to/1pFZ7YA "Therm O Web iCrafts Tape Sheets") \*\*\*OR\*\*\* Double sided tape + Wax paper
 
 ## Tutorials:
 
@@ -73,11 +63,7 @@ The first steps, regardless of the tutorial you choose to follow, are the same. 
 
 ![How To Make Washi Tape](./photo-jun-26-8-16-35-pm.jpg)
 
-- Set aside and let dry
-
-  **completely**
-
-  before the next steps!
+- Set aside and let dry **completely** before the next steps!
 
 ![How To Make Washi Tape](./photo-jun-26-8-31-09-pm.jpg)
 
@@ -87,23 +73,11 @@ Now we branch off to our different tutorials. First up is mine!
 
 - Start with completely dried and decorated tissue paper (see above).
 
-- Peel backing off one sheet of
-
-  [Therm O Web iCraft Tape Sheets](http://amzn.to/1pFZ7YA "Therm O Web iCrafts Tape Sheets")
-
-  .
+- Peel backing off one sheet of [Therm O Web iCraft Tape Sheets](http://amzn.to/1pFZ7YA "Therm O Web iCrafts Tape Sheets").
 
 ![How To Make Washi Tape](./img-4116.jpg)
 
-- Place your
-
-  **dry**
-
-  decorated tissue
-
-  **paper right side up**
-
-  (with inked side facing you) directly on the large sticky adhesive sheet.
+- Place your **dry** decorated tissue **paper right side up** (with inked side facing you) directly on the large sticky adhesive sheet.
 
 - Press down with your fingertips. If wrinkles are created, go with it! The imperfections make it so much better.
 
@@ -139,11 +113,7 @@ Now for Jessica’s take! (Which I helped with because it was more time consumin
 
 - When your tape is all done, you need to make the paper strips to go on top of them. Use your scissors and cut up the tissue paper in to the size strips that you want.
 
-- Begin to lay each strip on top of the tape
-
-  **right side facing up**
-
-  carefully, pressing down with your fingertips. Again, don’t worry about wrinkles!
+- Begin to lay each strip on top of the tape **right side facing up** carefully, pressing down with your fingertips. Again, don’t worry about wrinkles!
 
 ![How To Make Washi Tape](./img-4113.jpg)
 
@@ -181,11 +151,7 @@ Now for the spin-off!
 
 ![How To Make Washi Tape](./img-4118.jpg)
 
-- With
-
-  **right side facing down**
-
-  (ink not facing you), begin to put strips of double sided tape directly on the ‘back’ of your tissue paper.
+- With **right side facing down** (ink not facing you), begin to put strips of double sided tape directly on the ‘back’ of your tissue paper.
 
 - When finished, place a sheet of wax paper as your backing across the whole of the tissue paper. Press firmly.
 

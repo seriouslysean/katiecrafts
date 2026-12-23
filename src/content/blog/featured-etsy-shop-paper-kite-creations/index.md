@@ -27,19 +27,7 @@ tags:
     name: "statement necklace"
 ---
 
-I’m back with Wednesday featured artists! Today you can meet
-
-_Shalane_
-
-from
-
-[**Paper Kite Creations on Etsy**](https://www.etsy.com/shop/PaperKiteCreations "Paper Kite Creations on Etsy")
-
-! She makes the most beautiful (and completely unique) jewelry! Seriously, how crazy gorgeous is that
-
-[**necklace above**](https://www.etsy.com/listing/152673785/intricate-beaded-circle-feature-bib?ref=shop_home_active_5 "Beaded Circle Bib Necklace on Paper Kite Creations")
-
-?! Check out our interview below and see how you can get free shipping in her shop just for being a Katie Crafts reader!
+I’m back with Wednesday featured artists! Today you can meet _Shalane_ from [**Paper Kite Creations on Etsy**](https://www.etsy.com/shop/PaperKiteCreations "Paper Kite Creations on Etsy")! She makes the most beautiful (and completely unique) jewelry! Seriously, how crazy gorgeous is that [**necklace above**](https://www.etsy.com/listing/152673785/intricate-beaded-circle-feature-bib?ref=shop_home_active_5 "Beaded Circle Bib Necklace on Paper Kite Creations")?! Check out our interview below and see how you can get free shipping in her shop just for being a Katie Crafts reader!
 
 ## Tell us a little about yourself…
 
@@ -73,52 +61,12 @@ _Take it one step at a time. It’s not going to happen overnight and unless you
 
 [![Featured Etsy Shop: Paper Kite Creations](./icm-fullxfull-41023705-6y3ti1hep5gc48ck0cg4.jpg)](https://www.etsy.com/listing/129976222/purple-coral-and-black-teardrop-beaded?ref=shop_home_active_20)
 
-If you’d like to learn more about
-
-**Shalane**
-
-and
-
-[**Paper Kite Creations**](http://www.paperkitecreations.com/ "Paper Kite Creations")
-
-, you should definitely follow her social media accounts!
+If you’d like to learn more about **Shalane** and [**Paper Kite Creations**](http://www.paperkitecreations.com/ "Paper Kite Creations"), you should definitely follow her social media accounts!
 
 [](http://paperkitecreations.blogspot.co.nz/ "Paper Kite Creations Blog")
 
-[**Blog**](http://paperkitecreations.blogspot.co.nz/ "Paper Kite Creations Blog")
+[**Blog**](http://paperkitecreations.blogspot.co.nz/ "Paper Kite Creations Blog") ♥︎ [**Facebook**](http://www.facebook.com/PaperKiteCreations "Paper Kite Creations on Facebook") ♥︎ [**Pinterest**](http://www.pinterest.com/PaperKiteCreate "Paper Kite Creations on Pinterest") ♥︎ [**Twitter**](https://twitter.com/paperkitecreate "Paper Kite Creations on Twitter")
 
-♥︎
-
-[**Facebook**](http://www.facebook.com/PaperKiteCreations "Paper Kite Creations on Facebook")
-
-♥︎
-
-[**Pinterest**](http://www.pinterest.com/PaperKiteCreate "Paper Kite Creations on Pinterest")
-
-♥︎
-
-[**Twitter**](https://twitter.com/paperkitecreate "Paper Kite Creations on Twitter")
-
-Totally adore something in
-
-[**Paper Kite Creation’s shop**](https://www.etsy.com/shop/PaperKiteCreations?ref=l2-shopheader-name "Paper Kite Creations on Etsy")
-
-? Of course you do! Here is your chance to get
-
-_FREE SHIPPING on all orders over $50_
-
-! Just enter the exclusive to
-
-**Katie Crafts**
-
-coupon code
-
-**FR33SH1PP1NG**
-
-upon checkout. Offer expires
-
-_September 30, 2014_
-
-!
+Totally adore something in [**Paper Kite Creation’s shop**](https://www.etsy.com/shop/PaperKiteCreations?ref=l2-shopheader-name "Paper Kite Creations on Etsy")? Of course you do! Here is your chance to get _FREE SHIPPING on all orders over $50_! Just enter the exclusive to **Katie Crafts** coupon code **FR33SH1PP1NG** upon checkout. Offer expires _September 30, 2014_!
 
 Which piece of Shalane’s is your favorite? Tell us in the comments!

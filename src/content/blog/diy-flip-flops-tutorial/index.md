@@ -47,15 +47,7 @@ Summer may already be halfway over (Ugh! Where did the time go?!) but that doesn
 
 I don’t know about you, but I am a flip flop snob. Sadly, the cheap Old Navy ones that come in every color of the rainbow have that hard plastic thong that I cannot STAND having between my toes. I always always end up with cuts or blisters from them. I can only handle soft fabric between them! When I learned how to make my own flip flops as part of my wedding DIY’s (all the bridesmaids had green high heels to wear for the wedding that I knew would hurt their feet, so I provided everyone with homemade matching flippies for dancing later on!), I was pretty stoked. Flip flops I could ACTUALLY wear that were ACTUALLY cute!? I’m in!
 
-When pedicure season rolled around again this year, I was really excited to make a few new pairs to go with my new outfits. You’ll even recognize the materials! I made a pair to match one of my
-
-[circle skirts](/blog/diy-circle-skirt-tutorial/ "DIY Circle Skirt Tutorial")
-
-and a pair that matches my new favorite
-
-[hair bow](/blog/how-to-sew-a-hair-bow/ "How To Sew A Hair Bow")
-
-!
+When pedicure season rolled around again this year, I was really excited to make a few new pairs to go with my new outfits. You’ll even recognize the materials! I made a pair to match one of my [circle skirts](/blog/diy-circle-skirt-tutorial/ "DIY Circle Skirt Tutorial") and a pair that matches my new favorite [hair bow](/blog/how-to-sew-a-hair-bow/ "How To Sew A Hair Bow")!
 
 I’ll show you two slightly different ways to make them, but since they are SO similar, I’ll explain them side by side rather than two separate tutorials. Here we go!
 
@@ -77,23 +69,7 @@ I’ll show you two slightly different ways to make them, but since they are SO 
 
 ![DIY Flip Flop Tutorial by](./img-4623.jpg)
 
-- For the look on the
-
-  _**left**_
-
-  with no additional middle loop, you’ll need only
-
-  _two long strips per shoe_
-
-  . For the look on the
-
-  _**right**_
-
-  with the additional loop between the toes, you’ll need
-
-  _one extra long strip and one short strip per shoe_
-
-  .
+- For the look on the _**left**_ with no additional middle loop, you’ll need only _two long strips per shoe_. For the look on the _**right**_ with the additional loop between the toes, you’ll need _one extra long strip and one short strip per shoe_.
 
 ![DIY Flip Flops Tutorial by](./img-4636.jpg)
 
@@ -133,11 +109,7 @@ I’ll show you two slightly different ways to make them, but since they are SO 
 
 ![DIY Flip Flops Tutorial by](./img-4642.jpg)
 
-- If you
-
-  **are not**
-
-  making a middle loop sandal, simply take one end of each of your long tubes (seams facing downwards so they aren’t visible) and stick them both through the top hole of the flip flop. Knot twice.
+- If you **are not** making a middle loop sandal, simply take one end of each of your long tubes (seams facing downwards so they aren’t visible) and stick them both through the top hole of the flip flop. Knot twice.
 
 - Take each of the other ends separately and stick them through the left and right holes, knotting twice. Use some hot glue to hold in place underneath the bottom, if you like (I did on some pairs and did not on others, and never had a problem either way!) Cut off excess fabric.
 
@@ -145,11 +117,7 @@ I’ll show you two slightly different ways to make them, but since they are SO 
 
 ![DIY Flip Flop Tutorial by](./img-4646.jpg)
 
--. .. Unless you
-
-  **want**
-
-  a middle loop. If you do, simply pull each of the ends of the extra long tube through the two bottom holes, seams down, and knot ONE of them (above).
+-. .. Unless you **want** a middle loop. If you do, simply pull each of the ends of the extra long tube through the two bottom holes, seams down, and knot ONE of them (above).
 
 - With your short tube, make a loop around the extra long tube to act as the thong between the toes (again, with seams facing inwards so they are not visible) and stick it through the top hole. Pull through as much as you like (think of how big it is on your favorite pair of flip flops now and go from there) and knot it twice.
 
@@ -181,11 +149,7 @@ Wear your new customized flip flops to the beach, out shopping, or let your cat 
 
 Cute rosette detail!
 
-- Use my
-
-  [fabric rosette flower tutorial](/blog/diy-shabby-chic-rosettes/ "DIY Shabby Chic Rosettes")
-
-  to make pretty fabric flowers to decorate the tops of the flip flops (pictured on the green wedding ones!) Just use a couple stitches or some glue to keep them in place!
+- Use my [fabric rosette flower tutorial](/blog/diy-shabby-chic-rosettes/ "DIY Shabby Chic Rosettes") to make pretty fabric flowers to decorate the tops of the flip flops (pictured on the green wedding ones!) Just use a couple stitches or some glue to keep them in place!
 
 - Ditch the sewing all together and try this out by simply ironing the ends in! With fabric laying right side down, fold both ends (lengthwise) towards the center and iron flat. Pretend that is your “seam” as you pull through and knot. There is more chance of fraying or of the bottoms moving around and showing but it still isn’t super likely. My green pairs were done this way, no sewing involved!
 

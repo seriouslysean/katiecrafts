@@ -35,13 +35,7 @@ tags:
 
 Project: DIY Turban Headband Tutorial
 
-**\&#xA;**
-
-I love the look of turban headbands, but usually they are either WAY too large (Hello! I don’t want 100% of my hair covered or else I’d wear a hat!) OR they are WAY too expensive (Oh
-
-[Anthropologie,](http://www.anthropologie.com/anthro/product/accessories-hair/31369572.jsp?cm_sp=Grid-_-31369572-_-Regular_7 "Anthropologie")
-
-you do it to me every time! $38 for one headband?! I just can’t.) I started searching and found many a tutorial on making your own. Some were great and some were, well, really hard to follow. I took pieces of several different tutorials and came up with my own, for a skinnier version of a turban headband! It isn’t perfect, but I really like how it turned out. Maybe you will too!
+I love the look of turban headbands, but usually they are either WAY too large (Hello! I don’t want 100% of my hair covered or else I’d wear a hat!) OR they are WAY too expensive (Oh [Anthropologie,](http://www.anthropologie.com/anthro/product/accessories-hair/31369572.jsp?cm_sp=Grid-_-31369572-_-Regular_7 "Anthropologie") you do it to me every time! $38 for one headband?! I just can’t.) I started searching and found many a tutorial on making your own. Some were great and some were, well, really hard to follow. I took pieces of several different tutorials and came up with my own, for a skinnier version of a turban headband! It isn’t perfect, but I really like how it turned out. Maybe you will too!
 
 The best part about this tutorial is you don’t HAVE to own a sewing machine to complete it! Sure, it makes it go much faster, but you can absolutely do it with a needle, thread, and your own two hands! I used a sewing machine, because I have one- so why not?
 
@@ -59,15 +53,7 @@ I made FOUR different versions of this headband before figuring out the below tu
 
 - Scissors, pins, needle, matching thread, sewing machine (optional), safety pin, pencil or chalk, soft measuring tape
 
-\*You absolutely won’t use a whole yard of fabric for this project. HOWEVER,
-
-_every_
-
-tutorial I found for this type of headband gave me exactly how much fabric to use based on
-
-_their_
-
-head measurement. Since my head may be bigger than one reader and smaller than another, I am going to make sure you have enough fabric right from the get go and tell you to have one yard ready.
+\*You absolutely won’t use a whole yard of fabric for this project. HOWEVER, _every_ tutorial I found for this type of headband gave me exactly how much fabric to use based on _their_ head measurement. Since my head may be bigger than one reader and smaller than another, I am going to make sure you have enough fabric right from the get go and tell you to have one yard ready.
 
 Here were the exact measurements I used, as shown below. Use the steps below to find out yours!
 
@@ -85,55 +71,23 @@ Elastic = 4″; Elastic covering tube = 6″ (when folded in half, will be 1.5�
 
 ![DIY Turban Headband Tutorial by](./img-3076.jpg)
 
-- Measure from the top of your head wherever you want your headband to lay, all the way around to the bottom of your hairline. Wrap the tape measure around your head in the same spot you’d wear the headband itself for the most accurate measurement. Jot your number down. I never thought I had a large head (my hat size is only medium), but I guess I must, since this number for me was
+- Measure from the top of your head wherever you want your headband to lay, all the way around to the bottom of your hairline. Wrap the tape measure around your head in the same spot you’d wear the headband itself for the most accurate measurement. Jot your number down. I never thought I had a large head (my hat size is only medium), but I guess I must, since this number for me was **23″**.
 
-  **23″**
+- For a second measurement, measure from the back of one ear, up across the top of your head where you want your headband to lay, and down to the back of the other ear. Jot that number down. Mine was **16″**.
 
-  .
+- Add an extra four inches to that last number and you have how long your strips should be. (‘Why four inches?,’ you ask? Between the amount of overlap on each side that will occur later, this gives you about an inch and a half extra of fabric to extend past your ears to the nape of your neck. This means the thick fabric part will be able to successfully cover your ears before the thin elastic part begins!) My end number was **20″**.
 
-- For a second measurement, measure from the back of one ear, up across the top of your head where you want your headband to lay, and down to the back of the other ear. Jot that number down. Mine was
+- **Cut** two strips 5 inches in width (this is because I wanted a skinnier style, but feel free to make it wider if you like that more!), and however many inches in length you just figured out (so my **two strips were 20″ by 5″ each**).
 
-  **16″**
+- Next, assume you will lose about an inch in seam allowances, folding and overlapping. This means at the end of the project, your strips will only be (speaking from my number, you’ll have to calculate yours!) **19″** each. Subtract the length of your (19″) strip from your very first initial head measurement (23″). This gives you a 4 inch difference- that means you’ll need at least **4 inches of elastic** to make the ends meet! If you cut more elastic, that’s okay. But remember, you want the elastic to be a little tight or it won’t be snug on your head!
 
-  .
+- **Cut** your 4″ (or whatever your elastic amount is!) strip of elastic. I used Fold Over Elastic because that’s what I had on hand. You can use any durable elastic you happen to have!
 
-- Add an extra four inches to that last number and you have how long your strips should be. (‘Why four inches?,’ you ask? Between the amount of overlap on each side that will occur later, this gives you about an inch and a half extra of fabric to extend past your ears to the nape of your neck. This means the thick fabric part will be able to successfully cover your ears before the thin elastic part begins!) My end number was
-
-  **20″**
-
-  .
-
-- **Cut**
-
-  two strips 5 inches in width (this is because I wanted a skinnier style, but feel free to make it wider if you like that more!), and however many inches in length you just figured out (so my
-
-  **two strips were 20″ by 5″ each**
-
-  ).
-
-- Next, assume you will lose about an inch in seam allowances, folding and overlapping. This means at the end of the project, your strips will only be (speaking from my number, you’ll have to calculate yours!)
-
-  **19″**
-
-  each. Subtract the length of your (19″) strip from your very first initial head measurement (23″). This gives you a 4 inch difference- that means you’ll need at least
-
-  **4 inches of elastic**
-
-  to make the ends meet! If you cut more elastic, that’s okay. But remember, you want the elastic to be a little tight or it won’t be snug on your head!
-
-- **Cut**
-
-  your 4″ (or whatever your elastic amount is!) strip of elastic. I used Fold Over Elastic because that’s what I had on hand. You can use any durable elastic you happen to have!
-
-- You’ll want a little “scrunch” to the elastic covering tube portion, so when the elastic is stretched out, the fabric has room to stretch as well. Since you’ll also lose about an inch of the elastic covering tube, you just need to add two inches (or even three!) to the length. 4″ (my elastic size) + 2″ =
-
-  **6″**
+- You’ll want a little “scrunch” to the elastic covering tube portion, so when the elastic is stretched out, the fabric has room to stretch as well. Since you’ll also lose about an inch of the elastic covering tube, you just need to add two inches (or even three!) to the length. 4″ (my elastic size) + 2″ = **6″**
 
 ![DIY Turban Headband Tutorial by](./turban-headband-2.jpg)
 
-- **Cut one 6″ long x 2″ wide strip**
-
-  . (2″ wide perfectly covered my elastic when folded in half lengthwise. If you have wider elastic, you’ll need to be sure it gets covered!)
+- **Cut one 6″ long x 2″ wide strip**. (2″ wide perfectly covered my elastic when folded in half lengthwise. If you have wider elastic, you’ll need to be sure it gets covered!)
 
 ![DIY Turban Headband Tutorial by](./turban-headband-1.jpg)
 
@@ -147,11 +101,7 @@ Yay! All your measurements are done! It sure looks like a whole lot of work abov
 
 - If your material is mega wrinkly, now is the time to press it! I ironed right on top of the pins, as they can withstand the heat. It makes the next steps so much easier when it’s flat and pressed.
 
-For
-
-_just_
-
-the large main strips, you’ll need a taper. This will be super helpful later when you are trying to fit all the fabric on the end of each into the teeny little elastic covering tube!
+For _just_ the large main strips, you’ll need a taper. This will be super helpful later when you are trying to fit all the fabric on the end of each into the teeny little elastic covering tube!
 
 - Fold one of your larger strips in half.
 
@@ -175,11 +125,7 @@ the large main strips, you’ll need a taper. This will be super helpful later w
 
 ![DIY Turban Headband Tutorial by](./turban-headband-10.jpg)
 
-- Using matching thread, sew across the pinned tops and close them up, making them tubes!
-
-  **Make Sure To Back Stitch!!**
-
-  This is especially important on something that is going to be pulled on and stretched over and over again!
+- Using matching thread, sew across the pinned tops and close them up, making them tubes! **Make Sure To Back Stitch!!** This is especially important on something that is going to be pulled on and stretched over and over again!
 
 ![DIY Turban Headband Tutorial by](./turban-headband-11.jpg)
 
@@ -191,9 +137,7 @@ the large main strips, you’ll need a taper. This will be super helpful later w
 
 ![DIY Turban Headband Tutorial by](./turban-headband-13.jpg)
 
-- Take this time to iron out any wrinkles that may have formed when you were turning the tubes inside out. Iron the larger tubes with the seams
-
-  _in the middle, as pictured above._
+- Take this time to iron out any wrinkles that may have formed when you were turning the tubes inside out. Iron the larger tubes with the seams _in the middle, as pictured above._
 
 - You now have three lovely little tubes! It’s time to turn them in to a headband!
 
@@ -211,11 +155,7 @@ the large main strips, you’ll need a taper. This will be super helpful later w
 
 ![DIY Turban Headband Tutorial by](./turban-headband-17.jpg)
 
-- Grab your elastic strip, and stitch it (via machine or by hand) right to one of the headband ends- this means through both strip ends of that one side. You can sandwich it between them, or sew it right on top. It doesn’t matter, since it will get covered later anyway. Hopefully the photos give you a little explanation! I overlapped and pinned about a half inch of elastic on to the fabric, then sewed.
-
-  **Make Sure To Back Stitch Again!**
-
-  And then forward stitch, and back stitch once more! Remember, this specific part is going to get pulled the most!
+- Grab your elastic strip, and stitch it (via machine or by hand) right to one of the headband ends- this means through both strip ends of that one side. You can sandwich it between them, or sew it right on top. It doesn’t matter, since it will get covered later anyway. Hopefully the photos give you a little explanation! I overlapped and pinned about a half inch of elastic on to the fabric, then sewed. **Make Sure To Back Stitch Again!** And then forward stitch, and back stitch once more! Remember, this specific part is going to get pulled the most!
 
 ![DIY Turban Headband Tutorial by](./turban-headband-18.jpg)
 

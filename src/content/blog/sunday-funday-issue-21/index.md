@@ -19,11 +19,7 @@ tags:
 
 Today’s Sunday Funday is going to a little different! This week has been a bit stressful and I’ve been feeling a little under the weather, so I’ve been in need of many things to make me laugh. Instead of giving you five categories with all the normal picks this week, I’ll give you a bunch of things that made me giggle instead! Hopefully you’ll get a smile or two out of them as well.
 
-I recently found an artist who does the cutest doodles by the name of Akhmetzyanova Landysh. I found her (of all places) on a silly cat Facebook page that I follow. I checked out her website and fell in love with pretty much everything! I caught myself laughing out loud many times. Be sure to
-
-[check out all of her works right here](http://www.lingvistov.ru/doodles/ "Lingvistov")
-
-, and then take a look at my favorites below! (It was pretty hard to choose just a few, by the way!)
+I recently found an artist who does the cutest doodles by the name of Akhmetzyanova Landysh. I found her (of all places) on a silly cat Facebook page that I follow. I checked out her website and fell in love with pretty much everything! I caught myself laughing out loud many times. Be sure to [check out all of her works right here](http://www.lingvistov.ru/doodles/ "Lingvistov"), and then take a look at my favorites below! (It was pretty hard to choose just a few, by the way!)
 
 ![Screen Shot 2014-07-12 at 10.40.43 PM](./screen-shot-2014-07-12-at-10-40-43-pm.png)
 

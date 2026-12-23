@@ -27,21 +27,13 @@ tags:
     name: "timeline"
 ---
 
-Happy Friday, friends! I bumped my scheduled post for today (those long awaited
-
-[Longwood Gardens](/blog/motivation-monday-be-awesome/)
-
-photos- they will be Monday’s post now, I promise!) in favor of this really cool one! It’s an interactive timeline depicting the history of the Aran Jumper- so it’s a fashion AND knitting post all in one. How perfect, right!?
+Happy Friday, friends! I bumped my scheduled post for today (those long awaited [Longwood Gardens](/blog/motivation-monday-be-awesome/) photos- they will be Monday’s post now, I promise!) in favor of this really cool one! It’s an interactive timeline depicting the history of the Aran Jumper- so it’s a fashion AND knitting post all in one. How perfect, right!?
 
 ### Did you know…
 
 - The first Aran hand-knit items went on sale in 1935, despite having been around for decades. They were sold in a Dublin store called “The Country Shop,” which was run by a lover of Irish crafts, Dr. Muriel Gahan.
 
-You can learn more about Aran sweaters on the interactive timeline below! The timeline comes from Murphy of Ireland, which is an Irish heritage clothing retailer. The company is based in Co. Donegal in Ireland and has been in business for over 75 years! Make sure you
-
-[check out their website](http://www.murphyofireland.com/)
-
-after you’ve had a go at their timeline!
+You can learn more about Aran sweaters on the interactive timeline below! The timeline comes from Murphy of Ireland, which is an Irish heritage clothing retailer. The company is based in Co. Donegal in Ireland and has been in business for over 75 years! Make sure you [check out their website](http://www.murphyofireland.com/) after you’ve had a go at their timeline!
 
 > _Special thanks to Murphy of Ireland for creating and sharing such an interesting timeline, and for the perfect featured photo for this post!_
 

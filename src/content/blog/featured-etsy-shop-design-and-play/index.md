@@ -41,11 +41,7 @@ tags:
     name: "shopping"
 ---
 
-We usually only do our Featured Etsy Shops on Wednesdays, but we teamed up with Belle over at
-
-[Design and Play](https://www.etsy.com/shop/designandplay?ref=pr_shop_more "Design and Play on Etsy")
-
-to do a very special Friday Feature for you! It’s special, because Belle has the perfect items in her shop for you to give your Mama this Mother’s Day, and she’s giving you the chance to win one!
+We usually only do our Featured Etsy Shops on Wednesdays, but we teamed up with Belle over at [Design and Play](https://www.etsy.com/shop/designandplay?ref=pr_shop_more "Design and Play on Etsy") to do a very special Friday Feature for you! It’s special, because Belle has the perfect items in her shop for you to give your Mama this Mother’s Day, and she’s giving you the chance to win one!
 
 ##
 
@@ -81,32 +77,12 @@ _I have a lot of advice for those who want it! First and foremost – keep creat
 
 ![Featured Etsy Shop: Design and Play](./il-570xn-588240136-pmga.jpg)
 
-After you check out her
+After you check out her [Etsy Shop](https://www.etsy.com/shop/designandplay?ref=pr_shop_more "Design and Play on Etsy"), be sure to check out Belle’s other social media sites, too!
 
-[Etsy Shop](https://www.etsy.com/shop/designandplay?ref=pr_shop_more "Design and Play on Etsy")
+Twitter: [twitter.com/designandplay](http://twitter.com/designandplay "Design and Play on Twitter")
 
-, be sure to check out Belle’s other social media sites, too!
+Pinterest: [www.pinterest.com/papergirlie/](http://www.pinterest.com/papergirlie/ "Design and Play on Pinterest")
 
-Twitter:
-
-[twitter.com/designandplay](http://twitter.com/designandplay "Design and Play on Twitter")
-
-Pinterest:
-
-[www.pinterest.com/papergirlie/](http://www.pinterest.com/papergirlie/ "Design and Play on Pinterest")
-
-Now for the Giveaway! This raffle is for
-
-**one 8×10 print**
-
-for you to give as a gift to your mom this Mother’s Day! It will run until
-
-_April 30th at 11:59 PM ET_
-
-, so the winner will have just enough time to receive the print before Mother’s Day weekend! The contest is
-
-_open to Canadian & US residents only._
-
-Be sure to read the terms and conditions for more info! Good luck, everyone!!
+Now for the Giveaway! This raffle is for **one 8×10 print** for you to give as a gift to your mom this Mother’s Day! It will run until _April 30th at 11:59 PM ET_, so the winner will have just enough time to receive the print before Mother’s Day weekend! The contest is _open to Canadian & US residents only._ Be sure to read the terms and conditions for more info! Good luck, everyone!!
 
 [a Rafflecopter giveaway](http://www.rafflecopter.com/rafl/display/64ecfa5/)

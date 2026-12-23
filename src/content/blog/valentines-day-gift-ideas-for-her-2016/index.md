@@ -35,21 +35,9 @@ tags:
     name: "wife"
 ---
 
-The Husband and I each shared our picks for Valentine’s Day last year
+The Husband and I each shared our picks for Valentine’s Day last year **[for both him](/blog/husbands-etsy-picks-valentines-day-gifts-for-him/)** and **[for her](/blog/my-etsy-picks-valentines-day-gifts-for-her/)**. We really liked searching through Etsy to find fun and unique gift ideas, so we decided to do it again this year! Here are my picks for Valentine’s Day gift ideas for her, and next week Husband will share picks for him.
 
-**[for both him](/blog/husbands-etsy-picks-valentines-day-gifts-for-him/)**
-
-and
-
-**[for her](/blog/my-etsy-picks-valentines-day-gifts-for-her/)**
-
-. We really liked searching through Etsy to find fun and unique gift ideas, so we decided to do it again this year! Here are my picks for Valentine’s Day gift ideas for her, and next week Husband will share picks for him.
-
-I just love all of these gift options! How cute are those elephants?! And how pretty are those rings?! I want everything. Good thing Valentine’s is right around the corner!
-
-**_[If you’d like to shop the original treasury, you can find it right here.](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyODE3OTg0Ng/valentines-gift-ideas-for-her)_**
-
-Otherwise, click each shop below to take you to the item you fancy. Happy shopping!
+I just love all of these gift options! How cute are those elephants?! And how pretty are those rings?! I want everything. Good thing Valentine’s is right around the corner! **_[If you’d like to shop the original treasury, you can find it right here.](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyODE3OTg0Ng/valentines-gift-ideas-for-her)_** Otherwise, click each shop below to take you to the item you fancy. Happy shopping!
 
 1. [Lilybelle Grace](https://www.etsy.com/listing/235722237/gift-for-girlfriend-romantic-gift-for?ref=tre-2728179846-1)
 2. [The Noble Owl](https://www.etsy.com/listing/218850074/love-art-watercolor-elephant-painting?ref=tre-2728179846-2)

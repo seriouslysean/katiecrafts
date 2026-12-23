@@ -39,23 +39,11 @@ My three fave colors right now are navy, mint and gold. Why not combine them tog
 
 - Gold nail polish (Sally Hansen ColorFoil is awesome!)
 
-- Mint green nail polish (I used
+- Mint green nail polish (I used [Essie’s Fashion Playground](http://amzn.to/1x3Ful2 "Essie "))
 
-  [Essie’s Fashion Playground](http://amzn.to/1x3Ful2 "Essie ")
+- Navy nail polish (I used [Essie’s After School Blazer](http://amzn.to/Z5ekLx "Essie After School Blazer"))
 
-  )
-
-- Navy nail polish (I used
-
-  [Essie’s After School Blazer](http://amzn.to/Z5ekLx "Essie After School Blazer")
-
-  )
-
-- Clear top coat (I used
-
-  [Sally Hansen Double Duty](http://amzn.to/1upGJFZ "Sally Hansen Double Duty")
-
-  )
+- Clear top coat (I used [Sally Hansen Double Duty](http://amzn.to/1upGJFZ "Sally Hansen Double Duty"))
 
 - Nail art brush – thin
 

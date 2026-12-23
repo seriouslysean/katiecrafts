@@ -91,8 +91,6 @@ I already made a rust orange one, and this blue one. I also used the same concep
 
 ![](./img-3178.jpg)
 
-- Voilá
-
-  ! You have a cute summer necklace that’s ready to wear!
+- Voilá! You have a cute summer necklace that’s ready to wear!
 
 Every shot I took (and I took over a dozen!) looked like a cheap cleavage shot, so I inevitably nixed them all! Hopefully you still get the feel for what it looks like above! Happy crafting!

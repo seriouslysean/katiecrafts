@@ -27,37 +27,17 @@ tags:
 
 Project: Crocheted Amigurumi Hippo Pattern
 
-A few people in my family and friends circle are currently pregnant! That means come 2015 there will be a few baby showers that I’ll be attending, so I figured I better start making a ton of baby gifts now in preparation! Since we don’t know the sexes of the babies-to-be yet, I’m looking for gender-neutral projects that any little one could play with. In addition to some cute baby blankets (post-to-come!),
+A few people in my family and friends circle are currently pregnant! That means come 2015 there will be a few baby showers that I’ll be attending, so I figured I better start making a ton of baby gifts now in preparation! Since we don’t know the sexes of the babies-to-be yet, I’m looking for gender-neutral projects that any little one could play with. In addition to some cute baby blankets (post-to-come!), [_play mats_](/blog/diy-baby-play-mat/ "DIY Baby Play Mat") and clothing, I have been busy crocheting little zoo animals at my weekly Crochet/Knit class! The first one I completed was this adorable little hippo!
 
-[_play mats_](/blog/diy-baby-play-mat/ "DIY Baby Play Mat")
-
-and clothing, I have been busy crocheting little zoo animals at my weekly Crochet/Knit class! The first one I completed was this adorable little hippo!
-
-All credit for this adorable hippo comes from the original pattern at
-
-[_Sweet N Cute Creations_](http://sweetncutecreations.tumblr.com/post/71012665271/amigurumi-hippo-free-pattern "Amigurumi Hippo Pattern from Sweet N Cute Creations")
-
-, where you can find a lot of other great patterns as well! If you are a crocheter, definitely check it out! Copied below is their pattern verbatim, with any changes or notes I had in
-
-**_\*italics & bolded!_**
-
-Be sure to pop over to
-
-_Sweet N Cute Creations_
-
-if you want to see more!
+All credit for this adorable hippo comes from the original pattern at [_Sweet N Cute Creations_](http://sweetncutecreations.tumblr.com/post/71012665271/amigurumi-hippo-free-pattern "Amigurumi Hippo Pattern from Sweet N Cute Creations"), where you can find a lot of other great patterns as well! If you are a crocheter, definitely check it out! Copied below is their pattern verbatim, with any changes or notes I had in **_\*italics & bolded!_**Be sure to pop over to _Sweet N Cute Creations_ if you want to see more!
 
 Sweet N Cute Creations’ little hippo, Ella, is way cuter than mine! But that’s okay- I like mine too!
 
 ## Materials:
 
-- 4 ply acrylic yarn in blue and cream \[or any color combination you please]
+- 4 ply acrylic yarn in blue and cream \[or any color combination you please] **_\*I used only aqua- the sparkly kind from Hobby Lobby called [I Love This Cotton Yarn](http://web.archive.org/web/20150624054621/http://shop.hobbylobby.com/products/aqua-sparkle-i-love-this-cotton-yarn-110213/ "Aqua Sparkle I Love This Cotton Yarn at Hobby Lobby")_**
 
-  **_\*I used only aqua- the sparkly kind from Hobby Lobby called[I Love This Cotton Yarn](http://web.archive.org/web/20150624054621/http://shop.hobbylobby.com/products/aqua-sparkle-i-love-this-cotton-yarn-110213/ "Aqua Sparkle I Love This Cotton Yarn at Hobby Lobby")_**
-
-- safety eyes \[10mm]
-
-  _\***I used black yarn for eyes instead**_
+- safety eyes \[10mm] _\***I used black yarn for eyes instead**_
 
 - crochet hook in G
 
@@ -79,9 +59,7 @@ all decreases are done invisibly —> decrease through the back loops!
 
 HEAD
 
-USING CREAM
-
-_**\*Or in my case, beginning with aqua and continuing through whole pattern!**_
+USING CREAM _**\*Or in my case, beginning with aqua and continuing through whole pattern!**_
 
 rnd 1: magic circle, make 5 sc \[5]
 
@@ -97,15 +75,11 @@ rnd 6-8: Sc all around
 
 rnd 9: \[sc in each of the next 7 st, dec] 3 times \[24]
 
-SWITCH TO BLUE
-
-_**\*or simply continue if you are using just one color!**_
+SWITCH TO BLUE _**\*or simply continue if you are using just one color!**_
 
 rnd 10-11: sc all around \[24]
 
-safety eyes to be inserted here. make sure they are 6 st apart \[or as far or near as you would like]
-
-_**\*If you aren’t adding safety eyes now, skip this step and simply stitch on with black yarn at very end.**\&#xA;_
+safety eyes to be inserted here. make sure they are 6 st apart \[or as far or near as you would like] _**\*If you aren’t adding safety eyes now, skip this step and simply stitch on with black yarn at very end.**_
 
 rnd 12: \[sc in each of the next 6 st, dec] 3 times \[21]
 
@@ -209,9 +183,7 @@ fasten off leaving a long tail for sewing
 
 1. Fully stuff the head and weave all ends together to close the small opening.
 
-2. attach the ears to the head using safety pins
-
-   _**\*I did not have pins at class with me, so I just used my yarn needle and stitched everything on without using pins.**_
+2. attach the ears to the head using safety pins _**\*I did not have pins at class with me, so I just used my yarn needle and stitched everything on without using pins.**_
 
    Once you’re happy with how it looks; sew it to the head. to properly secure it, i suggest drawing the yarn out through the middle part of the back of the head. this is because the body will cover that part
 
@@ -232,8 +204,6 @@ fasten off leaving a long tail for sewing
 9. Once you’ve pinned the head onto the diagonal of the body, you can now sew it in place
 
 10. once you’re done sewing it in place, your hippo is all ready to go!!!!
-
-__
 
 _**\*After everything was sewn together, I added the eyes with black yarn and a few stitches, and some little nostril nubs like hippos have to give the face a little dimension!**_
 

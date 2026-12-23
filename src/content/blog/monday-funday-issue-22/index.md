@@ -31,31 +31,15 @@ tags:
 
 Well, it’s Sunday Funday once again, and Katie has decided to hand the post over to me! For those of you who don’t know me, I am Katie’s sister, and have only had three posts on the blog so far. Lately, I have been feeling very nostalgic for my childhood so I ended up choosing things for this post that are kid friendly.
 
-## Makes Me Laugh:[Disney Is Better With Turkeys](http://blogs.disney.com/oh-my-disney/2013/11/23/disney-movies-are-better-with-turkeys/ "Disney Is Better With Turkeys")
+## Makes Me Laugh: [Disney Is Better With Turkeys](http://blogs.disney.com/oh-my-disney/2013/11/23/disney-movies-are-better-with-turkeys/ "Disney Is Better With Turkeys")
 
-I was browsing through my friend’s Facebook page and she posted something that led me to this. At first, I was looking up something having to do with Power Rangers but I ended up getting onto
-
-[Disney.com](http://disney.com)
-
-. They have a section called ‘Oh My Disney’ in which they do blogs as told by Disney characters. There are several funny ones on there that will make you laugh out loud and have tears at the same time. I saw this one in particular and I knew I had to share it. It features a turkey in place of other characters in different movies!
+I was browsing through my friend’s Facebook page and she posted something that led me to this. At first, I was looking up something having to do with Power Rangers but I ended up getting onto [Disney.com](http://disney.com). They have a section called ‘Oh My Disney’ in which they do blogs as told by Disney characters. There are several funny ones on there that will make you laugh out loud and have tears at the same time. I saw this one in particular and I knew I had to share it. It features a turkey in place of other characters in different movies!
 
 “It’s the circle of life and turkey moves us all!”
 
 ## What I’m Reading: “Reached” by Ally Condle
 
-You may remember my sister and I have mentioned reading the books
-
-[“Matched”](/blog/sunday-funday-issue-16/ "Sunday Funday: Issue 16")
-
-and
-
-[“Crossed”](/blog/sunday-funday-issue-19/ "Sunday Funday: Issue 19")
-
-by Ally Condle. They are part of a three book series, with this book (
-
-[“Reached”](http://amzn.to/1mrKrZD "Reached by Ally Condle")
-
-) being the final book. Just like the first two books, I got sucked right into the story line and really felt the characters jump off the page. I will not give anything away but I do highly recommend you read this book.
+You may remember my sister and I have mentioned reading the books [“Matched”](/blog/sunday-funday-issue-16/ "Sunday Funday: Issue 16") and [“Crossed”](/blog/sunday-funday-issue-19/ "Sunday Funday: Issue 19") by Ally Condle. They are part of a three book series, with this book ([“Reached”](http://amzn.to/1mrKrZD "Reached by Ally Condle")) being the final book. Just like the first two books, I got sucked right into the story line and really felt the characters jump off the page. I will not give anything away but I do highly recommend you read this book.
 
 ![MONDAY Funday: Issue 22](./screen-shot-2014-07-19-at-5-56-42-pm.png)
 
@@ -69,7 +53,7 @@ MONDAY Funday: Issue 22 on Katie Crafts;
 
 IHOP! Says it all!
 
-## Something Delicious:[Raylicious Better Then Delicious](http://myraylicious.com/ "Raylicious Better Then Delicious")Popcorn
+## Something Delicious: [Raylicious Better Then Delicious](http://myraylicious.com/ "Raylicious Better Then Delicious") Popcorn
 
 There is a Bravo supermarket not far from where I live. My father likes to shop there whenever he needs to stock up on a few things. When we run out of milk, bread, and ketchup- the usual stuff. Well, he also likes to pick up some snacks on occasion. A bags of chips, maybe some snack cakes, or he will surprise me with this. They have a few flavors that I have tried so far. There is a candy flavored one, a sweet and salty one and a caramel flavored one- all kettle cooked. They are all really good, surprisingly! Hopefully you guys may be able to find them in a store near you!
 
@@ -87,11 +71,7 @@ Caramel one!
 
 ## Project That Inspires: Bubbles!
 
-As a kid, one of my favorite thing to do was blow bubbles. I still enjoy blowing bubbles today, whether it’s the soapy kind or bubblegum kind! There is just something about watching a bubble form. I was thinking of buying some for my little cousin’s upcoming birthday party as a present, and then thought, “Wait! For once I can do a home craft!” Making homemade bubbles is super easy to do and it doesn’t really cost you too much. I looked online and found this simple way to make bubbles on
-
-[eHow.com](http://www.ehow.com/how_4476827_homemade-bubbles-kids.html "ehow")
-
-and I think I am gonna try it. Here’s what you need to make them:
+As a kid, one of my favorite thing to do was blow bubbles. I still enjoy blowing bubbles today, whether it’s the soapy kind or bubblegum kind! There is just something about watching a bubble form. I was thinking of buying some for my little cousin’s upcoming birthday party as a present, and then thought, “Wait! For once I can do a home craft!” Making homemade bubbles is super easy to do and it doesn’t really cost you too much. I looked online and found this simple way to make bubbles on [eHow.com](http://www.ehow.com/how_4476827_homemade-bubbles-kids.html "ehow") and I think I am gonna try it. Here’s what you need to make them:
 
 - Something big to put the bubbles in, like a bucket
 

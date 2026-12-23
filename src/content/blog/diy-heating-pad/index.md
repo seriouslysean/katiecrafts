@@ -33,19 +33,7 @@ tags:
 
 Project: DIY Heating Pad
 
-I’ve mentioned before that April is National Stress Awareness Month. It’s the perfect time to make a
-
-[Stress Relief Basket](/blog/stress-relief-basket/ "Stress Relief Basket")
-
-for someone, whip up a batch of
-
-[All Natural Lip Scrub](/blog/all-natural-lip-scrub-recipe/ "All Natural Lip Scrub Recipe")
-
-or
-
-[Honey and Lemon Face Mask](/blog/diy-honey-and-lemon-face-mask/ "DIY Honey and Lemon Face Mask")
-
-. It would also be a great idea to make yourself a hot pack too! This project works up SUPER fast, is perfect for your aches and pains… and it smells awesome.
+I’ve mentioned before that April is National Stress Awareness Month. It’s the perfect time to make a [Stress Relief Basket](/blog/stress-relief-basket/ "Stress Relief Basket") for someone, whip up a batch of [All Natural Lip Scrub](/blog/all-natural-lip-scrub-recipe/ "All Natural Lip Scrub Recipe") or [Honey and Lemon Face Mask](/blog/diy-honey-and-lemon-face-mask/ "DIY Honey and Lemon Face Mask"). It would also be a great idea to make yourself a hot pack too! This project works up SUPER fast, is perfect for your aches and pains… and it smells awesome.
 
 I made this heating pad to be a very large square, as I wanted it to be for the back. However, I’ve also made longer rectangle ones that are good for shoulders or stomachs as well. The amount of fabric you will need depends on your preference for where you’ll be using a hot pack the most. Instructions will be the same, and you’ll never use over a half yard, so that’s what I’ll list below! Please adjust the size of the heating pad to your liking!
 

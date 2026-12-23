@@ -23,19 +23,11 @@ tags:
     name: "valentine's day"
 ---
 
-This week is going to be a little fun: there will be two treasuries featured! One is above, showing an array of wonderful gifts you can get your girl for this upcoming Valentine’s Day. I handpicked each item based on the fact that \*I\* want them all!! At the end of the week, my Husband will share a second treasury of
-
-**“Valentine’s Day Gifts For Him.”**
-
-In it, he’ll offer many suggestions on things to get your guy- things that he is hoping I’ll get for him, too!
+This week is going to be a little fun: there will be two treasuries featured! One is above, showing an array of wonderful gifts you can get your girl for this upcoming Valentine’s Day. I handpicked each item based on the fact that \*I\* want them all!! At the end of the week, my Husband will share a second treasury of **“Valentine’s Day Gifts For Him.”** In it, he’ll offer many suggestions on things to get your guy- things that he is hoping I’ll get for him, too!
 
 What girl wouldn’t like to be gifted one of these amazing items on February 14th!? They’re all pretty special if you ask me. Check out each of the shops below to discover more great items!
 
-To see the full treasury in all it’s Etsy glory,
-
-_[**pop on over right here**](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNzE4OTEyNA/valentines-day-gifts-for-her "Valentine's Day Gifts For Her Treasury on Etsy")_
-
-! Be sure to comment and fave the treasury!
+To see the full treasury in all it’s Etsy glory, _[**pop on over right here**](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNzE4OTEyNA/valentines-day-gifts-for-her "Valentine's Day Gifts For Her Treasury on Etsy")_! Be sure to comment and fave the treasury!
 
 1. [Lina Scarf](https://www.etsy.com/listing/202142305/heart-love-print-infinity-loop-scarf?ref=sr_gallery_9\&ga_search_query=heart+print+scarf\&ga_order=most_relevant\&ga_page=4\&ga_search_type=handmade\&ga_view_type=gallery "Lina Scarf on Etsy")
 2. [Ladybird Press](https://www.etsy.com/listing/174716897/printable-valentines-day-gift-love?ref=sr_gallery_35\&ga_search_query=valentine+gifts\&ga_order=most_relevant\&ga_page=8\&ga_search_type=handmade\&ga_view_type=gallery "Ladybird Press on Etsy")
@@ -54,10 +46,6 @@ _[**pop on over right here**](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNzE4
 15. [Adora Wools](https://www.etsy.com/listing/93804402/tiny-gray-love-penguin-with-red-heart?ref=sr_gallery_1\&ga_search_query=love+penguins\&ga_order=most_relevant\&ga_page=2\&ga_search_type=handmade\&ga_view_type=gallery "Adora Wools on Etsy")
 16. [Darkroom and Dearly](https://www.etsy.com/listing/118917161/cute-dinosaur-card-t-rex-i-love-you-this?ref=sr_gallery_4\&ga_search_query=valentines+day\&ga_ref=auto5\&ga_search_type=all\&ga_view_type=gallery "Darkroom and Dearly on Etsy")
 
-Don’t forget to get your orders in before it is too late for my own
-
-[**Valentine’s Etsy items**](/blog/katie-crafts-valentines-picks/ "Katie Crafts Valentine’s Picks")
-
-!
+Don’t forget to get your orders in before it is too late for my own [**Valentine’s Etsy items**](/blog/katie-crafts-valentines-picks/ "Katie Crafts Valentine’s Picks")!
 
 Which item above is your fave?

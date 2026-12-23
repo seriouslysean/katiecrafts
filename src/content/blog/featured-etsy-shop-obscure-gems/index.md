@@ -25,11 +25,7 @@ tags:
     name: "shopping"
 ---
 
-Happy Wednesday! We are halfway through the week with great news on one of the properties we looked at (but I won’t divulge anything because I don’t want to jinx it!) and two more properties lined up to see on Friday. Oh boy! In addition to all this fun stuff, it’s also featured artist day, yay! Today’s shop is
-
-[_Obscure Gems on Etsy_](https://www.etsy.com/shop/ObscureGems?ref=pr_shop_more "Obscure Gems on Etsy")
-
-, composed of a mom and daughter team, Nancy and Frances! Come meet them!
+Happy Wednesday! We are halfway through the week with great news on one of the properties we looked at (but I won’t divulge anything because I don’t want to jinx it!) and two more properties lined up to see on Friday. Oh boy! In addition to all this fun stuff, it’s also featured artist day, yay! Today’s shop is [_Obscure Gems on Etsy_](https://www.etsy.com/shop/ObscureGems?ref=pr_shop_more "Obscure Gems on Etsy"), composed of a mom and daughter team, Nancy and Frances! Come meet them!
 
 ## Tell us a little about yourself…
 
@@ -63,30 +59,12 @@ _Do your research. One of the biggest mistakes we made was jumping right in with
 
 [![Featured Etsy Shop: Obscure Gems](./il-570xn-623482623-5ma0.jpg)](https://www.etsy.com/listing/188080572/tribal-earrings-with-rustic-cord-rustic?ref=shop_home_feat_4)
 
-After you’ve taken a peek at all the other goodies in
-
-[**Obscure Gems’ shop**](https://www.etsy.com/shop/ObscureGems "Obscure Gems on Etsy")
-
-, follow them on these social media sites!:
+After you’ve taken a peek at all the other goodies in [**Obscure Gems’ shop**](https://www.etsy.com/shop/ObscureGems "Obscure Gems on Etsy"), follow them on these social media sites!:
 
 [](https://www.facebook.com/pages/ObscureGems/261731287265760?ref=hl "Obscure Gems on Facebook")
 
-[**Facebook**](https://www.facebook.com/pages/ObscureGems/261731287265760?ref=hl "Obscure Gems on Facebook")
+[**Facebook**](https://www.facebook.com/pages/ObscureGems/261731287265760?ref=hl "Obscure Gems on Facebook") **♥︎** [**Twitter**](https://twitter.com/ObscureGems "Obscure Gems on Twitter") **♥︎** [**Instagram**](http://instagram.com/obscuregems "Obscure Gems on Instagram")
 
-**♥︎**[**Twitter**](https://twitter.com/ObscureGems "Obscure Gems on Twitter")**♥︎**[**Instagram**](http://instagram.com/obscuregems "Obscure Gems on Instagram")
+Nancy and Frances are offering all Katie Crafts readers **15% off** their entire order! Just use coupon code **KC15percent** at checkout!
 
-Nancy and Frances are offering all Katie Crafts readers
-
-**15% off**
-
-their entire order! Just use coupon code
-
-**KC15percent**
-
-at checkout!
-
-What item is your favorite from
-
-**Obscure Gems**
-
-‘ shop?
+What item is your favorite from **Obscure Gems**‘ shop?

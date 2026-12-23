@@ -32,11 +32,7 @@ tags:
 
 Project: Lavender Heart Sachets
 
-It’s almost
-
-**Valentine’s Day**
-
-! A time of romance, love, candy and ridiculous cards. Yay! Today I’ll teach you how to make a very simple project that requires little skill and only a few materials. These cute lavender heart sachets will make the perfect gift for someone that you want to say “Love You!” to. They can be made any size you like and give off the most relaxing lavender scent!
+It’s almost **Valentine’s Day**! A time of romance, love, candy and ridiculous cards. Yay! Today I’ll teach you how to make a very simple project that requires little skill and only a few materials. These cute lavender heart sachets will make the perfect gift for someone that you want to say “Love You!” to. They can be made any size you like and give off the most relaxing lavender scent!
 
 Growing up, my family didn’t just celebrate Saint Valentine on February 14th, but also my parent’s anniversary. That made the ‘everything-heart-shaped day’ an extra special one in our household. Mom always got flowers, candies and some pretty silly cards from us. In return, she would make us special Valentine’s treats and a delicious home-cooked dinner for all of us to enjoy. She’d always wear red, pink or something with hearts on it and made sure we did too.
 
@@ -44,7 +40,7 @@ As we got older, the traditions didn’t stop (as you’ll see when we round eac
 
 No matter what we gave Mom, it was the most perfect gift she’d ever received, making every holiday spent with her very memorable and fun. She would have adored these little love-ender heart sachets!
 
-**Materials Needed For One Sachet:\&#xA;**
+**Materials Needed For One Sachet:**
 ------------------------------------------
 
 - Fabric (amount depends on size of heart)
@@ -57,13 +53,9 @@ No matter what we gave Mom, it was the most perfect gift she’d ever received, 
 
 - Pins
 
-- [Rice](http://amzn.to/N9XKV5 "White Fancy Rice")
+- [Rice](http://amzn.to/N9XKV5 "White Fancy Rice") (enough to fill half the heart)
 
-  (enough to fill half the heart)
-
-- Dried lavender
-
-  (enough to fill the other half)\*
+- Dried lavender (enough to fill the other half)\*
 
 - Paper and pencil
 
@@ -87,23 +79,11 @@ No matter what we gave Mom, it was the most perfect gift she’d ever received, 
 
 * With the right sides facing together, pin all around the heart.
 
-- Now it’s time to sew! I used my machine, with a simple straight stitch and 1/4″ seam allowance, to go
-
-  **ALMOST**
-
-  all the way around the heart. Leave about two inches
-
-  **open**
-
-  to turn (you’ll see why below!). You may certainly hand stitch this entire project if you are confident in your skills!
+- Now it’s time to sew! I used my machine, with a simple straight stitch and 1/4″ seam allowance, to go **ALMOST** all the way around the heart. Leave about two inches **open** to turn (you’ll see why below!). You may certainly hand stitch this entire project if you are confident in your skills!
 
 * Now look at heart, and think about what areas of fabric will gather together when you flip it inside out. To avoid bunching, you’ll need to clip the excess fabric with either pinking shears or scissors. Just don’t cut too close to the seam!
 
-- Using the end of a pencil or your fingers,
-
-  **gently**
-
-  turn the heart inside out through the two inch opening.
+- Using the end of a pencil or your fingers, **gently** turn the heart inside out through the two inch opening.
 
 * Flatten out heart and admire your work so far. Press it again if it’s wrinkly (this is your last chance!)
 

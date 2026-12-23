@@ -36,19 +36,11 @@ tags:
 
 Project: No Sew Braided Headband
 
-> Let me preface this post by saying this is one of the easiest headbands you will
->
-> **ever**
->
-> make. The other easiest is in the Tips!
+> Let me preface this post by saying this is one of the easiest headbands you will **ever** make. The other easiest is in the Tips!
 
 Soon (hopefully very soon!) I’ll be able to put away my adorable winter hat and sport some even cuter headbands in weather that doesn’t freeze my face off. In anticipation of such, I’m on a headband-making-spree. In addition to the reversible headbands that require time, patience and a sewing machine (post on those to come!), I’m making these really fun braided headbands in every color that require only a few minutes and no sewing at all!
 
-You already know I love being able to recycle something old into something new (read:
-
-[**5 Step T-Shirt Tote!**](/blog/5-step-t-shirt-tote/ "5 Step T-Shirt Tote")
-
-), so I’m quite glad to be able to do the same for this project. In fact, I can just about guarantee you already have all the necessary materials to complete this quick DIY right now.
+You already know I love being able to recycle something old into something new (read: [**5 Step T-Shirt Tote!**](/blog/5-step-t-shirt-tote/ "5 Step T-Shirt Tote")), so I’m quite glad to be able to do the same for this project. In fact, I can just about guarantee you already have all the necessary materials to complete this quick DIY right now.
 
 ## **Materials:**
 
@@ -58,11 +50,7 @@ You already know I love being able to recycle something old into something new (
 
 - Scissors
 
-\*This will vary on your head size! Just measure the yarn
-
-**loosely**
-
-around your head where your headband will be, then add a few inches to it.
+\*This will vary on your head size! Just measure the yarn **loosely** around your head where your headband will be, then add a few inches to it.
 
 If you’re wondering what t-shirt yarn is, it is quite literally yarn made of t-shirts. Don’t know how to make it? Just ask!
 

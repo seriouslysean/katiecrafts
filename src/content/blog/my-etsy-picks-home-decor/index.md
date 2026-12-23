@@ -29,11 +29,7 @@ This week was a busy one so far, and it’s only Tuesday! Last Wednesday, the Hu
 
 Naturally, I immediately went to Etsy to see what beautiful items I could find- and I found a ton! These items would be great in my home, even if I can’t afford some of them! They’d also make a fantastic housewarming gift for your friend or family (or in the case of the last pick, your favorite kitty!) Hope you like my picks as much as I do!
 
-You can check out the full
-
-_[treasury right here on Etsy](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNjQ5NTQ1Ng/home-is-where-my-stuff-is "Home Is Where My Stuff Is treasury by Katie Crafts on Etsy")_
-
-, and see each individual shop linked below!
+You can check out the full _[treasury right here on Etsy](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNjQ5NTQ1Ng/home-is-where-my-stuff-is "Home Is Where My Stuff Is treasury by Katie Crafts on Etsy")_, and see each individual shop linked below!
 
 1. [My Little Plants](https://www.etsy.com/listing/170197109/mini-hanging-vase-planter-for-succulent?ref=tre-2726495456-1 "My Little Plants on Etsy")
 2. [Pistol Pete’s Survival](https://www.etsy.com/listing/184717920/rustic-pallet-wine-rack-with-8-wine?ref=tre-2726495456-2 "Pistol Pete's Survival on Etsy")

@@ -50,11 +50,7 @@ This week’s nail art design is perfect for Easter Sunday! It incorporates litt
 
 ![Nail Art: Easter Design by](./img-2432.jpg)
 
-- Once dry, you’ll paint your first coat of the sheer pink transparent nail polish on. I picked the lightest shade from my
-
-  [Physician’s Formula Trio “In The Nude.”](http://amzn.to/1peWyRe "Physician's Formula Trio: In The Nude")
-
-  It’s a great set!
+- Once dry, you’ll paint your first coat of the sheer pink transparent nail polish on. I picked the lightest shade from my [Physician’s Formula Trio “In The Nude.”](http://amzn.to/1peWyRe "Physician's Formula Trio: In The Nude") It’s a great set!
 
 ![Nail Art: Easter Design by](./img-2435.jpg)
 

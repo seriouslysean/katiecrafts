@@ -27,15 +27,7 @@ tags:
     name: "recap"
 ---
 
-Happy Labor Day! I hope you are enjoying your well-deserved day off today.
-
-[As promised](/blog/motivation-monday-be-awesome/)
-
-, I have finally put together a photo recap post of our trip to
-
-[Longwood Gardens](http://longwoodgardens.org/)
-
-! Stay in your jammies, snuggle into your couch, and get ready for some truly lovely photos.
+Happy Labor Day! I hope you are enjoying your well-deserved day off today. [As promised](/blog/motivation-monday-be-awesome/), I have finally put together a photo recap post of our trip to [Longwood Gardens](http://longwoodgardens.org/)! Stay in your jammies, snuggle into your couch, and get ready for some truly lovely photos.
 
 If you’re ever near Kennett Square in PA, you should definitely check out these gardens! Longwood’s founder, Pierre S. du Pont, purchased the property in July 1906, when he was a mere 36 years old. He bought it because he found it very important to preserve the trees. He quickly fell in love with the property and masterfully turned it into the picturesque gardens and fountains we have today. Check out some of my photos below of his amazing vision and take a virtual tour of the gardens!
 
@@ -275,11 +267,7 @@ Husband being super silly!
 
 ![Longwood Gardens Photo Recap! by](./longwood-gardens-108.jpg)
 
-More of those gorgeous
-
-[dahlias](/blog/wordless-for-wednesday-bliss/)
-
-!
+More of those gorgeous [dahlias](/blog/wordless-for-wednesday-bliss/)!
 
 ![Longwood Gardens Photo Recap! by](./longwood-gardens-109.jpg)
 

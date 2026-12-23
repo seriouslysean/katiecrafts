@@ -39,15 +39,7 @@ tags:
     name: "urban outfitters"
 ---
 
-I’ve been wearing items from my new
-
-_[Summer Jewelry](/blog/new-simplistic-summer-jewelry-line-by-katie-crafts/ "New Simplistic Summer Jewelry Line by Katie Crafts")_
-
-line pretty much every day! I’ve even started planning outfits based on which jewelry I wanted to wear that day. Today, I’ve used the
-
-[_Turquoise Chevron Necklace_](https://www.etsy.com/listing/192746072/turquoise-chevron-necklace-geometric? "Turquoise Chevron Necklace by Katie Crafts on Etsy")
-
-as my inspiration to create an outfit that I totally love!
+I’ve been wearing items from my new _[Summer Jewelry](/blog/new-simplistic-summer-jewelry-line-by-katie-crafts/ "New Simplistic Summer Jewelry Line by Katie Crafts")_ line pretty much every day! I’ve even started planning outfits based on which jewelry I wanted to wear that day. Today, I’ve used the [_Turquoise Chevron Necklace_](https://www.etsy.com/listing/192746072/turquoise-chevron-necklace-geometric? "Turquoise Chevron Necklace by Katie Crafts on Etsy") as my inspiration to create an outfit that I totally love!
 
 I adore turquoise and brown/tan shades together, and I love denim and lace together. This outfit is just the perfect balance for a casual day! I’d probably wear my hair in a messy top bun with it, so the cute ponytail holder fits great! It would be really nice if I could afford all the items in this look (particularly the Prada purse!!), but a girl can dream, right? Here is where you can find each of the above items!
 
@@ -61,9 +53,7 @@ I adore turquoise and brown/tan shades together, and I love denim and lace toget
 
 [Etched Star Ponytail Holder: Urban Outfitters](http://www.urbanoutfitters.com/urban/catalog/productdetail.jsp?id=32124190\&parentid=WOMENS_ACCESSORIES "Etched Star Ponytail Holder: Urban Outfitters")
 
-[Essie Nail Lacquer in](http://amzn.to/1rF4knG "Essie Where's My Chauffeur? on Amazon")
-
-[Where’s My Chauffeur?: Amazon](http://amzn.to/1rF4knG "Essie Where's My Chauffeur? on Amazon")
+[Essie Nail Lacquer in](http://amzn.to/1rF4knG "Essie Where's My Chauffeur? on Amazon") [Where’s My Chauffeur?: Amazon](http://amzn.to/1rF4knG "Essie Where's My Chauffeur? on Amazon")
 
 [Turquoise Chevron Necklace: Katie Crafts](https://www.etsy.com/listing/192746072/turquoise-chevron-necklace-geometric? "Turquoise Chevron Necklace by Katie Crafts on Etsy")
 

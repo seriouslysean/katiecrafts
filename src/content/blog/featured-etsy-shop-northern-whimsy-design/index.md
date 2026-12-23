@@ -31,15 +31,7 @@ tags:
     name: "raffle"
 ---
 
-Happy Wednesday! Today I’m pleased to present to you the lovely
-
-**Jess**
-
-from
-
-**[Northern Whimsy Design on Etsy](https://www.etsy.com/shop/NorthernWhimsyDesign?ref=shop_name_search_sugg "Northern Whimsy Design")**
-
-! Jess has a fantastic shop and full summer ahead of her: including a brand new baby on the way! Check out her adorable custom fabrics, digital scrapbooking pages and cupcake wrapper selection! Then enter to win a super generous giveaway from Northern Whimsy!
+Happy Wednesday! Today I’m pleased to present to you the lovely **Jess** from **[Northern Whimsy Design on Etsy](https://www.etsy.com/shop/NorthernWhimsyDesign?ref=shop_name_search_sugg "Northern Whimsy Design")**! Jess has a fantastic shop and full summer ahead of her: including a brand new baby on the way! Check out her adorable custom fabrics, digital scrapbooking pages and cupcake wrapper selection! Then enter to win a super generous giveaway from Northern Whimsy!
 
 ##
 
@@ -75,42 +67,14 @@ _Well, I’m still very new at this, so take my advice for what it’s worth �
 
 [![Featured Etsy Shop: Northern Whimsy Design](./robots-colors.jpg)](https://www.etsy.com/listing/183562747/custom-personalized-robot-fabric-with?ref=shop_home_active_7)
 
-After you’ve browsed
+After you’ve browsed **[Jess’s Etsy shop](https://www.etsy.com/shop/NorthernWhimsyDesign?ref=shop_name_search_sugg "Northern Whimsy Design")** for your favorite items (and trust me, there will be many!) please check out her other social media links for more info and fun from Northern Whimsy!
 
-**[Jess’s Etsy shop](https://www.etsy.com/shop/NorthernWhimsyDesign?ref=shop_name_search_sugg "Northern Whimsy Design")**
-
-for your favorite items (and trust me, there will be many!) please check out her other social media links for more info and fun from Northern Whimsy!
-
-[Facebook](https://www.facebook.com/NorthernWhimsyDesign "Northern Whimsy Design on Facebook")
-
-♥︎
-
-**[Pinterest](http://www.pinterest.com/northernwhimsy/ "Northern Whimsy on Pinterest")**♥︎**[Wanelo](http://wanelo.com/northernwhimsy "Northern Whimsy on Wanelo")**♥︎**[Email Newsletter](http://www.firedrummarketing.com/public_member_add.jsp?clientid=00004527 "Northern Whimsy Design's Newsletter")**
+[Facebook](https://www.facebook.com/NorthernWhimsyDesign "Northern Whimsy Design on Facebook") ♥︎ **[Pinterest](http://www.pinterest.com/northernwhimsy/ "Northern Whimsy on Pinterest")**♥︎**[Wanelo](http://wanelo.com/northernwhimsy "Northern Whimsy on Wanelo")**♥︎** [Email Newsletter](http://www.firedrummarketing.com/public_member_add.jsp?clientid=00004527 "Northern Whimsy Design's Newsletter")**
 
 How perfect would some of these cupcake wrappers be for a summer party or picnic!? Love them!
 
-Now for the giveaway! Northern Whimsy has a really great offer for you! One lucky Katie Crafts reader will win a
-
-_digital download trio_
-
-! You’ll be able to choose
-
-**ANY THREE**
-
-downloads from Northern Whimsy’s shop! Giveaway is open worldwide for anyone 18 years and older. Please read terms and conditions for more rules. Your entry must be easily verified (and you must be a real live human!) or you will be disqualified.
+Now for the giveaway! Northern Whimsy has a really great offer for you! One lucky Katie Crafts reader will win a _digital download trio_! You’ll be able to choose **ANY THREE** downloads from Northern Whimsy’s shop! Giveaway is open worldwide for anyone 18 years and older. Please read terms and conditions for more rules. Your entry must be easily verified (and you must be a real live human!) or you will be disqualified.
 
 [a Rafflecopter giveaway](http://www.rafflecopter.com/rafl/display/64ecfa10/)
 
-If you don’t want to wait to see if you’re a winner and want something from Jess’s shop pronto, you can use the special coupon she made just for us! Just use
-
-**KATIE10**
-
-at checkout for a
-
-**10% discount**
-
-on anything in the shop. It will run until
-
-**June 30th**
-
-.
+If you don’t want to wait to see if you’re a winner and want something from Jess’s shop pronto, you can use the special coupon she made just for us! Just use **KATIE10** at checkout for a **10% discount** on anything in the shop. It will run until **June 30th**.

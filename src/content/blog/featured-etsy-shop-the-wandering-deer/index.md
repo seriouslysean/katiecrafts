@@ -39,31 +39,13 @@ tags:
     name: "the wandering deer"
 ---
 
-**\&#xA;**
-
-We are really powering through National Crochet Month! It’s already the third Wednesday in March so clearly it’s time for another featured artist (and by total luck, another giveaway!) Yay! This week you can learn all about the darling
-
-**Vivika**
-
-from
-
-[**The Wandering Deer**](https://www.etsy.com/shop/TheWanderingDeer "The Wandering Deer")
-
-who creates the
-
-**cutest**
-
-little amigurumi animals you
-
-**ever did see!**
+We are really powering through National Crochet Month! It’s already the third Wednesday in March so clearly it’s time for another featured artist (and by total luck, another giveaway!) Yay! This week you can learn all about the darling **Vivika** from [**The Wandering Deer**](https://www.etsy.com/shop/TheWanderingDeer "The Wandering Deer") who creates the **cutest** little amigurumi animals you **ever did see!**
 
 Really though, I can’t even handle how cute these little guys are. I just want to scoop them up and shove them in my mouth! Especially when she writes little silly stories alongside the animals. I haven’t done amigurumi myself in such a long time and this makes me want to get right back into it!
 
 ## Tell us a little about yourself…
 
-_Hello, I’m Vivika! I am in my mid 20’s and I live in sunny Greece. I am a graphic designer and I love crochet! I make cute little animals (or aliens), called amigurumi. Everyone has a different name and a different story! I’m having so much fun making them! I also love photography and sewing, so in my blog,_
-
-_[The Wandering Deer](http://thewanderingdeer.blogspot.com/ "The Wandering Deer"), there are bits of everything._
+_Hello, I’m Vivika! I am in my mid 20’s and I live in sunny Greece. I am a graphic designer and I love crochet! I make cute little animals (or aliens), called amigurumi. Everyone has a different name and a different story! I’m having so much fun making them! I also love photography and sewing, so in my blog, [The Wandering Deer](http://thewanderingdeer.blogspot.com/ "The Wandering Deer"), there are bits of everything._
 
 [![Featured Etsy Shop: The Wandering Deer](./522007-455553134515040-1807293580-n.jpg)](https://www.etsy.com/listing/177977152/amigurumi-lion-crocheted-doll-gift-for?ref=shop_home_active_4)
 
@@ -113,27 +95,7 @@ _Selling on Etsy is really hard work. You have to know that. You have to learn s
 
 [![Featured Etsy Shop: The Wandering Deer](./il-570xn-435619786-3yaj.jpg)](https://www.etsy.com/listing/125805265/four-cute-little-bows-made-to-order?ref=shop_home_active_19)
 
-After you’ve checked out her
-
-[Etsy](https://www.etsy.com/shop/TheWanderingDeer "The Wandering Deer on Etsy")
-
-shop, pop by her
-
-[blog](http://thewanderingdeer.blogspot.com/ "The Wandering Deer")
-
-, like her on
-
-[Facebook](https://www.facebook.com/TheWanderingDeer "The Wandering Deer on Facebook")
-
-, and follow her on
-
-[Twitter](https://twitter.com/wanderingdeer "The Wandering Deer on Twitter")
-
-and
-
-[Instagram](http://instagram.com/wanderingdeer# "The Wandering Deer on Instagram")
-
-! Then thank your lucky stars because Vivika is gifting the winner of this raffle a cutie to call your own! One handmade little penguin, in the color of your choosing!
+After you’ve checked out her [Etsy](https://www.etsy.com/shop/TheWanderingDeer "The Wandering Deer on Etsy") shop, pop by her [blog](http://thewanderingdeer.blogspot.com/ "The Wandering Deer"), like her on [Facebook](https://www.facebook.com/TheWanderingDeer "The Wandering Deer on Facebook"), and follow her on [Twitter](https://twitter.com/wanderingdeer "The Wandering Deer on Twitter") and [Instagram](http://instagram.com/wanderingdeer# "The Wandering Deer on Instagram")! Then thank your lucky stars because Vivika is gifting the winner of this raffle a cutie to call your own! One handmade little penguin, in the color of your choosing!
 
 \*Giveaway open internationally. Enter to win until Monday, March 24th at 11:59 PM EST. Winner announced Tuesday! Please check the Terms & Conditions for more rules.
 

@@ -57,9 +57,7 @@ The amount for each ingredient will depend on how much you are cooking, so I did
 
 - Season each side of each breast with salt, pepper, onion powder, garlic powder and paprika (just a sprinkle of each, to taste).
 
-- Line up three bowls, and place the flour, eggs (remember to scramble them!), and breadcrumbs in them, respectively.
-
-  _Tip: Remember “F-E-B-ruary”: F(lour)-E(ggs)-B(readcrumbs)_
+- Line up three bowls, and place the flour, eggs (remember to scramble them!), and breadcrumbs in them, respectively. _Tip: Remember “F-E-B-ruary”: F(lour)-E(ggs)-B(readcrumbs)_
 
 - Add olive oil to your pan, enough to cover the entire bottom of the pan and then some. Maybe about half an inch of oil deep. Turn on low heat and let it start warming up.
 
@@ -79,9 +77,7 @@ The amount for each ingredient will depend on how much you are cooking, so I did
 
 - Transfer to a clean plate that is covered in paper towels, to soak up the oil. Make sure you place the breast honey-side-up, so it doesn’t stick to the paper!
 
-- Repeat for all breasts, cooking a few at a time. Feel free to use your tongs to occasionally lift up the chicken and check for doneness on other side. Add oil to the pan if necessary, but remember to let it catch back up to the correct heat before adding more chicken.
-
-  _If you ever end up with soggy chicken cutlets, it is because your oil was not hot enough!_
+- Repeat for all breasts, cooking a few at a time. Feel free to use your tongs to occasionally lift up the chicken and check for doneness on other side. Add oil to the pan if necessary, but remember to let it catch back up to the correct heat before adding more chicken. _If you ever end up with soggy chicken cutlets, it is because your oil was not hot enough!_
 
 - Let chicken cool on the paper towels until ready to eat. It’s delicious hot with mashed potatoes and carrots, cold the next day on a sandwich, or with cheese for chicken parm! YUM!
 

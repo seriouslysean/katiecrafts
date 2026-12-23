@@ -23,8 +23,4 @@ tags:
     name: "wordless wednesday"
 ---
 
-Trying something new for “Wordless Wednesday”: having less than three paragraphs of words! Lucky and Mabel only
-
-_JUST_
-
-started loving each other after 3 years of living together! I hope when the cold weather goes away, their love for snuggles doesn’t!
+Trying something new for “Wordless Wednesday”: having less than three paragraphs of words! Lucky and Mabel only _JUST_ started loving each other after 3 years of living together! I hope when the cold weather goes away, their love for snuggles doesn’t!

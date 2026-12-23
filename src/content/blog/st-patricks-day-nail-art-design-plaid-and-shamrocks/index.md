@@ -29,19 +29,7 @@ tags:
     name: "st. patricks day"
 ---
 
-Tomorrow is Saint Patrick’s Day (and today is my baby cat’s 10th birthday!) I recently saw a really cute design by
-
-**CutePolish**
-
-on
-
-**YouTube**
-
-(one of my favorite channels!) where she showed a design called
-
-[**“Lucky Green Plaid Nails.”**](https://www.youtube.com/watch?v=fmkZbglUOBw "Cute Polish Lucky Green Plaid Nails on YouTube")
-
-I really liked it for the upcoming holiday, so I made a few changes and came up with my own similar design, inspired by hers!
+Tomorrow is Saint Patrick’s Day (and today is my baby cat’s 10th birthday!) I recently saw a really cute design by **CutePolish** on **YouTube** (one of my favorite channels!) where she showed a design called [**“Lucky Green Plaid Nails.”**](https://www.youtube.com/watch?v=fmkZbglUOBw "Cute Polish Lucky Green Plaid Nails on YouTube") I really liked it for the upcoming holiday, so I made a few changes and came up with my own similar design, inspired by hers!
 
 ## Materials:
 

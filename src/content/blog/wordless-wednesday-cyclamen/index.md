@@ -23,10 +23,6 @@ tags:
     name: "wordless wednesday"
 ---
 
-Remember a few weeks back when I visited
-
-**[Longwood Gardens](/blog/a-longwood-christmas/)**
-
-? I snapped this gorgeous photo of hot pinkish purple-y cyclamen in the Conservatory and I’ve been waiting to share it! I love the white/silver succulents they paired them with, too. It really makes them pop!
+Remember a few weeks back when I visited **[Longwood Gardens](/blog/a-longwood-christmas/)**? I snapped this gorgeous photo of hot pinkish purple-y cyclamen in the Conservatory and I’ve been waiting to share it! I love the white/silver succulents they paired them with, too. It really makes them pop!
 
 How is your Wednesday going so far?

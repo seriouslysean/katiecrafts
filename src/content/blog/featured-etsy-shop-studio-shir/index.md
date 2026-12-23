@@ -35,19 +35,7 @@ tags:
     name: "studio shir"
 ---
 
-Today’s featured shop is all the way from Isreal! Her name is
-
-**Shir**
-
-and her Etsy shop,
-
-[**Studio Shir**](https://www.etsy.com/il-en/shop/StudioShir?ref=si_shop "Studio Shir on Etsy")
-
-, is filled with adorably designed notebooks, cards, digital downloads and more! Check out our interview below and download a very special gift that Shir made
-
-_JUST_
-
-for Katie Crafts readers: printable banners and instructions on how to make them!
+Today’s featured shop is all the way from Isreal! Her name is **Shir** and her Etsy shop, [**Studio Shir**](https://www.etsy.com/il-en/shop/StudioShir?ref=si_shop "Studio Shir on Etsy"), is filled with adorably designed notebooks, cards, digital downloads and more! Check out our interview below and download a very special gift that Shir made _JUST_ for Katie Crafts readers: printable banners and instructions on how to make them!
 
 ##
 
@@ -89,19 +77,7 @@ Now here is everything you need to get the same ADORABLE flags from the featured
 
 ![Featured Etsy Shop: Studio Shir](./11.jpg)
 
-Please click through to
-
-[**Shir’s Etsy shop**](https://www.etsy.com/il-en/shop/StudioShir?ref=si_shop# "Studio Shir on Etsy")
-
-and fave a few items to spread the love! Then
-
-_click here to download her adorable printable flags for FREE_
-
-! These banners are not available for purchase in Shir’s shop: she made them special JUST for you guys! Use the password
-
-**studioshir**
-
-when prompted to complete the download! Just be sure to follow the rules below first. 🙂
+Please click through to [**Shir’s Etsy shop**](https://www.etsy.com/il-en/shop/StudioShir?ref=si_shop# "Studio Shir on Etsy") and fave a few items to spread the love! Then _click here to download her adorable printable flags for FREE_! These banners are not available for purchase in Shir’s shop: she made them special JUST for you guys! Use the password **studioshir** when prompted to complete the download! Just be sure to follow the rules below first. 🙂
 
 - _You may print as many copies as you like._
 - _For personal use only._

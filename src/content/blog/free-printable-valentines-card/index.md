@@ -28,8 +28,4 @@ Happy (almost) Valentine’s Day! Though it isn’t Freebie Friday yet, I’m po
 
 ![](./img-0953.jpg)
 
-You can download the
-
-**free printable card right here**
-
-, and follow instructions below to fold it properly. Enjoy!
+You can download the **free printable card right here**, and follow instructions below to fold it properly. Enjoy!

@@ -29,21 +29,9 @@ tags:
 
 _?On the sixth day of Christmas, Katie Crafts gave to me…?_
 
-A Krampus filled treasury that’s creepy! Sometimes it isn’t Santa Claus that comes down your chimney… sometimes it’s KRAMPUS! Check out this wonderful Holiday Devil themed treasury courtesy of
+A Krampus filled treasury that’s creepy! Sometimes it isn’t Santa Claus that comes down your chimney… sometimes it’s KRAMPUS! Check out this wonderful Holiday Devil themed treasury courtesy of [Kaitlin Statz](https://www.etsy.com/shop/StatzInk).
 
-[Kaitlin Statz](https://www.etsy.com/shop/StatzInk)
-
-.
-
-I’m SO excited to see the Krampus Movie that just came out on Friday! Hopefully the Husband and I can take a break over the next week and sneak off to the movie theater. It’s going to be amazing- I just know it. If you love creepy twists on things too, you’ll love this Krampus-y shopping list!
-
-[Check out the original treasury here](https://www.etsy.com/treasury/NzExODgwNTR8MjcyODAzODEzOA/greeting-from-krampus)
-
-and shop each item below. Be sure to also check out Kaitlin’s own awesome Etsy shop,
-
-[Statz Ink](https://www.etsy.com/shop/StatzInk)
-
-!
+I’m SO excited to see the Krampus Movie that just came out on Friday! Hopefully the Husband and I can take a break over the next week and sneak off to the movie theater. It’s going to be amazing- I just know it. If you love creepy twists on things too, you’ll love this Krampus-y shopping list! [Check out the original treasury here](https://www.etsy.com/treasury/NzExODgwNTR8MjcyODAzODEzOA/greeting-from-krampus) and shop each item below. Be sure to also check out Kaitlin’s own awesome Etsy shop, [Statz Ink](https://www.etsy.com/shop/StatzInk)!
 
 1. [100 Proof Press](https://www.etsy.com/listing/255793912/krampus-wood-mounted-rubber-stamp-4541?ref=tre-2728038138-1)
 2. [Shabbey Abbey](https://www.etsy.com/listing/213168753/krampus-accent-pillow-linen-and-burlap?ref=tre-2728038138-2)
@@ -64,12 +52,6 @@ and shop each item below. Be sure to also check out Kaitlin’s own awesome Etsy
 
 Thanks again for sharing this treasury, Kaitlin!
 
-If you haven’t entered our
+If you haven’t entered our [12 Days of Christmas giveaways](/blog/holiday-baking-giveaway-pb-cookie-recipe/) yet, make sure you do it this week! All of them end on 12/12 at 11:59PM ET! Good luck!
 
-[12 Days of Christmas giveaways](/blog/holiday-baking-giveaway-pb-cookie-recipe/)
-
-yet, make sure you do it this week! All of them end on 12/12 at 11:59PM ET! Good luck!
-
-> _Christmas border_
->
-> _[Designed by Freepik](http://www.freepik.com/free-vector/hand-drawn-christmas-borders_825050.htm)_
+> _Christmas border [Designed by Freepik](http://www.freepik.com/free-vector/hand-drawn-christmas-borders_825050.htm)_

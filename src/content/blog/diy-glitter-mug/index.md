@@ -37,11 +37,7 @@ tags:
     name: "tutorial"
 ---
 
-Glitter may be the “herpes” of the craft world, but I love it just the same! I’ve been glittering everything lately, and thought I would show you guys how to do it as well. You can do ANY shape you like, or even your initial if you prefer. I have several mugs with “K” already on them, so I decided I’d do something to celebrate today, St. Patrick’s Day: a 4 leaf clover! Let’s whip out the
-
-**[stencil we made yesterday](/blog/how-to-make-an-adhesive-stencil-two-ways/)**
-
-and get to work!
+Glitter may be the “herpes” of the craft world, but I love it just the same! I’ve been glittering everything lately, and thought I would show you guys how to do it as well. You can do ANY shape you like, or even your initial if you prefer. I have several mugs with “K” already on them, so I decided I’d do something to celebrate today, St. Patrick’s Day: a 4 leaf clover! Let’s whip out the **[stencil we made yesterday](/blog/how-to-make-an-adhesive-stencil-two-ways/)** and get to work!
 
 Just because I made a shamrock for my mug, doesn’t make this a St. Paddy’s Day craft exclusively- as I said you can do anything your heart desires! You can even glitter just the bottom half of the mug instead of a shape if you like. Tips for that are at the bottom of the page.
 
@@ -49,11 +45,7 @@ Just because I made a shamrock for my mug, doesn’t make this a St. Paddy’s D
 
 - Adhesive stencil\*
 
-- Glitter in your choice of color (I used
-
-  **[Martha Stewart’s Iridescent Glitter](http://amzn.to/1T8BOch)**
-
-  again!)
+- Glitter in your choice of color (I used **[Martha Stewart’s Iridescent Glitter](http://amzn.to/1T8BOch)** again!)
 
 - Mod Podge, Gloss
 
@@ -65,29 +57,13 @@ Just because I made a shamrock for my mug, doesn’t make this a St. Paddy’s D
 
 - Paper
 
-\*
-
-_Make your own adhesive stencil by hand_
-
-or
-
-_use your Silhouette Cameo machine to craft one_
-
-!
-
-**[Click here to learn how to make an adhesive stencil by hand or with your Cameo!](/blog/how-to-make-an-adhesive-stencil-two-ways/)**
+\*_Make your own adhesive stencil by hand_ or _use your Silhouette Cameo machine to craft one_! **[Click here to learn how to make an adhesive stencil by hand or with your Cameo!](/blog/how-to-make-an-adhesive-stencil-two-ways/)**
 
 ## Instructions:
 
 - Pick where on your mug you would like the image to be. Take into account whether you are right- or left-handed. When you bring the mug up to your mouth, only one side of the mug shows (while the other is hidden). You want the design to be on the correct side so everyone around you can enjoy the cuteness too!
 
-* _Slowly_
-
-  and
-
-  _gently_
-
-  place your adhesive stencil down on your mug. You may need to pull it up and re-lay it a couple of times to get it perfect. That’s why contact paper stencils are so great! They aren’t going to permanently stick to your mug instantly thus they give you the flexibility to shift things if needed.
+* _Slowly_ and _gently_ place your adhesive stencil down on your mug. You may need to pull it up and re-lay it a couple of times to get it perfect. That’s why contact paper stencils are so great! They aren’t going to permanently stick to your mug instantly thus they give you the flexibility to shift things if needed.
 
 * Be sure all the inside parts of the stencil are totally flat and adhered to the mug.
 
@@ -135,16 +111,8 @@ _use your Silhouette Cameo machine to craft one_
 
 - Really want to try this tutorial but don’t want to ruin one of the pretty coffee mugs in your cabinet? I got this one for a dollar at Ikea! There are usually also really nice ones at your local Dollar store too! They do the job perfectly. The Dollar Tree is also where I buy my contact paper!
 
-- Don’t forget to
+- Don’t forget to _wash your foam brush_ in between layers! It starts to dry pretty quickly and once it does, there is no bringing it back to life.
 
-  _wash your foam brush_
-
-  in between layers! It starts to dry pretty quickly and once it does, there is no bringing it back to life.
-
-- These mugs are
-
-  **HAND WASH ONLY**
-
-  !!!! Do not put in dishwasher, do not let soak in water. Simply hand wash the inside. The sealant on the outside will keep the glitter from falling all over the place, but if hot water is blasted on it or it’s soaked for a period of time, it will sadly come off. There IS a dishwasher safe version of Mod Podge that will hold up better, but it takes 28 days to cure before it can be used/washed. If you are that patient, that’s awesome! I am not. 😉
+- These mugs are **HAND WASH ONLY**!!!! Do not put in dishwasher, do not let soak in water. Simply hand wash the inside. The sealant on the outside will keep the glitter from falling all over the place, but if hot water is blasted on it or it’s soaked for a period of time, it will sadly come off. There IS a dishwasher safe version of Mod Podge that will hold up better, but it takes 28 days to cure before it can be used/washed. If you are that patient, that’s awesome! I am not. 😉
 
 What will you glitter on your mug?

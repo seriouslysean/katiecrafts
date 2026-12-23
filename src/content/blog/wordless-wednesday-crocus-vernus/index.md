@@ -27,11 +27,7 @@ tags:
 
 It FINALLY feels like Spring outside!!! I feel like it’s been forever. This week, Husband and I actually walked to the coffee shop without coats. It was glorious! Tulips are beginning to bloom all over and I can’t wait to see more flowers begin to bud.
 
-All the pretty flowers made me remember this photo I took of these gorgeous Spring Crocuses at the
-
-[**Flower Show**](/blog/philly-flower-show-2015-recap/ "Philly Flower Show 2015 Recap")
-
-. Aren’t they lovely?! It is one of my favorite pics from that day. The purple and white petals are just so pretty.
+All the pretty flowers made me remember this photo I took of these gorgeous Spring Crocuses at the [**Flower Show**](/blog/philly-flower-show-2015-recap/ "Philly Flower Show 2015 Recap"). Aren’t they lovely?! It is one of my favorite pics from that day. The purple and white petals are just so pretty.
 
 I just planted Gladiolus bulbs that will hopefully bring a little color to our front and back patios, but sadly I don’t think any were purple. We’ll see when (if) they bloom!
 

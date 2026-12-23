@@ -23,17 +23,11 @@ tags:
     name: "tutorial"
 ---
 
-It’s May! Not only is it
-
-[**Brain Tumor Awareness Month**](http://braintumor.org/)_(GO GREY IN MAY!!!),_
-
-but Mother’s Day is just next week! Here are ten really adorable (and easy, and fun) DIYs that you totally have time to do before next Sunday. Your Mom will love them!
+It’s May! Not only is it [**Brain Tumor Awareness Month**](http://braintumor.org/) _(GO GREY IN MAY!!!),_ but Mother’s Day is just next week! Here are ten really adorable (and easy, and fun) DIYs that you totally have time to do before next Sunday. Your Mom will love them!
 
 Whether you like to sew or are more handy with your glue gun, like turning pretty old vintage items into new upcycled gifts or prefer natural handmade beauty products- there is a tutorial for everyone! My mom would have loved receiving any of these things, so I bet you’ll find something you like for yours too. Enjoy!
 
-1. [**DIY Flip Flops**](/blog/diy-flip-flops-tutorial/)
-
-   (Perfect for the Summer!)
+1. [**DIY Flip Flops**](/blog/diy-flip-flops-tutorial/) (Perfect for the Summer!)
 
 2. **[Vintage Hair Comb](/blog/diy-hair-combs-from-brooches/)**
 
@@ -49,12 +43,8 @@ Whether you like to sew or are more handy with your glue gun, like turning prett
 
 8. **[Lavender Sachets](/blog/lavender-heart-sachets/)**
 
-9. [**Mason Jars Gifts**](/blog/wedding-mason-jars-3-diys/)
+9. [**Mason Jars Gifts**](/blog/wedding-mason-jars-3-diys/): Candles, Candy Jars, and Lemon Rosemary Sea Salt Shaker (plus recipe!)
 
-   : Candles, Candy Jars, and Lemon Rosemary Sea Salt Shaker (plus recipe!)
-
-10. [**Tulle Pom-Pom Flowers**](/blog/5-minute-tulle-pom-pom-flowers/)
-
-    (Make her a bouquet with these!)
+10. [**Tulle Pom-Pom Flowers**](/blog/5-minute-tulle-pom-pom-flowers/) (Make her a bouquet with these!)
 
 What are you giving your mom this Mother’s Day?

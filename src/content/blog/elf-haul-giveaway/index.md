@@ -35,11 +35,7 @@ tags:
 
 _?On the first day of Christmas, Katie Crafts gave to me…?_
 
-A big
-
-[E.L.F. Cosmetics](http://www.elfcosmetics.com/)
-
-giveaway to kick off the holiday season! Since the 12 days of Christmas span over two weeks time, I’ve decided to split things up a bit. This first week is going to be all about the giveaways! That way you have some time to enter. Next week will be filled with DIYs, shopping and more!
+A big [E.L.F. Cosmetics](http://www.elfcosmetics.com/) giveaway to kick off the holiday season! Since the 12 days of Christmas span over two weeks time, I’ve decided to split things up a bit. This first week is going to be all about the giveaways! That way you have some time to enter. Next week will be filled with DIYs, shopping and more!
 
 Today’s giveaway is a great bundle of loot from e.l.f.! Eyes Lips Face is one of my favorite beauty companies. They have great products and they are so affordable. That’s why I got extras of all my favorite items to share with you today! You’ll get a complete natural look perfect for the holidays, or you can wrap them each separately and use them for fun stocking stuffers!
 
@@ -67,8 +63,6 @@ One lucky winner will receive all of the following:
 
 Raffle open to US residents only. (Sorry! 🙁 Shipping nail polish out of the country can be tricky!) Must be 18 or older to enter. No bots or fake accounts. All entries are verified. Please read Rafflecopter terms and conditions.
 
-Giveaway ends at 11:59 PM ET on 12/12/15! Good luck! And don’t forget to come back tomorrow for
-
-_another giveaway!_
+Giveaway ends at 11:59 PM ET on 12/12/15! Good luck! And don’t forget to come back tomorrow for _another giveaway!_
 
 [a Rafflecopter giveaway](http://www.rafflecopter.com/rafl/display/64ecfabc28/)

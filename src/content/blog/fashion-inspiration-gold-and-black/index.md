@@ -33,11 +33,7 @@ tags:
 
 I’ve always loved the combination of black and gold together! It looks so classy and fun no matter what the occasion is. I put together this super cute look of items I totally love and wish I could have! The purse from Target is currently on sale, so there’s a very good chance I WILL in fact grab that while before it’s gone!
 
-My
-
-_[triangle earrings from Etsy](https://www.etsy.com/listing/192750689/triangle-earrings-geometric-simplistic "Triangle Earrings by Katie Crafts on Etsy")_
-
-are the perfect start to a great black and gold look! The pants are super cute too (though probably too skinny for me), and have gold zippered hardware on the sides that you can’t see in this picture. Be sure to check out each of the items below for more photos and to see where you can purchase them yourselves!
+My _[triangle earrings from Etsy](https://www.etsy.com/listing/192750689/triangle-earrings-geometric-simplistic "Triangle Earrings by Katie Crafts on Etsy")_ are the perfect start to a great black and gold look! The pants are super cute too (though probably too skinny for me), and have gold zippered hardware on the sides that you can’t see in this picture. Be sure to check out each of the items below for more photos and to see where you can purchase them yourselves!
 
 [Biker Jacket: Topshop](http://www.topshop.com/en/tsuk/product/clothing-427/jackets-coats-2390889/rock-out-crepe-biker-jacket-by-jovonna-2825887?bi=201\&ps=200 "Biker Jacket on Topshop")
 

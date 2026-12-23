@@ -27,11 +27,7 @@ tags:
 
 Project: Heart Pillow with Pocket Tutorial
 
-It’s the second week of January, so naturally it’s time to start our
-
-_Valentine’s Day_
-
-projects! This little sewing project is a quick work up, and perfect for any beginner- even your crafty kid! Use it to deliver a sweet little note to your Valentine, or perhaps a few treats for your loved one!
+It’s the second week of January, so naturally it’s time to start our _Valentine’s Day_ projects! This little sewing project is a quick work up, and perfect for any beginner- even your crafty kid! Use it to deliver a sweet little note to your Valentine, or perhaps a few treats for your loved one!
 
 ## Materials:
 
@@ -43,9 +39,7 @@ projects! This little sewing project is a quick work up, and perfect for any beg
 
 - Fabric in desired pattern and size
 
-- [Poly-Fil](http://amzn.to/1sdaUiy "Poly-Fil")
-
-  / stuffing
+- [Poly-Fil](http://amzn.to/1sdaUiy "Poly-Fil") / stuffing
 
 - Scissors
 
@@ -63,17 +57,9 @@ projects! This little sewing project is a quick work up, and perfect for any beg
 
 - Fold over the edge you just cut about a half inch and pin. Sew across to make a small hem. I used a zig zag stitch to make it a little cuter! Leave the other two sides alone.
 
-- Lay the pocket right side
+- Lay the pocket right side _up_ on top of the piece you chose for your front (also right side up) so that it looks just how you want the finished product to be.
 
-  _up_
-
-  on top of the piece you chose for your front (also right side up) so that it looks just how you want the finished product to be.
-
-- Lay the back heart fabric piece right side
-
-  _down_
-
-  on top of the other two pieces, enveloping the pocket. Make sure all edges are matched up and pin all the way around.
+- Lay the back heart fabric piece right side _down_ on top of the other two pieces, enveloping the pocket. Make sure all edges are matched up and pin all the way around.
 
 - Use a straight stitch all the way around the heart to sew together all three pieces, leaving a small opening somewhere on the pillow for turning. I left my opening on the top to make it easier.
 

@@ -31,11 +31,7 @@ tags:
 
 As I mentioned in a previous post, I’m a little anchor obsessed right now! With that in mind, I scoured other Etsy shops for fun anchor themed items: art, jewelry, home decor and more. I hope you like the treasury I put together!
 
-If you love the items above and want to check out the individual shops, you can find them each below! For a direct link to the treasury (to leave it some love!) you can
-
-**[see it here on Etsy](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNjMwODczOA/anchors-away "Anchor's Away on Etsy")**
-
-.
+If you love the items above and want to check out the individual shops, you can find them each below! For a direct link to the treasury (to leave it some love!) you can **[see it here on Etsy](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNjMwODczOA/anchors-away "Anchor's Away on Etsy")**.
 
 1. [Kitty Meow Boutique](https://www.etsy.com/listing/100045726/navy-anchor-cards-you-are-my-anchor-qty?ref=tre-2726308738-1 "Kitty Meow Boutique Anchor Card")
 2. [Clair Ashley](https://www.etsy.com/listing/66864390/anchor-ring-hand-stamped-ring-nautical?ref=tre-2726308738-2 "Clair Ashley Anchor Ring")

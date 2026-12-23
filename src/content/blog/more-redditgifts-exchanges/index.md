@@ -21,15 +21,7 @@ tags:
     name: "swap"
 ---
 
-Sooo I may have just participated in two
-
-[**redditgifts exchanges**](https://www.redditgifts.com/exchanges "Redditgifts Exchanges")
-
-a mere month ago, but they just announced a
-
-**_dozen_**
-
-new ones and I’m in love with 7 of them. OF COURSE I won’t participate in all seven (I don’t have that kind of money!), but I have to do at least one, or two, or three. Okay, I’m a monster.
+Sooo I may have just participated in two [**redditgifts exchanges**](https://www.redditgifts.com/exchanges "Redditgifts Exchanges") a mere month ago, but they just announced a **_dozen_** new ones and I’m in love with 7 of them. OF COURSE I won’t participate in all seven (I don’t have that kind of money!), but I have to do at least one, or two, or three. Okay, I’m a monster.
 
 Here are my contenders:
 
@@ -61,10 +53,6 @@ Now do you see my dilemma? Here are my reasons for wanting to participate in eac
 
 I’ve already decided I’ll definitely do Fabric (I have so much in my stash already that I can share! SO MUCH!) and Magnets (it’s the smallest/cheapest of the exchanges so pretty easy), but I’m contemplating another. Yarn or snacks? I think that’s the question. HELP ME PICK!
 
-And sign up for
-
-[**redditgifts**](https://www.redditgifts.com/exchanges "Redditgifts Exchanges")
-
-and participate in a gift exchange! It’s so much fun sending presents out to strangers and waiting for mystery mail to arrive to your house too!
+And sign up for [**redditgifts**](https://www.redditgifts.com/exchanges "Redditgifts Exchanges") and participate in a gift exchange! It’s so much fun sending presents out to strangers and waiting for mystery mail to arrive to your house too!
 
 If you’re signing up, which are you picking? And which should I do!?

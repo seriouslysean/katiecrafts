@@ -29,11 +29,7 @@ tags:
 
 As you can tell by my previous posts, Fall is my absolute favorite! While I’m not quite ready to get back full time to blogging (unpacking rules my life right now), I thought I’d take a break and peruse all the fine wares on Etsy that are dedicated to the Autumn.
 
-You can check out the
-
-_[original treasury right here](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNDI5NjcyNw/fall-faves "Etsy Treasury: Fall Faves by Katie Crafts"),_
-
-and you’ll find a list of the above shops below! How cute are these items! I want them ALL!! Pop in to these shops and fave an item or two- these talented Etsy artists certainly deserve it!
+You can check out the _[original treasury right here](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNDI5NjcyNw/fall-faves "Etsy Treasury: Fall Faves by Katie Crafts"),_ and you’ll find a list of the above shops below! How cute are these items! I want them ALL!! Pop in to these shops and fave an item or two- these talented Etsy artists certainly deserve it!
 
 1. [Chics Who Craft](https://www.etsy.com/listing/162597512/fall-burlap-banner-fall-sign?ref=listing-shop-header-0 "Chics Who Craft on Etsy")
 2. [CCWD](https://www.etsy.com/listing/106841771/primitive-candy-corn-shelf-sitter?ref=sr_gallery_27\&ga_search_query=fall\&ga_show_panel=true\&ga_page=2\&ga_search_type=all\&ga_view_type=gallery "CCWD on Etsy")

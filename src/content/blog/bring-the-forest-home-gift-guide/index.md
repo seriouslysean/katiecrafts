@@ -25,21 +25,9 @@ tags:
     name: "treasury"
 ---
 
-Did you totally love the
+Did you totally love the [Krampus treasury](/blog/greetings-from-krampus/) last week? Me too! That’s why I was super excited when [Kaitlin of Statz Ink](https://www.etsy.com/shop/StatzInk) shared a new gift guide with me. This one is called Bring the Forest Home, and it’s filled with many wonderful treasures. Get to shopping below!
 
-[Krampus treasury](/blog/greetings-from-krampus/)
-
-last week? Me too! That’s why I was super excited when
-
-[Kaitlin of Statz Ink](https://www.etsy.com/shop/StatzInk)
-
-shared a new gift guide with me. This one is called Bring the Forest Home, and it’s filled with many wonderful treasures. Get to shopping below!
-
-I really enjoy the warm earthy feel of this treasury. Which beautiful handmade trinket is your favorite? I’m loving the wooden cuff bracelet! So cute!
-
-_[Shop the full treasury on Etsy right here](https://www.etsy.com/treasury/NzExODgwNTR8MjcyNTUxOTczMw/bring-the-forest-home)_
-
-and click each link below to go to the individual shops. Enjoy!
+I really enjoy the warm earthy feel of this treasury. Which beautiful handmade trinket is your favorite? I’m loving the wooden cuff bracelet! So cute! _[Shop the full treasury on Etsy right here](https://www.etsy.com/treasury/NzExODgwNTR8MjcyNTUxOTczMw/bring-the-forest-home)_ and click each link below to go to the individual shops. Enjoy!
 
 1. [Waldwerkelei](https://www.etsy.com/listing/248621705/birch-forest-led-lamp?ref=tre-2725519733-1)
 2. [Mama Sherry’s Knit Shack](https://www.etsy.com/listing/225556911/hand-knitted-cozy-multicolored-throw-or?ref=tre-2725519733-2)

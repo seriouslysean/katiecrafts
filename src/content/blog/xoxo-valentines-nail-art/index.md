@@ -27,11 +27,7 @@ tags:
 
 XOXO Valentine’s Nail Art Design
 
-In case you missed it, yesterday I was lucky enough to be a guest blogger over at
-
-[**The Art and Tree Chatter of Aquariann**](http://blog.aquariann.com/2015/02/valentine-manicure-heart-nail-art.html "Valentine Manicure Heart Nail Art on Aquariann")
-
-! It’s Kristin (Miss Aquariann herself)’s birthday week so I was happy to jump in with a Manicure Monday post sharing a cute nail art design I plan on wearing this Valentine’s Day. I will re-post it below now, so you guys can see it too!
+In case you missed it, yesterday I was lucky enough to be a guest blogger over at [**The Art and Tree Chatter of Aquariann**](http://blog.aquariann.com/2015/02/valentine-manicure-heart-nail-art.html "Valentine Manicure Heart Nail Art on Aquariann")! It’s Kristin (Miss Aquariann herself)’s birthday week so I was happy to jump in with a Manicure Monday post sharing a cute nail art design I plan on wearing this Valentine’s Day. I will re-post it below now, so you guys can see it too!
 
 ## Materials:
 
@@ -45,11 +41,7 @@ In case you missed it, yesterday I was lucky enough to be a guest blogger over a
 
 - Clear top coat
 
-- Nail art pen in blue or black (I used one from
-
-  [**Sally Hansen**](http://amzn.to/1Ccftzw "Sally Hansen Nail Art Pen in Black on Amazon")
-
-  )
+- Nail art pen in blue or black (I used one from [**Sally Hansen**](http://amzn.to/1Ccftzw "Sally Hansen Nail Art Pen in Black on Amazon"))
 
 ## Instructions:
 
@@ -75,10 +67,6 @@ You can tell this my right hand by how terrible the writing is on it!
 
 ![XOXO Valentine's Nail Art Design by](./valentines-nails-5.jpg)
 
-I know these won’t last all the way until Saturday, but I’m going to try to extend their life with extra care over the next 6 days! They’re too cute not to wear for V-Day! Be sure to drop by the original post over at
-
-[**Aquariann**](http://blog.aquariann.com/2015/02/valentine-manicure-heart-nail-art.html "Valentine Manicure Heart Nail Art on Aquariann")
-
-and wish her a happy birthday!
+I know these won’t last all the way until Saturday, but I’m going to try to extend their life with extra care over the next 6 days! They’re too cute not to wear for V-Day! Be sure to drop by the original post over at [**Aquariann**](http://blog.aquariann.com/2015/02/valentine-manicure-heart-nail-art.html "Valentine Manicure Heart Nail Art on Aquariann") and wish her a happy birthday!
 
 How are you doing your nails this Valentine’s?

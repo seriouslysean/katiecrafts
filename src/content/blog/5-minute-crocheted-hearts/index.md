@@ -34,17 +34,7 @@ tags:
 
 Project: 5 Minute Crocheted Hearts
 
-**\&#xA;**
-
-Continuing Valentine’s themes this week, here is a super simple crochet pattern for mini crocheted hearts! Each one takes only
-
-**FIVE**
-
-minutes to make. Make as many as you like in all different colors! Turn them in to ornaments, string them together to make door banners, use them as decoration on your homemade
-
-[**Valentine’s cards**](/blog/valentines-cards/ "Valentine’s Cards")
-
-– so many options!
+Continuing Valentine’s themes this week, here is a super simple crochet pattern for mini crocheted hearts! Each one takes only **FIVE** minutes to make. Make as many as you like in all different colors! Turn them in to ornaments, string them together to make door banners, use them as decoration on your homemade [**Valentine’s cards**](/blog/valentines-cards/ "Valentine’s Cards")– so many options!
 
 Materials:
 

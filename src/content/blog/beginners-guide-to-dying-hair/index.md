@@ -53,31 +53,13 @@ Obviously, you should always follow the directions on your box/jar/etc. of dye, 
 
 - Old shirt that you don’t mind getting stained
 
-\*You want something with a developer in it that will lighten your hair, which some brands market as “high-lift”. I like L’Oreal brand dyes because they don’t drip much and don’t damage my hair like other brands do, but you can use what you like… as long as it lightens! I used
-
-_L’Oreal Excellence_
-
-in
-
-_Extra Light Natural Blonde._
+\*You want something with a developer in it that will lighten your hair, which some brands market as “high-lift”. I like L’Oreal brand dyes because they don’t drip much and don’t damage my hair like other brands do, but you can use what you like… as long as it lightens! I used _L’Oreal Excellence_ in _Extra Light Natural Blonde._
 
 ![Beginner's Guide to Hair Dye by](./beginners-guide-to-hair-dye-3.jpg)
 
 ![Beginner's Guide to Hair Dye by](./beginners-guide-to-hair-dye-4.jpg)
 
-\*\*I have tried Manic Panic, Special Effects and various other fun colored dyes over the years, but
-
-[**Jerome Russell**](http://amzn.to/1LC4l4d "Jerome Russel Hair Color on Amazon")
-
-is my favorite! It stays in my hair longer and is brighter than others I’ve tried. Also, it smells really good. Like some kind of candy or something that I can’t put my finger on. I definitely recommend it. I used
-
-_Jerome Russell Punky Colour_
-
-in
-
-_Vermillion Red_
-
-for this tutorial. My sister has used the Purple in the past and it was great too.
+\*\*I have tried Manic Panic, Special Effects and various other fun colored dyes over the years, but [**Jerome Russell**](http://amzn.to/1LC4l4d "Jerome Russel Hair Color on Amazon") is my favorite! It stays in my hair longer and is brighter than others I’ve tried. Also, it smells really good. Like some kind of candy or something that I can’t put my finger on. I definitely recommend it. I used _Jerome Russell Punky Colour_ in _Vermillion Red_ for this tutorial. My sister has used the Purple in the past and it was great too.
 
 ## Instructions:
 

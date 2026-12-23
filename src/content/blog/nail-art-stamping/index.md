@@ -25,15 +25,9 @@ tags:
     name: "stamping"
 ---
 
-A few years ago, Husband bought me a stamping kit to further my nail art obsession. I tried it a few times and did not have much luck. Next week we are going to the
+A few years ago, Husband bought me a stamping kit to further my nail art obsession. I tried it a few times and did not have much luck. Next week we are going to the **2016 [Philadelphia Flower Show](/blog/philly-flower-show-2015-recap/)** (my favorite day of the year!) and I want to have some super cute floral stamped nails for the occasion. I decided I should test out the nail art stamping technique once again!
 
-**2016[Philadelphia Flower Show](/blog/philly-flower-show-2015-recap/)**
-
-(my favorite day of the year!) and I want to have some super cute floral stamped nails for the occasion. I decided I should test out the nail art stamping technique once again!
-
-I’m glad I did because I could clearly see which colors worked together and which did not! I like that each nail has it’s own unique design but they are very dark. For the Flower Show next week, I’ll do a light base coat with darker stamps instead! I’ll be sure to share how that one turns out on my
-
-**[Instagram Page!](https://www.instagram.com/imkatiecrafts/)**
+I’m glad I did because I could clearly see which colors worked together and which did not! I like that each nail has it’s own unique design but they are very dark. For the Flower Show next week, I’ll do a light base coat with darker stamps instead! I’ll be sure to share how that one turns out on my **[Instagram Page!](https://www.instagram.com/imkatiecrafts/)**
 
 ## Materials:
 

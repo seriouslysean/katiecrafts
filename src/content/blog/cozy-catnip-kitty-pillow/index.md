@@ -40,8 +40,6 @@ tags:
 
 Project: Cozy Catnip Kitty Pillow
 
-**\&#xA;**
-
 My cats, Lucky & Mabel, have a few select places they like to sleep: on top of the hamper, on top the chest, on top of clean laundry I just laid out, on top of any project I’m currently working on/my laptop, and in their little kitty bed. It’s a couple years old now and pretty much beat up and hideous. I decided it was time for a new one, one that was pretty to look at and laced with catnip to make them happy!
 
 I wanted to choose a fabric that was super soft on their little kitty paws, so I went with a fun flannel design. The little skulls with hearts in their eyes are also super adorable so I won’t mind looking at it all day on the floor in front of me.
@@ -50,11 +48,7 @@ Besides, the old bed was pretty ugly. In fact, we usually have a blanket coverin
 
 ![Cozy Catnip Kitty Pillow by](./img-1273.jpg)
 
-This whole project took me about
-
-**30 minutes**
-
-to complete, and that includes two breaks for feeding the cats some of the catnip and then picking up the container of catnip after they knocked it over.
+This whole project took me about **30 minutes** to complete, and that includes two breaks for feeding the cats some of the catnip and then picking up the container of catnip after they knocked it over.
 
 ## Materials:
 
@@ -108,29 +102,17 @@ Gently turn the project inside out through the opening so the patterned side is 
 
 ![Cozy Catnip Kitty Pillow by](./img-1225.jpg)
 
-Now it’s time to stuff that pillow up! Fill about halfway with
-
-[fiberfill](http://amzn.to/1fzvyTl "Morning Glory Fiberfill on Amazon")
-
-, then get out your catnip. Take a break to give some to your kitties who will pester you until you do so, then go back to the project.
+Now it’s time to stuff that pillow up! Fill about halfway with [fiberfill](http://amzn.to/1fzvyTl "Morning Glory Fiberfill on Amazon"), then get out your catnip. Take a break to give some to your kitties who will pester you until you do so, then go back to the project.
 
 ![Cozy Catnip Kitty Pillow by](./img-1274.jpg)
 
-I used probably three small handfuls total of
-
-[catnip](http://amzn.to/1moM3pr "Dried Natural Catnip")
-
-in this project, but I have a LOT of it so it wasn’t being too wasteful. Also my cats go CRAZY for it so I wanted to make sure it was throughout the filling. I made sure to sprinkle it and mush it all throughout the stuffing. Then I stuffed it the remainder of the way, and added another sprinkle.
+I used probably three small handfuls total of [catnip](http://amzn.to/1moM3pr "Dried Natural Catnip") in this project, but I have a LOT of it so it wasn’t being too wasteful. Also my cats go CRAZY for it so I wanted to make sure it was throughout the filling. I made sure to sprinkle it and mush it all throughout the stuffing. Then I stuffed it the remainder of the way, and added another sprinkle.
 
 ![Cozy Catnip Kitty Pillow by](./img-1228.jpg)
 
 Yeah, there’s a lot in there.
 
-As for how much
-
-[fiberfill](http://amzn.to/1fzvyTl "Morning Glory Fiberfill on Amazon")
-
-you use for the whole project, that’s up to you. I used probably about a pound of it, maybe a little more. If you want it extra fluffy or tall, use more. If you want it smaller or thinner use less. You’ll know as you start stuffing it how much to use.
+As for how much [fiberfill](http://amzn.to/1fzvyTl "Morning Glory Fiberfill on Amazon") you use for the whole project, that’s up to you. I used probably about a pound of it, maybe a little more. If you want it extra fluffy or tall, use more. If you want it smaller or thinner use less. You’ll know as you start stuffing it how much to use.
 
 ![](./img-1230.jpg)
 

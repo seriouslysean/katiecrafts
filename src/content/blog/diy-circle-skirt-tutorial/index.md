@@ -35,15 +35,9 @@ tags:
 
 Project: DIY Circle Skirt Tutorial
 
-**\&#xA;**
-
 Today, I’m going to teach you the tutorial I’ve been really excited about since the day I learned how to turn on my sewing machine! Circle skirts are one of my favoritest things ever (what girl doesn’t love to twirl?), so I was both happy and terrified to try my hand at making one. I went through many other projects first, biding my time and avoiding making a skirt that I was going to destroy with my lack of skills. I also assumed (incorrectly, might I add!) that all apparel, particularly the circle skirt, would be too hard for my beginner abilities. With summer just around the corner and a new wardrobe quite literally at my fingertips, I decided to bite the bullet and give it a try. I’m so glad I did!
 
-For this project, you’re going to need to do a few calculations. You’ll also need a ton of fabric. Unlike, say, a pencil skirt, which hugs your body and uses only the fabric that measures around you once, the circle skirt needs to spin (in a circle!) and requires a LOT more! Luckily, I found a great coupon over at
-
-[Flipit](http://www.flipit.com/us/joann "Flipit")
-
-to Jo-Ann Fabric, so I was able to get a big discount on my order! Thank goodness, because fabric can get quite expensive. Okay, on to the materials!
+For this project, you’re going to need to do a few calculations. You’ll also need a ton of fabric. Unlike, say, a pencil skirt, which hugs your body and uses only the fabric that measures around you once, the circle skirt needs to spin (in a circle!) and requires a LOT more! Luckily, I found a great coupon over at [Flipit](http://www.flipit.com/us/joann "Flipit") to Jo-Ann Fabric, so I was able to get a big discount on my order! Thank goodness, because fabric can get quite expensive. Okay, on to the materials!
 
 ## Materials:
 
@@ -53,21 +47,7 @@ to Jo-Ann Fabric, so I was able to get a big discount on my order! Thank goodnes
 
 - Measuring tape, sewing machine, tape, paper, matching thread, scissors, iron (optional), pinking shears (optional), pencil/chalk, tons of pins
 
-_Type of fabric:_
-
-I used a
-
-_poly-cotton blend_
-
-(65% Polyester 35% Cotton) for this skirt. It has a little stretch to it and happens to be quite textured, which I couldn’t tell by the photo online. I wasn’t sure I’d like it for a skirt, but I do! It’s mega cute and drapes really well. The other skirt in the featured photo was made with 100%
-
-_Polyester Charmuese-_
-
-and the way it drapes and feels is wonderful! It also has a little stretch, which really helps in this project. Any
-
-_lightweight fabric_
-
-(that won’t bunch or add bulk to the hips) should work!
+_Type of fabric:_ I used a _poly-cotton blend_ (65% Polyester 35% Cotton) for this skirt. It has a little stretch to it and happens to be quite textured, which I couldn’t tell by the photo online. I wasn’t sure I’d like it for a skirt, but I do! It’s mega cute and drapes really well. The other skirt in the featured photo was made with 100% _Polyester Charmuese-_ and the way it drapes and feels is wonderful! It also has a little stretch, which really helps in this project. Any _lightweight fabric_ (that won’t bunch or add bulk to the hips) should work!
 
 ![DIY Circle Skirt Tutorial](./img-3275.jpg)
 
@@ -117,21 +97,11 @@ _Steps on making the skirt:_
 
 - First off, we can cut and sew the elastic and set it aside.
 
-> Using your initial waist measurement
+> Using your initial waist measurement _minus two inches_, measure and cut your elastic.
 >
-> _minus two inches_
->
->, measure and cut your elastic.
->
-> _I’ve read many tutorials that recommend you_
->
-> _**add**inches to the elastic before cutting it. I was weary of this (it is ELASTIC after all, it stretches!) so I went with my initial waist measurement minus one inch, which ended up still being a little loose. On my second skirt I subtracted two inches and it was perfect!_
+> _I’ve read many tutorials that recommend you **add** inches to the elastic before cutting it. I was weary of this (it is ELASTIC after all, it stretches!) so I went with my initial waist measurement minus one inch, which ended up still being a little loose. On my second skirt I subtracted two inches and it was perfect!_
 
-- Fold your elastic in half and do a straight stitch across the open ends, with about a half inch seam allowance. Back stitch, go forward, back stitch and forward again. The most pressure/stretch is going to be on
-
-  _this_
-
-  stitch! If it’s not reinforced, your skirt could fall apart!
+- Fold your elastic in half and do a straight stitch across the open ends, with about a half inch seam allowance. Back stitch, go forward, back stitch and forward again. The most pressure/stretch is going to be on _this_ stitch! If it’s not reinforced, your skirt could fall apart!
 
 - Trim the excess and press open as flat as you can get it. Stitch down if you like. Add label here if you have one!
 
@@ -173,13 +143,7 @@ _Steps on making the skirt:_
 
 ![DIY Circle Skirt Tutorial](./img-3244.jpg)
 
-- If your fabric is wide enough to accommodate one whole circle, you will simply fold your fabric in fourths, lining up the folds with the pattern. If your fabric is
-
-  _not_
-
-  wide enough and you need to make two halves of a circle, fold the fabric (as shown below) in half, lining up the folds with the pattern. Make sure fabric is wrong side up, so that you can make marks on it.
-
-  _\*Tip: use a pencil or chalk to mark folds to be sure everything is even!_
+- If your fabric is wide enough to accommodate one whole circle, you will simply fold your fabric in fourths, lining up the folds with the pattern. If your fabric is _not_ wide enough and you need to make two halves of a circle, fold the fabric (as shown below) in half, lining up the folds with the pattern. Make sure fabric is wrong side up, so that you can make marks on it. _\*Tip: use a pencil or chalk to mark folds to be sure everything is even!_
 
 ![DIY Circle Skirt Tutorial](./circle-skirt-pattern.jpg)
 
@@ -223,19 +187,11 @@ If you have a large donut, you can skip the next two steps!
 
 ![DIY Circle Skirt Tutorial](./img-3261.jpg)
 
-- Pin your elastic in 8 different spots to your skirt opening,
-
-  _on the outside of your fabric_
-
-  (your elastic is going to be a ‘belt’ that is visible, so you want that on the outside, and the fabric on the inside). You’ll need to stretch the elastic to make sure it’s even when you pin it. I pinned it about 1/2 inch to 3/4 of an inch up. It will look ridiculous- but that’s okay!
+- Pin your elastic in 8 different spots to your skirt opening, _on the outside of your fabric_ (your elastic is going to be a ‘belt’ that is visible, so you want that on the outside, and the fabric on the inside). You’ll need to stretch the elastic to make sure it’s even when you pin it. I pinned it about 1/2 inch to 3/4 of an inch up. It will look ridiculous- but that’s okay!
 
 ![DIY Circle Skirt Tutorial](./img-3262.jpg)
 
-- Time to sew! Going slowly with a straight stitch (or zig zag, if that’s what you prefer!), gently
-
-  _stretch_
-
-  the elastic from pin to pin as you sew it on to the fabric underneath. It’s pretty easy, even if it sounds scary.
+- Time to sew! Going slowly with a straight stitch (or zig zag, if that’s what you prefer!), gently _stretch_ the elastic from pin to pin as you sew it on to the fabric underneath. It’s pretty easy, even if it sounds scary.
 
 - _Don’t forget to back stitch!_
 

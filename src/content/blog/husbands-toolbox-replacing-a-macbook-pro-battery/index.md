@@ -31,17 +31,9 @@ Hey everyone, Husband here! Here’s a quick question for you:
 
 > What’s worse than having a laptop battery that lasts for under an hour?
 
-Any takers? A
+Any takers? A **DEAD** laptop battery. That’s what. It just so happens the battery in Katie’s Macbook died a few weeks ago. I figured why not take some photos while I’m fixing it and show you how to do it, too! Before we start, please read this quick disclaimer:
 
-**DEAD**
-
-laptop battery. That’s what. It just so happens the battery in Katie’s Macbook died a few weeks ago. I figured why not take some photos while I’m fixing it and show you how to do it, too! Before we start, please read this quick disclaimer:
-
-__
-
-_**Note:**_
-
-_These instructions are given as-is for replacing a Macbook Pro battery. Please make sure you have some technical knowledge and experience with working with electronics before doing anything to your laptop. We’re not responsible for any issues that arise from following this tutorial. Also, if you have a Macbook, following these instructions will void your warranty. That said, if you’re comfortable with proceeding– onward!_
+_**Note:** These instructions are given as-is for replacing a Macbook Pro battery. Please make sure you have some technical knowledge and experience with working with electronics before doing anything to your laptop. We’re not responsible for any issues that arise from following this tutorial. Also, if you have a Macbook, following these instructions will void your warranty. That said, if you’re comfortable with proceeding– onward!_
 
 ### Step 1
 
@@ -49,11 +41,7 @@ First we’ll start by taking out all of the screws from the back panel. Make su
 
 ### Step 2
 
-These are the tools that I use when taking apart our laptops. You can pick up this exact
-
-[set of screwdrivers](http://amzn.to/17Sjfnf "General Tools & Instruments 690 Mini Screwdriver Set, 10-Piece")
-
-right on Amazon. They have a really neat handle design so that when you’re twisting the screwdriver with your fingers, the end will stay still on your palm.
+These are the tools that I use when taking apart our laptops. You can pick up this exact [set of screwdrivers](http://amzn.to/17Sjfnf "General Tools & Instruments 690 Mini Screwdriver Set, 10-Piece") right on Amazon. They have a really neat handle design so that when you’re twisting the screwdriver with your fingers, the end will stay still on your palm.
 
 ### Step 3
 

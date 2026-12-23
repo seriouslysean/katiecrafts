@@ -38,17 +38,9 @@ tags:
 
 ![](./allyouneedislove-teal-watermark.png)
 
-Happy Friday! Today, February 7th, marks the
+Happy Friday! Today, February 7th, marks the **50th anniversary** of the Beatles first visit to the US! Thus began the Beatles Invasion! What better way to honor the day than with a fun print with their lyrics on it? It would also serve as a lovely gift for your Valentine!
 
-**50th anniversary**
-
-of the Beatles first visit to the US! Thus began the Beatles Invasion! What better way to honor the day than with a fun print with their lyrics on it? It would also serve as a lovely gift for your Valentine!
-
-This design was created in Illustrator (with the help of my patient Husband). The lyrics were the easiest part to choose. We walked down the aisle at our wedding to “All You Need is Love.” Done! Next was the background. I’m currently addicted to all things chevron, so that’s what we decided to use for the background of this design. I also chose some ridiculous(ly awesome) fonts that were free from
-
-[**Font Squirrel**](http://www.fontsquirrel.com/ "Font Squirrel")
-
-. Next came the colors- it was hard to choose just a few. I loved it in at least a dozen different hues! Inevitably, I kept it simple with just three. It’s available in these lovely colors: indigo, pink and teal.
+This design was created in Illustrator (with the help of my patient Husband). The lyrics were the easiest part to choose. We walked down the aisle at our wedding to “All You Need is Love.” Done! Next was the background. I’m currently addicted to all things chevron, so that’s what we decided to use for the background of this design. I also chose some ridiculous(ly awesome) fonts that were free from [**Font Squirrel**](http://www.fontsquirrel.com/ "Font Squirrel"). Next came the colors- it was hard to choose just a few. I loved it in at least a dozen different hues! Inevitably, I kept it simple with just three. It’s available in these lovely colors: indigo, pink and teal.
 
 Indigo
 
@@ -58,22 +50,4 @@ Pink
 
 Teal
 
-Please visit my
-
-[**Etsy**](https://www.etsy.com/shop/katiecrafts?ref=pr_shop_more "Katie Crafts on Etsy")
-
-shop to purchase and download this instant print in
-
-[**indigo**](https://www.etsy.com/listing/178591230/instant-download-all-you-need-is-love "Katie Crafts - All You Need Is Love - Indigo")
-
-,
-
-[**pink**](https://www.etsy.com/listing/178591502/instant-download-all-you-need-is-love "Katie Crafts - All You Need Is Love - Pink")
-
-or
-
-[**teal**](https://www.etsy.com/listing/178591674/instant-download-all-you-need-is-love "Katie Crafts - All You Need Is Love - Teal")
-
-! In celebration of my Katie Crafts blog launch, enjoy an extra dollar off your print during the month of February using coupon code:
-
-**KCBLOG**
+Please visit my [**Etsy**](https://www.etsy.com/shop/katiecrafts?ref=pr_shop_more "Katie Crafts on Etsy") shop to purchase and download this instant print in [**indigo**](https://www.etsy.com/listing/178591230/instant-download-all-you-need-is-love "Katie Crafts - All You Need Is Love - Indigo"), [**pink**](https://www.etsy.com/listing/178591502/instant-download-all-you-need-is-love "Katie Crafts - All You Need Is Love - Pink") or [**teal**](https://www.etsy.com/listing/178591674/instant-download-all-you-need-is-love "Katie Crafts - All You Need Is Love - Teal")! In celebration of my Katie Crafts blog launch, enjoy an extra dollar off your print during the month of February using coupon code: **KCBLOG**

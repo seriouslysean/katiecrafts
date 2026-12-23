@@ -27,11 +27,7 @@ tags:
     name: "photos"
 ---
 
-Today’s post is all about 5 things that are total essentials for me, things I just can’t live without! It was inspired by a conversation about
-
-[Man Crates](http://www.mancrates.com/ "Man Crates")
-
-, a company that makes fun gift boxes for guys. The Husband is pretty excited about this concept, since most subscription sampler boxes we hear about are for us ladies, or include things he has no interest in! If I could make my own survival kit box, these things would be in it.
+Today’s post is all about 5 things that are total essentials for me, things I just can’t live without! It was inspired by a conversation about [Man Crates](http://www.mancrates.com/ "Man Crates"), a company that makes fun gift boxes for guys. The Husband is pretty excited about this concept, since most subscription sampler boxes we hear about are for us ladies, or include things he has no interest in! If I could make my own survival kit box, these things would be in it.
 
 First off, we’re eliminating things like “oxygen” or “water” or “food”! This isn’t a fending-for-your-life kit so much as it is a life-would-really-suck-without-these-things kit. Here we go!
 

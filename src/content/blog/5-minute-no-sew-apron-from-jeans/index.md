@@ -33,8 +33,6 @@ tags:
 
 Project: 5 Minute No Sew Apron From Jeans!!
 
-**\&#xA;**
-
 I have been waiting to try this project out for quite some time now! I knew as soon as the nice weather came around that I would want to pot plants on our front and back patios, and I thought a cute gardening apron would make a great Spring post. I have also found myself using it indoors while I’m crafting, so you have lots of uses for this genius upcycled item! If you have five minutes and a pair of old jeans that you were just about to get rid of, try this out- you have nothing to lose!
 
 The best part about this apron, aside from it being so easy that you’ll be mad you didn’t think of it earlier, is that it already fits you, so no measuring required! The button that you used to use in the front of your jeans will now be what closes your apron in the back, and your former back pockets will serve as front pockets for whatever tools you are using as you garden or craft. Also, any project that upcycles or recycles something is a good one to try!
@@ -63,15 +61,7 @@ The best part about this apron, aside from it being so easy that you’ll be mad
 
 ![5 Minute No Sew Apron From Jeans, Tutorial by](./img-1429.jpg)
 
-- Cut just under the waistband all the way around the
-
-  **“front”**
-
-  of the jeans
-
-  **only**
-
-  .
+- Cut just under the waistband all the way around the **“front”** of the jeans **only**.
 
 - When you get to the zipper and button, unzip and unbutton and continue to cut.
 

@@ -38,25 +38,9 @@ tags:
 
 Project: How To Make T-Shirt Yarn
 
-A few days ago, I posted a super easy DIY tutorial on how to make
+A few days ago, I posted a super easy DIY tutorial on how to make **[No Sew Braided Headbands](/blog/no-sew-braided-headband/ "No Sew Braided Headband")**. In case you were waiting for the weekend to arrive to try the project out, and have found yourself ready to begin but without the needed t-shirt yarn: fear not! I will show you in **FIVE** minutes with only **TWO** materials what to do to make your own!
 
-**[No Sew Braided Headbands](/blog/no-sew-braided-headband/ "No Sew Braided Headband")**
-
-. In case you were waiting for the weekend to arrive to try the project out, and have found yourself ready to begin but without the needed t-shirt yarn: fear not! I will show you in
-
-**FIVE**
-
-minutes with only
-
-**TWO**
-
-materials what to do to make your own!
-
-T-Shirt yarn is such a great supply to have for crafting! You can use it for accessory projects, like the above mentioned headbands, jewelry or more, or even for crocheting a rug {
-
-**spoiler alert**
-
-: I’ll tackle this project over the next month!} Besides, you know how much I love using recycled materials for projects. Let’s get started!
+T-Shirt yarn is such a great supply to have for crafting! You can use it for accessory projects, like the above mentioned headbands, jewelry or more, or even for crocheting a rug {**spoiler alert**: I’ll tackle this project over the next month!} Besides, you know how much I love using recycled materials for projects. Let’s get started!
 
 ## Materials:
 
@@ -74,11 +58,7 @@ T-Shirt yarn is such a great supply to have for crafting! You can use it for acc
 
 ![How To Make T-Shirt Yarn by](./shirt4.png)
 
-- Fold your dissected t-shirt
-
-  **almost**
-
-  in half from one side to the other, with about an inch longer on one side.
+- Fold your dissected t-shirt **almost** in half from one side to the other, with about an inch longer on one side.
 
 ![How To Make T-Shirt Yarn by](./shirt5.png)
 
@@ -120,15 +100,7 @@ T-Shirt yarn is such a great supply to have for crafting! You can use it for acc
 
 That’s it! Try not to do it to ALL your t-shirts, or you won’t have anything left to wear. This is the perfect project to tackle when you’ve just cleaned out your dressers and haven’t made it to the Salvation Army yet. I can’t wait to try out fun projects using this yarn during this month.\*
 
-\*It’s officially
-
-**March**
-
-, which happens to be
-
-**National Crochet Month**
-
-! There are lots of fun things in store to celebrate so check back daily for patterns, tutorials, giveaways and more!
+\*It’s officially **March**, which happens to be **National Crochet Month**! There are lots of fun things in store to celebrate so check back daily for patterns, tutorials, giveaways and more!
 
 What other projects should I use this yarn for? I’d love to hear your suggestions!
 

@@ -37,11 +37,7 @@ tags:
 
 Stencils are a great way to add a personal detail to all kinds of things: walls, headboards, clothes, mugs, and more! If the craft store doesn’t have the kind of stencil you are looking for, why not make your own? Today you will learn not one, but TWO ways to make an adhesive stencil! First, I’ll show you how to do it by hand. Then, I’ll share how to make one using an electronic cutting machine. Tomorrow I will give you a project to try your new stencil out on!!
 
-I have a magical machine called a
-
-**[Silhouette Cameo](http://amzn.to/1nMrdG4)**
-
-that cuts all my paper crafts, vinyl, etc. for me! So of course, I use it to craft the perfect stencils. If you have a Silhouette and you want to learn how to make your own stencil, read Tutorial #2 below! It includes photos of how to trace any image you find online to turn into a stencil or decal. If you don’t have a Cameo, you can make a stencil by hand with the easy steps in Tutorial #1. Check both DIYs out below!
+I have a magical machine called a **[Silhouette Cameo](http://amzn.to/1nMrdG4)** that cuts all my paper crafts, vinyl, etc. for me! So of course, I use it to craft the perfect stencils. If you have a Silhouette and you want to learn how to make your own stencil, read Tutorial #2 below! It includes photos of how to trace any image you find online to turn into a stencil or decal. If you don’t have a Cameo, you can make a stencil by hand with the easy steps in Tutorial #1. Check both DIYs out below!
 
 # How to Make an Adhesive Stencil: By Hand
 
@@ -87,9 +83,7 @@ _\*Tracing an image from Google is for personal use ONLY! Do not take someone el
 
 - Computer with Silhouette Studio Software loaded
 
-- [Silhouette Cameo](http://amzn.to/1nMrdG4)
-
-  (or other electronic cutting machine)
+- [Silhouette Cameo](http://amzn.to/1nMrdG4) (or other electronic cutting machine)
 
 - Cutting mat
 
@@ -133,10 +127,4 @@ _\*Tracing an image from Google is for personal use ONLY! Do not take someone el
 
 - Use your scissors to cut excess around the shamrock/your image and weed the shamrock out. You are using the outside of it as a stencil, so you don’t need the shamrock itself. Leave the rest in tact on the paper backing until you are ready to use the stencil.
 
-_That’s it!_
-
-Now you have a great stencil to use for whatever your heart desires!
-
-**_Tune in tomorrow_**
-
-to see how I use this little shamrock on St. Patrick’s Day!
+_That’s it!_ Now you have a great stencil to use for whatever your heart desires! **_Tune in tomorrow_** to see how I use this little shamrock on St. Patrick’s Day!

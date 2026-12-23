@@ -29,11 +29,7 @@ tags:
 
 Recipe: Slow Cooker BBQ Pulled Chicken
 
-A few weeks ago after I made the
-
-[**Bang-Bang Chicken**](/blog/bang-bang-chicken-recipe/ "Bang Bang Chicken Recipe")
-
-, I decided I wanted to try another recipe from Pinterest. I settled on something I could make in the crock pot, since those are by far my favorite meals. I found a recipe for slow cooker pulled BBQ chicken and made a bunch of adjustments to it, until it was pretty damn perfect. I will definitely be making this again soon- it was the easiest thing I’ve ever made in the crock pot and it was SO good!!
+A few weeks ago after I made the [**Bang-Bang Chicken**](/blog/bang-bang-chicken-recipe/ "Bang Bang Chicken Recipe"), I decided I wanted to try another recipe from Pinterest. I settled on something I could make in the crock pot, since those are by far my favorite meals. I found a recipe for slow cooker pulled BBQ chicken and made a bunch of adjustments to it, until it was pretty damn perfect. I will definitely be making this again soon- it was the easiest thing I’ve ever made in the crock pot and it was SO good!!
 
 ## Ingredients:
 
@@ -79,10 +75,6 @@ That’s it! Serve on potato rolls, with baked beans and coleslaw on the side. P
 
 - Make it an even easier recipe by using pre-made Italian dressing! I just really like homemade dressing better and think it made a difference. Still, you can totally get away with eliminating this step and using bottled dressing!
 
-- As with most things made in the crock pot, this chicken is even better the day
-
-  _after_
-
-  it’s made! The sauce has a chance to set up and it’s just… perfect!
+- As with most things made in the crock pot, this chicken is even better the day _after_ it’s made! The sauce has a chance to set up and it’s just… perfect!
 
 If you make this recipe, tell me in the comments what sides you had it with! I’d love to hear different pairings than what I tried!

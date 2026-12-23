@@ -19,9 +19,7 @@ tags:
     name: "tips & tricks"
 ---
 
-_Moving is the worst._
-
-There is no way around it! I’m in the middle of packing up my whole life right now for a big move in September (which is way too close for comfort!) Over the years, I’ve become a self-proclaimed expert on packing, and thought I’d share a few tips I picked up along the way that I use for every move as well as a couple new tricks I just learned and can’t wait to use!
+_Moving is the worst._ There is no way around it! I’m in the middle of packing up my whole life right now for a big move in September (which is way too close for comfort!) Over the years, I’ve become a self-proclaimed expert on packing, and thought I’d share a few tips I picked up along the way that I use for every move as well as a couple new tricks I just learned and can’t wait to use!
 
 > _Note: Stock photo used courtesy of Ambro via FreeDigitalPhotos.net_
 

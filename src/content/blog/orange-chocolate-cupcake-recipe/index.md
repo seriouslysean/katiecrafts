@@ -103,9 +103,7 @@ Frosting:
 
 - Add zest of one whole orange and vanilla extract.
 
-* Beat in the confectioner’s sugar one cup at a time.
-
-  _About half way through, add the orange juice!_
+* Beat in the confectioner’s sugar one cup at a time. _About half way through, add the orange juice!_
 
 - Continue beating in the sugar until you have the consistency you wish for decorating. Should be thick but creamy.
 
@@ -115,10 +113,6 @@ I hope you enjoyed the plethora of cupcake recipes this big birthday month! I’
 
 ## Tips:
 
-- With so much orange juice and orange zest, these come out pretty citrus-y! However, they are also very chocolatey as well- and the two are the perfect marriage! If you are still afraid of it being TOO orange-y for you, eliminate half the orange zest.
-
-  _Don’t_
-
-  eliminate the orange juice, or your consistency will be off!
+- With so much orange juice and orange zest, these come out pretty citrus-y! However, they are also very chocolatey as well- and the two are the perfect marriage! If you are still afraid of it being TOO orange-y for you, eliminate half the orange zest. _Don’t_ eliminate the orange juice, or your consistency will be off!
 
 - You can sub in regular sized chocolate chips if you can’t find the minis! The minis are just easier to mix in and easier to take bites of- that’s the only difference in this recipe.

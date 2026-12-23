@@ -29,15 +29,7 @@ tags:
     name: "raffle"
 ---
 
-Today’s featured Etsy shop is such a treat! Christine from
-
-[Art By The Dozen](https://www.etsy.com/shop/artbythedozen?ref=pr_shop_more "Art By The Dozen on Etsy")
-
-makes the most breathtaking etched eggs I have ever seen, and I’m thrilled to be able to share them with you (and host a giveaway for one)! I know you are going to love them too- after all,
-
-[Martha Stewart](http://www.marthastewart.com/994136/how-dye-and-etch-eggs "Martha Stewart Etching Easter Eggs")
-
-loved them enough to feature Christine and her gorgeous eggs on her show!
+Today’s featured Etsy shop is such a treat! Christine from [Art By The Dozen](https://www.etsy.com/shop/artbythedozen?ref=pr_shop_more "Art By The Dozen on Etsy") makes the most breathtaking etched eggs I have ever seen, and I’m thrilled to be able to share them with you (and host a giveaway for one)! I know you are going to love them too- after all, [Martha Stewart](http://www.marthastewart.com/994136/how-dye-and-etch-eggs "Martha Stewart Etching Easter Eggs") loved them enough to feature Christine and her gorgeous eggs on her show!
 
 Photo courtesy of the Martha Stewart Show
 
@@ -79,17 +71,11 @@ _In the end your shop will look high end when you’re photos are bright and inv
 
 Check out more etched egg designs and learn more by following Chrissy here:
 
-Blog:
+Blog: [www.lithuanianeggart.blogspot.com](http://www.lithuanianeggart.blogspot.com)
 
-[www.lithuanianeggart.blogspot.com](http://www.lithuanianeggart.blogspot.com)
+Etsy: [www.etsy.com/shop/artbythedozen](https://www.etsy.com/shop/artbythedozen "Art By The Dozen on Etsy")
 
-Etsy:
-
-[www.etsy.com/shop/artbythedozen](https://www.etsy.com/shop/artbythedozen "Art By The Dozen on Etsy")
-
-Twitter:
-
-[https://twitter.com/teener1416](https://twitter.com/teener1416 "Art By The Dozen on Twitter")
+Twitter: [https://twitter.com/teener1416](https://twitter.com/teener1416 "Art By The Dozen on Twitter")
 
 While I take my time to decide which egg I want to buy the most (I LOVE the mushrooms one, but also the dandelions, and also the sunflowers.. oh and all the ones with little birds….), YOU can enter to win a beautiful etched chicken egg of Chrissy’s choosing- that means whoever wins will get a special SURPRISE design! Giveaway ends May 24th at 11:59PM ET. Open to US and Canada only. Please read all terms and conditions!
 

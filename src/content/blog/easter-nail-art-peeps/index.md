@@ -31,25 +31,13 @@ tags:
     name: "tutorial"
 ---
 
-Last year, I had a very cute
-
-[**nail art design for Easter**](/blog/nail-art-easter-design/ "Nail Art: Easter Design 2014")
-
-that was reminiscent of a little basket with flowers and decorated eggs. This year, I went for a different Easter staple:
-
-[Peeps](/blog/chocolate-covered-easter-peeps/ "Chocolate Covered Easter Peeps")
-
-!
+Last year, I had a very cute [**nail art design for Easter**](/blog/nail-art-easter-design/ "Nail Art: Easter Design 2014") that was reminiscent of a little basket with flowers and decorated eggs. This year, I went for a different Easter staple: [Peeps](/blog/chocolate-covered-easter-peeps/ "Chocolate Covered Easter Peeps")!
 
 Besides my grandmother, no one in my family really likes Peeps all that much, but I still always put them in our Easter baskets. They are just so cute! I obviously had to use them in my holiday design.
 
 I wasn’t planning on getting a manicure this week, but Husband and I had an hour to kill before a tour yesterday with nothing to do, so I decided to get a fun spring-y color on my nails as the base for a nail art I could do later. Plus, my cuticles were so dry and gross- they really needed the love.
 
-I picked
-
-[**OPI’s “Sit Under The Apple Tree” green**](http://amzn.to/1GFtCIY "OPI ")
-
-, which came out lighter than I thought it would, but is still really fun. Plus it’s shimmery, which I love. You can use whatever color or brand of polish you like for this, though!
+I picked [**OPI’s “Sit Under The Apple Tree” green**](http://amzn.to/1GFtCIY "OPI "), which came out lighter than I thought it would, but is still really fun. Plus it’s shimmery, which I love. You can use whatever color or brand of polish you like for this, though!
 
 ## Materials:
 

@@ -37,25 +37,9 @@ tags:
     name: "wish list"
 ---
 
-I’ve been wearing my vintage florals and butterflies print earrings and
+I’ve been wearing my vintage florals and butterflies print earrings and [bow](/blog/how-to-sew-a-hair-bow/ "How To Sew A Hair Bow") a lot lately. The pattern is one I’ve always been drawn to. It makes me think of my Grandmother’s blue and white dishes, cute old things I’d find in her house, pearls, and nudes- as in the color- get your head out of the gutter! With all things vintage in mind (I really should have been born in a different era…), I came up with this dream outfit for this week’s fashion inspiration!
 
-[bow](/blog/how-to-sew-a-hair-bow/ "How To Sew A Hair Bow")
-
-a lot lately. The pattern is one I’ve always been drawn to. It makes me think of my Grandmother’s blue and white dishes, cute old things I’d find in her house, pearls, and nudes- as in the color- get your head out of the gutter! With all things vintage in mind (I really should have been born in a different era…), I came up with this dream outfit for this week’s fashion inspiration!
-
-You can find all the above items at the below stores, including my adorable
-
-_[vintage patterned butterfly earrings](https://www.etsy.com/listing/186174892/fabric-covered-button-stud-earrings-12? "Vintage Butterflies Earrings on Katie Crafts")!_
-
-I already have and love the
-
-[Essie nail polish](http://amzn.to/1nR0voB "Essie ")
-
-(you’ve probably seen that very color in several of my
-
-[nail art tutorials](/blog/seaside-nail-art/ "Seaside Nail Art")
-
-), and WISH that SOMEDAY I could afford those amazing Christian Louboutin Mary Janes! Sadly, they are equal in cost to my half of the rent, so that won’t be happening any time soon. Ah well! That’s why this is my “wish list,” right?
+You can find all the above items at the below stores, including my adorable _[vintage patterned butterfly earrings](https://www.etsy.com/listing/186174892/fabric-covered-button-stud-earrings-12? "Vintage Butterflies Earrings on Katie Crafts")!_ I already have and love the [Essie nail polish](http://amzn.to/1nR0voB "Essie ") (you’ve probably seen that very color in several of my [nail art tutorials](/blog/seaside-nail-art/ "Seaside Nail Art")), and WISH that SOMEDAY I could afford those amazing Christian Louboutin Mary Janes! Sadly, they are equal in cost to my half of the rent, so that won’t be happening any time soon. Ah well! That’s why this is my “wish list,” right?
 
 [Vintage Floral Dress: ModCloth](http://www.modcloth.com/shop/dresses/ready-willing-and-fable-dress "Ready, Willing and Fable dress on ModCloth")
 

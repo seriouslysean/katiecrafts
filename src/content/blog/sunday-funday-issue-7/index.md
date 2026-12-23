@@ -39,29 +39,17 @@ This past week was so busy, it was really just a blur. I was looking forward to 
 
 ## Makes Me Laugh: Cat Versus Human
 
-You’ll see me refer to
-
-[Cat Versus Human](http://www.catversushuman.com/ "Cat Versus Human")
-
-many times, as it’s one of my absolute favorite comics. It’s just so silly and perfect and funny, and almost always true! Here’s the one that made me giggle this week:
+You’ll see me refer to [Cat Versus Human](http://www.catversushuman.com/ "Cat Versus Human") many times, as it’s one of my absolute favorite comics. It’s just so silly and perfect and funny, and almost always true! Here’s the one that made me giggle this week:
 
 ## What I’m Reading: Veronica Mars
 
-Hooray! The new book by Rob Thomas came out this week, and picks up right where the very recent movie left off! I’m so excited! I only JUST began reading it (really, I think I’m on page 14), but I know it’s going to be great. I’m so happy to be able to continue Veronica’s adventures! Go pick up
-
-[Veronica Mars: An Original Mystery by Rob Thomas: The Thousand-Dollar Tan Line](http://amzn.to/1dElHQq "Veronica Mars Book by Rob Thomas")
-
-now!
+Hooray! The new book by Rob Thomas came out this week, and picks up right where the very recent movie left off! I’m so excited! I only JUST began reading it (really, I think I’m on page 14), but I know it’s going to be great. I’m so happy to be able to continue Veronica’s adventures! Go pick up [Veronica Mars: An Original Mystery by Rob Thomas: The Thousand-Dollar Tan Line](http://amzn.to/1dElHQq "Veronica Mars Book by Rob Thomas") now!
 
 [![Sunday Funday: Issue 7](./veronica-mars-cover.jpg)](http://amzn.to/1dElHQq)
 
 ## Place I Love: Academy of Natural Sciences
 
-Even though I’ve been here a million times before, I still enjoy the
-
-[Academy of Natural Sciences](http://www.ansp.org/ "Academy of Natural Sciences ")
-
-. It’s just one of those Philly places that hosts fun science-y and history-y things that’s become a staple. Plus, they have a butterfly room! I brought my sister (being silly below!) here this week when she was visiting so that we could say “hi” to mom (who loved butterflies and lives on in each pretty little fluttering one! On this visit, we decided she was the one in the bottom left photo who kept flying in our faces and posing on leaves for photos. 🙂 )
+Even though I’ve been here a million times before, I still enjoy the [Academy of Natural Sciences](http://www.ansp.org/ "Academy of Natural Sciences "). It’s just one of those Philly places that hosts fun science-y and history-y things that’s become a staple. Plus, they have a butterfly room! I brought my sister (being silly below!) here this week when she was visiting so that we could say “hi” to mom (who loved butterflies and lives on in each pretty little fluttering one! On this visit, we decided she was the one in the bottom left photo who kept flying in our faces and posing on leaves for photos. 🙂 )
 
 ![Sunday Funday: Issue 7](./academy-of-natural-sciences.jpg)
 
@@ -73,11 +61,7 @@ Wheat Thins Toasted Chips aren’t something new or fancy- just a snack I’ve b
 
 ## Project That Inspires: Easter Egg Bark
 
-This bark from
-
-[A Pretty Life](http://www.aprettylifeinthesuburbs.com/easter-egg-bark/ "Easter Egg Bark on A Pretty Life")
-
-is simply white chocolate and speckled jelly beans! It’s crazy cute and will be very easy to make! I’ll certainly be trying it out as this year’s fun recipe for Easter!
+This bark from [A Pretty Life](http://www.aprettylifeinthesuburbs.com/easter-egg-bark/ "Easter Egg Bark on A Pretty Life") is simply white chocolate and speckled jelly beans! It’s crazy cute and will be very easy to make! I’ll certainly be trying it out as this year’s fun recipe for Easter!
 
 [![Sunday Funday: Issue 7](./easter-egg-bark2.jpg)](http://www.aprettylifeinthesuburbs.com/easter-egg-bark/)
 

@@ -19,20 +19,10 @@ tags:
     name: "pillows"
 ---
 
-Here sits Mabel, Queen of the Pillows.
+Here sits Mabel, Queen of the Pillows. The Husband and I were cracking up when Mabel decided of all the places to lounge, this would be her spot. We had a lofty afghan and four pillows stacked on top of a chair and she climbed up the side of the chair to the top and ever so carefully boarded her pillow kingdom.
 
-The Husband and I were cracking up when Mabel decided of all the places to lounge, this would be her spot. We had a lofty afghan and four pillows stacked on top of a chair and she climbed up the side of the chair to the top and ever so carefully boarded her pillow kingdom.
+Since this past Saturday (February 20th) was _National Love Your Pet Day,_ I just had to share this photo of my little Pea for this week’s Wordless Wednesday shot! She was pretty pleased with herself, as you can tell.
 
-Since this past Saturday (February 20th) was
-
-_National Love Your Pet Day,_
-
-I just had to share this photo of my little Pea for this week’s Wordless Wednesday shot! She was pretty pleased with herself, as you can tell.
-
-It’s not too late to show your appreciation to your kit or pup!
-
-**[Make them a super comfy pet bed](/blog/cozy-catnip-kitty-pillow/)**
-
-to snuggle up on and they’ll love you forever!
+It’s not too late to show your appreciation to your kit or pup! **[Make them a super comfy pet bed](/blog/cozy-catnip-kitty-pillow/)** to snuggle up on and they’ll love you forever!
 
 How did you and your furry babies celebrate National Love Your Pet Day?

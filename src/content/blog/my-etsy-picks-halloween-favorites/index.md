@@ -27,11 +27,7 @@ tags:
 
 It’s only the first week of October, and you probably already see a recurring theme on my blog posts: Halloween! I just can’t get enough of it! Today I’m sharing a bunch of my favorite Etsy Halloween picks. Expect more of the theme throughout the month!
 
-Can you even handle how amazing some of these items are!?! I want them all! Hop over to the
-
-_[original treasury on Etsy](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNzg4MzAyMA/halloween-favorites),_
-
-and have fun shopping from these talented artisans!
+Can you even handle how amazing some of these items are!?! I want them all! Hop over to the _[original treasury on Etsy](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNzg4MzAyMA/halloween-favorites),_ and have fun shopping from these talented artisans!
 
 1. [Paper Etc. Studio](https://www.etsy.com/listing/110928261/happy-halloween-banner-stamped-embossed?ref=tre-2727883020-1)
 2. [Raggedy Ree](https://www.etsy.com/listing/245906154/poisoned-apple-witch-spell-halloween?ref=tre-2727883020-2)

@@ -53,9 +53,7 @@ sc = single crochet
 
 st = stitch
 
-> _Need a quick reminder? Don’t forget about my_
->
-> _**[crochet crash course!](/blog/crash-course-in-crochet/ "Crash Course in Crochet")**_
+> _Need a quick reminder? Don’t forget about my **[crochet crash course!](/blog/crash-course-in-crochet/ "Crash Course in Crochet")**_
 
 ## Instructions:
 
@@ -65,13 +63,9 @@ st = stitch
 
 - round 1: 8 sc in middle of ring
 
-- round 2: (2 sc) in each (of 8) st; if you use them, put a marker on 1st stitch to remember your place!
+- round 2: (2 sc) in each (of 8) st; if you use them, put a marker on 1st stitch to remember your place! _(you should now you have 16 st!)_
 
-  _(you should now you have 16 st!)_
-
-- rounds 3-7: \[(1 sc) in each (of 16) st]\*
-
-  _(repeat these steps for each round)_
+- rounds 3-7: \[(1 sc) in each (of 16) st]\* _(repeat these steps for each round)_
 
 - round 8: dec until almost closed
 

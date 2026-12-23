@@ -21,17 +21,9 @@ tags:
     name: "wish list"
 ---
 
-This edition of
+This edition of _‘My Etsy Picks’_ is quite special- it’s my birthday wish list! I thought about all the things I want for my birthday this year (which is in less than a week!!) and searched Etsy for them. I found a ton of beautiful items and wish I could have included them all, but these are the ones that made the cut!
 
-_‘My Etsy Picks’_
-
-is quite special- it’s my birthday wish list! I thought about all the things I want for my birthday this year (which is in less than a week!!) and searched Etsy for them. I found a ton of beautiful items and wish I could have included them all, but these are the ones that made the cut!
-
-See the
-
-[_original treasury right here_](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNjk4OTEwOA/my-birthday-wish-list "My Birthday Wish List Treasury on Etsy")
-
-, and check out all the talented artists below! My favorite things include crafting, cats, the warm and cozy and the simply lovely. That’s why I absolutely adore each of these items! I hope you do too! Be sure to fave their shops so you don’t miss out on their new items.
+See the [_original treasury right here_](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNjk4OTEwOA/my-birthday-wish-list "My Birthday Wish List Treasury on Etsy"), and check out all the talented artists below! My favorite things include crafting, cats, the warm and cozy and the simply lovely. That’s why I absolutely adore each of these items! I hope you do too! Be sure to fave their shops so you don’t miss out on their new items.
 
 1. [Mary John](https://www.etsy.com/listing/186290957/solid-14k-gold-delicate-gemstone-stack?ref=tre-2726989108-1 "Mary John on Etsy")
 2. [Nothing But String](https://www.etsy.com/listing/199358080/knit-fingerless-gloves-knit-gloves-grey?ref=tre-2726989108-2 "Nothing But String on Etsy")

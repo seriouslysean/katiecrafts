@@ -29,17 +29,9 @@ tags:
     name: "raffle"
 ---
 
-How cute are these tiny little earrings? Wouldn’t it be just fabulous if both you AND your mom or your bestie could win a pair? Well, it’s your lucky day! Head over to my
+How cute are these tiny little earrings? Wouldn’t it be just fabulous if both you AND your mom or your bestie could win a pair? Well, it’s your lucky day! Head over to my [**Instagram Page**](https://www.instagram.com/p/BFEqvgss7va/?taken-by=imkatiecrafts) now for this Mother’s Day Earrings Giveaway!
 
-[**Instagram Page**](https://www.instagram.com/p/BFEqvgss7va/?taken-by=imkatiecrafts)
-
-now for this Mother’s Day Earrings Giveaway!
-
-All you have to do is head to my
-
-_[**Instagram, fave the pic and tag your mama/bestie/girlfriend**](https://www.instagram.com/p/BFEqvgss7va/?taken-by=imkatiecrafts)_
-
-for a chance for you each to win a pair. I love the Summery shades of these little guys! They are super tiny (about 6mm) so even your daughter could rock these earrings.
+All you have to do is head to my _[**Instagram, fave the pic and tag your mama/bestie/girlfriend**](https://www.instagram.com/p/BFEqvgss7va/?taken-by=imkatiecrafts)_ for a chance for you each to win a pair. I love the Summery shades of these little guys! They are super tiny (about 6mm) so even your daughter could rock these earrings.
 
 The raffle is open to U.S.A. residents only. Must be 18 or older to enter. One winner gets two pairs of earrings to share with their lady of choice. Winner picks colors. Ends this Sunday (Mother’s Day!), May 8th at 9:00PM ET.
 

@@ -23,11 +23,7 @@ tags:
     name: "philly flower show"
 ---
 
-As you know, last week the Husband and I went on our annual date to the
-
-[**Philadelphia Flower Show**](http://theflowershow.com/ "The Flower Show")
-
-! It’s my favorite event of the year. It happened to be a crazy snowstorm that day, so it was basically empty, which meant we were able to take our time and examine pretty much every inch of it without crowds pushing us out of the way or a hundred people ruining each photo. The theme was “Celebrating The Movies” and it was wonderful.
+As you know, last week the Husband and I went on our annual date to the [**Philadelphia Flower Show**](http://theflowershow.com/ "The Flower Show")! It’s my favorite event of the year. It happened to be a crazy snowstorm that day, so it was basically empty, which meant we were able to take our time and examine pretty much every inch of it without crowds pushing us out of the way or a hundred people ruining each photo. The theme was “Celebrating The Movies” and it was wonderful.
 
 We started off in the Make-and-Take room again, so that I could make a ridiculous gigantic flowery hair clip to wear around the whole day. What do you think?
 
@@ -43,11 +39,7 @@ We started off in the Make-and-Take room again, so that I could make a ridiculou
 
 ![Philly Flower Show 2015 Recap by](./img-0494.jpg)
 
-Then we headed to the Butterfly Experience, which was much nicer than last year. It was twice as big and just set up a lot better. It is so amazing having hundreds of butterflies flitting around you, though I have to say- when the GIANT ones flew by my face I had a moment of panic. They were all so pretty, but my favorite was the orange beauty that landed on me (you saw her in
-
-[_yesterday’s post too_](/blog/wordless-wednesday-butterfly/ "Wordless Wednesday: Butterfly")
-
-!)
+Then we headed to the Butterfly Experience, which was much nicer than last year. It was twice as big and just set up a lot better. It is so amazing having hundreds of butterflies flitting around you, though I have to say- when the GIANT ones flew by my face I had a moment of panic. They were all so pretty, but my favorite was the orange beauty that landed on me (you saw her in [_yesterday’s post too_](/blog/wordless-wednesday-butterfly/ "Wordless Wednesday: Butterfly")!)
 
 ![Philly Flower Show 2015 Recap by](./img-0263.jpg)
 

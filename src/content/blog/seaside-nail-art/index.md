@@ -39,17 +39,11 @@ I may not have had the chance to get myself to a beach yet this summer (I really
 
 ## Materials:
 
-- [Essie “Sand Tropez”](http://amzn.to/1jshZwd "Essie Sand Tropez")
+- [Essie “Sand Tropez”](http://amzn.to/1jshZwd "Essie Sand Tropez") or another sandy colored polish
 
-  or another sandy colored polish
+- [Essie “Come Here!”](http://amzn.to/1mi1eTK "Essie ") or another coral colored polish
 
-- [Essie “Come Here!”](http://amzn.to/1mi1eTK "Essie ")
-
-  or another coral colored polish
-
-- [Essie “Fashion Playground”](http://amzn.to/1w3OpNB "Essie ")
-
-  or another mint/sea colored polish
+- [Essie “Fashion Playground”](http://amzn.to/1w3OpNB "Essie ") or another mint/sea colored polish
 
 - White nail polish
 

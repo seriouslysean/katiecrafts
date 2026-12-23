@@ -29,15 +29,7 @@ tags:
     name: "shopping"
 ---
 
-Meet Hannah! \[
-
-_Hi, Hannah!_
-
-] She’s from
-
-[“Handmade by Hannahdoodle”](https://www.etsy.com/shop/hannahdoodle "Hannahdoodle on Etsy")
-
-over on Etsy. She creates the most insanely cute little felt brooches, plushies and more you ever did see. Get ready for your head to explode- and it will when you’ve seen her happy little French-toast-with-a-mustache-brooch!
+Meet Hannah! \[_Hi, Hannah!_] She’s from [“Handmade by Hannahdoodle”](https://www.etsy.com/shop/hannahdoodle "Hannahdoodle on Etsy") over on Etsy. She creates the most insanely cute little felt brooches, plushies and more you ever did see. Get ready for your head to explode- and it will when you’ve seen her happy little French-toast-with-a-mustache-brooch!
 
 ##
 
@@ -75,22 +67,12 @@ _If you want to start your own Etsy shop, go for it! Even if you don’t think a
 
 [![Featured Etsy Shop: Hannahdoodle](./il-570xn-590570210-30ye.jpg)](https://www.etsy.com/listing/186504774/blue-birthday-cupcake-felt-brooch-candle?ref=listing-shop-header-1)
 
-In addition to checking out her
+In addition to checking out her [Etsy shop](https://www.etsy.com/shop/hannahdoodle# "Hannahdoodle on Etsy"), you should make sure to follow Hannahdoodle on these sites as well!
 
-[Etsy shop](https://www.etsy.com/shop/hannahdoodle# "Hannahdoodle on Etsy")
+Blog: <http://hannahdoodle.blogspot.co.uk/>
 
-, you should make sure to follow Hannahdoodle on these sites as well!
+Twitter: <https://twitter.com/hannahradio>
 
-Blog:
-
-<http://hannahdoodle.blogspot.co.uk/>
-
-Twitter:
-
-<https://twitter.com/hannahradio>
-
-Tumblr:
-
-<http://hannahdoodle.tumblr.com/>
+Tumblr: <http://hannahdoodle.tumblr.com/>
 
 If your brain didn’t explode from the cuteness yet, leave a comment and tell us which your favorite Hannahdoodle creation is! We’d love to hear from you!

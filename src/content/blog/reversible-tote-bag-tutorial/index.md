@@ -98,11 +98,7 @@ This bag takes me a couple of hours to make, but hopefully with practice I can g
 
 ![Reversible Tote Bag Tutorial by](./img-1422.jpg)
 
-- Now you’ll need to make the handles. You can make your own using the same fabric, but I really like to use heavy nylon webbing. It’s strong, sturdy, and SO much easier than making your own. Just measure and snip! I buy mine from
-
-  [**Amazon**](http://amzn.to/1cdUvHF "Nylon Heavy Webbing")
-
-  , usually in black because it matches everything, but you can get pretty much any color you like! Cut your 60″ strip in half, and you’ve got yourself two 30″ handles!
+- Now you’ll need to make the handles. You can make your own using the same fabric, but I really like to use heavy nylon webbing. It’s strong, sturdy, and SO much easier than making your own. Just measure and snip! I buy mine from [**Amazon**](http://amzn.to/1cdUvHF "Nylon Heavy Webbing"), usually in black because it matches everything, but you can get pretty much any color you like! Cut your 60″ strip in half, and you’ve got yourself two 30″ handles!
 
 - Lay one handle between layers 1 and 2 of the fabric. Measure 3″ from the edge (about 2.5 inches from the seam) and pin the handles down nice and flat. Pin across the entire side of the bag.
 

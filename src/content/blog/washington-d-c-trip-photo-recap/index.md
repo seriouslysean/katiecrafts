@@ -123,15 +123,7 @@ Hollowed out tree is still going strong with green leaves growing atop!
 
 ![Washington D.C. Photo Recap!](./img-1940.jpg)
 
-Day two we spent in an art whirlwind! We went to the
-
-[**National Gallery of Art**](http://www.nga.gov/content/ngaweb.html)
-
-and then the
-
-[**Smithsonian’s American Art Museum & Portrait Gallery**](https://www.si.edu/)
-
-. It was a freezing and windy day that day (it even snowed in the morning, despite it being April!), so I was quite happy to spend the day warm amongst the talented masters.
+Day two we spent in an art whirlwind! We went to the [**National Gallery of Art**](http://www.nga.gov/content/ngaweb.html) and then the [**Smithsonian’s American Art Museum & Portrait Gallery**](https://www.si.edu/). It was a freezing and windy day that day (it even snowed in the morning, despite it being April!), so I was quite happy to spend the day warm amongst the talented masters.
 
 ![Washington D.C. Photo Recap!](./img-1977.jpg)
 
@@ -187,15 +179,7 @@ All of the US, in lights and TV screens.
 
 Jackson Pollock! Love.
 
-We went to the
-
-[**United States Botanic Garden**](https://www.usbg.gov/)
-
-and the
-
-[**Smithsonian Air & Space Museum**](https://www.si.edu/)
-
-on our last day in D.C.
+We went to the [**United States Botanic Garden**](https://www.usbg.gov/) and the [**Smithsonian Air & Space Museum**](https://www.si.edu/) on our last day in D.C.
 
 ![Washington D.C. Photo Recap!](./img-2031.jpg)
 

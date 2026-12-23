@@ -23,11 +23,7 @@ tags:
     name: "shopping"
 ---
 
-You already know Fall is my favorite. Everything about it. I shared some Fashion Inspiration based on
-
-[Autumn Hues](/blog/fashion-inspiration-autumn-hues/)
-
-last year and I thought I’d do the same this year. Today’s Fall picks are all about being comfy and cozy and warm!
+You already know Fall is my favorite. Everything about it. I shared some Fashion Inspiration based on [Autumn Hues](/blog/fashion-inspiration-autumn-hues/) last year and I thought I’d do the same this year. Today’s Fall picks are all about being comfy and cozy and warm!
 
 I can’t decide which item I like the best! I’ve been a little obsessed with marigold and gray lately, so I had to use those colors somewhere in the outfit. I also love being cozy in the Fall so there are no horrible-uncomfortable-yet-stylish pieces in this lot- all things that you could wear with ease. Really, I want every piece of this look! I actually already bought the red and black flannel shirt and love it. Check out where to get each of the items below. Happy shopping!
 

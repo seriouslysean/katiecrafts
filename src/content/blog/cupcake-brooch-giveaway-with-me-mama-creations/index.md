@@ -35,19 +35,7 @@ tags:
 
 _?On the fourth day of Christmas, Katie Crafts gave to me…?_
 
-A cute little
-
-[Kawaii cupcake brooch](https://www.etsy.com/listing/215378045/kawaii-strawberry-cupcake-brooch-cross?ref=shop_home_active_10)
-
-from
-
-[Me and Mama Creations](https://www.etsy.com/shop/MeandMamaCreations)
-
-! Today’s giveaway is a handmade cross stitched strawberry cupcake brooch from the talented Lia. Read her interview below, check out some of her other adorable works and enter to win the absolutely
-
-_sweetest_
-
-stocking stuffer ever!
+A cute little [Kawaii cupcake brooch](https://www.etsy.com/listing/215378045/kawaii-strawberry-cupcake-brooch-cross?ref=shop_home_active_10) from [Me and Mama Creations](https://www.etsy.com/shop/MeandMamaCreations)! Today’s giveaway is a handmade cross stitched strawberry cupcake brooch from the talented Lia. Read her interview below, check out some of her other adorable works and enter to win the absolutely _sweetest_ stocking stuffer ever!
 
 ![Cupcake Brooch Giveaway with Me and Mama Creations](./il-570xn-758857335-cd3s.jpg)
 
@@ -57,9 +45,7 @@ stocking stuffer ever!
 
 What is your name, your shop’s name and where are you located?
 
-_I am Lia from_
-
-_[Me and Mamacreations](http://www.etsy.com/shop/MeandMamaCreations)and I am located in Thessaloniki, Greece._
+_I am Lia from [Me and Mamacreations](http://www.etsy.com/shop/MeandMamaCreations) and I am located in Thessaloniki, Greece._
 
 photo from Me and Mama Creations
 
@@ -70,8 +56,6 @@ _As the name of our shop suggests, what you see is what I and my mother create. 
 photo from Me and Mama Creations
 
 Share a photo of your favorite item you’ve ever made!
-
-__
 
 _[This is picture of my favorite item.](https://www.etsy.com/listing/235346571/red-heart-drop-crystal-earrings-holiday?ref=shop_home_feat_1)_
 
@@ -95,20 +79,6 @@ photo from Me and Mama Creations
 
 Raffle open Worldwide! Must be 18 or older to enter. No bots or fake accounts. All entries are verified. Please read Rafflecopter terms and conditions.
 
-Giveaway ends at 11:59 PM ET on 12/12/15! If you haven’t seen the giveaways earlier this week, check out how to win an
-
-[e.l.f. cosmetics haul](/blog/elf-haul-giveaway/)
-
-,
-
-[a pair of pearl earrings](/blog/pearl-earrings-giveaway-with-natalia-khon/)
-
-, and
-
-[a hand crocheted baby hat](/blog/crocheted-baby-hat-giveaway/)
-
-… and come back tomorrow for
-
-_another giveaway!_
+Giveaway ends at 11:59 PM ET on 12/12/15! If you haven’t seen the giveaways earlier this week, check out how to win an [e.l.f. cosmetics haul](/blog/elf-haul-giveaway/), [a pair of pearl earrings](/blog/pearl-earrings-giveaway-with-natalia-khon/), and [a hand crocheted baby hat](/blog/crocheted-baby-hat-giveaway/)… and come back tomorrow for _another giveaway!_
 
 [a Rafflecopter giveaway](http://www.rafflecopter.com/rafl/display/64ecfabc31/)

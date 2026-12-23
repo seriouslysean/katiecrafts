@@ -63,11 +63,7 @@ Total Time: \~60 minutes
 
 - 8 ounces (half bag) dried egg noodles
 
-\*I
-
-_hate_
-
-mushrooms, so I did not include them in this recipe! However, cremini or shiitake mushrooms are the typical type to put in a stroganoff.
+\*I _hate_ mushrooms, so I did not include them in this recipe! However, cremini or shiitake mushrooms are the typical type to put in a stroganoff.
 
 \*\*This is beef stroganoff, so you will probably want to use beef stock. All I had on hand was chicken broth, so that is what I used- and it was absolutely delicious. Use whatever you have!
 

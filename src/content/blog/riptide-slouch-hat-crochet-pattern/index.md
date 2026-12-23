@@ -29,15 +29,7 @@ tags:
     name: "yarn bee"
 ---
 
-It isn’t quite cold enough for our Winter hats yet (
-
-[we’ve only worn them but a few times](/blog/fall-nail-art/)
-
-), but it’s definitely not too early to start making your own! While I have several I already wear, my Husband only has one, and he wanted a new one! He picked out a skein of yarn at Hobby Lobby and found this amazing free pattern online for the
-
-[Riptide Slouch Hat by Meladora’s Creations](http://www.meladorascreations.com/riptide-slouch-hat-free-crochet-pattern-2/)
-
-.
+It isn’t quite cold enough for our Winter hats yet ([we’ve only worn them but a few times](/blog/fall-nail-art/)), but it’s definitely not too early to start making your own! While I have several I already wear, my Husband only has one, and he wanted a new one! He picked out a skein of yarn at Hobby Lobby and found this amazing free pattern online for the [Riptide Slouch Hat by Meladora’s Creations](http://www.meladorascreations.com/riptide-slouch-hat-free-crochet-pattern-2/).
 
 ![Riptide Slouch Hat Crochet Pattern](./img-3702.jpg)
 
@@ -55,15 +47,7 @@ It came out beautifully. So beautifully, that I already made another in blue, an
 
 It’s blue, not grey- I swear.
 
-Watch how to make the Riptide hat below on
-
-[Meladora’s Creations YouTube Channel](https://www.youtube.com/watch?v=naxfSFLw1p0)
-
-, and be sure to follow along with the
-
-[written pattern right here](http://www.meladorascreations.com/riptide-slouch-hat-free-crochet-pattern-2/)
-
-!
+Watch how to make the Riptide hat below on [Meladora’s Creations YouTube Channel](https://www.youtube.com/watch?v=naxfSFLw1p0), and be sure to follow along with the [written pattern right here](http://www.meladorascreations.com/riptide-slouch-hat-free-crochet-pattern-2/)!
 
 Lots of thanks to my very handsome model, who purposely tried to ignore me as I took photos! <3
 

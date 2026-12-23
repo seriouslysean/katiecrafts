@@ -25,19 +25,7 @@ tags:
     name: "raffle"
 ---
 
-The featured artist of the day is
-
-_Kyle_
-
-from
-
-[**Kyle Looby Jewelry**](https://www.etsy.com/shop/KyleLoobyJewelry "Kyle Looby Jewelry on Etsy")
-
-on Etsy! She is a super talented artisan who recycles everyday items into beautiful unique pieces of jewelry. Read all about her and her work below, and then find out how you can enter to win the gorgeous hand stamped bracelet above reminding you to
-
-[_“Be Brave”_](https://www.etsy.com/listing/190882447/reserved-fabric-wrapped-hand-stamped?ref=shop_home_active_8 "Be Brave Bracelet on Kyle Looby Jewelry")
-
-!
+The featured artist of the day is _Kyle_ from [**Kyle Looby Jewelry**](https://www.etsy.com/shop/KyleLoobyJewelry "Kyle Looby Jewelry on Etsy") on Etsy! She is a super talented artisan who recycles everyday items into beautiful unique pieces of jewelry. Read all about her and her work below, and then find out how you can enter to win the gorgeous hand stamped bracelet above reminding you to [_“Be Brave”_](https://www.etsy.com/listing/190882447/reserved-fabric-wrapped-hand-stamped?ref=shop_home_active_8 "Be Brave Bracelet on Kyle Looby Jewelry")!
 
 ## Tell us a little about yourself…
 
@@ -77,31 +65,11 @@ _I had not a clue what I was doing when I started Etsy and I’m still learning 
 
 _Also, get out into your community. Do craft shows and join an artist co-op if you can. It’s so important to have other artists to talk to you and to get feedback–good and bad–from your customers. Craft shows are pure market research._
 
-Today, Kyle Looby Jewelry is giving away
-
-[this beautiful bracelet](https://www.etsy.com/listing/190882447/reserved-fabric-wrapped-hand-stamped?ref=shop_home_active_8 "Wrapped Hand Stamped Bracelet from Kyle Looby Jewelry")
-
-! If you don’t want to wait to see if you win, you can buy something from her shop for
-
-**25% off**
-
-right now if you spend
-
-**$20.00**
-
-or more! Just use coupon code
-
-_**KatieCrafts**_
-
-at checkout! (Bonus: all Facebook fans get free shipping on their orders!)
+Today, Kyle Looby Jewelry is giving away [this beautiful bracelet](https://www.etsy.com/listing/190882447/reserved-fabric-wrapped-hand-stamped?ref=shop_home_active_8 "Wrapped Hand Stamped Bracelet from Kyle Looby Jewelry")! If you don’t want to wait to see if you win, you can buy something from her shop for **25% off** right now if you spend **$20.00** or more! Just use coupon code _**KatieCrafts**_ at checkout! (Bonus: all Facebook fans get free shipping on their orders!)
 
 Check out all of Kyle’s social media accounts and then sign yourself up for the free bracelet giveaway!
 
-[Facebook](https://www.facebook.com/KyleLoobyJewelry "Kyle Looby Jewelry on Facebook")
-
-♥︎
-
-**[Pinterest](http://www.pinterest.com/kylooby/ "Kyle Looby Jewelry on Pinterest")**♥︎**[Twitter](https://twitter.com/KyleLoobyJewelr "Kyle Looby Jewelry on Twitter")**♥︎**[Blog](http://www.kyleloobyjewelry.com/ "Kyle Looby Jewelry's Blog")**♥︎**[Instagram](http://instagram.com/kylelooby "Kyle Looby Jewelry on Instagram")**
+[Facebook](https://www.facebook.com/KyleLoobyJewelry "Kyle Looby Jewelry on Facebook") ♥︎ **[Pinterest](http://www.pinterest.com/kylooby/ "Kyle Looby Jewelry on Pinterest")**♥︎**[Twitter](https://twitter.com/KyleLoobyJewelr "Kyle Looby Jewelry on Twitter")**♥︎** [Blog](http://www.kyleloobyjewelry.com/ "Kyle Looby Jewelry's Blog") **♥︎** [Instagram](http://instagram.com/kylelooby "Kyle Looby Jewelry on Instagram")**
 
 _Please read all terms and conditions before signing up for the raffle! If you are a bot or your entry cannot be easily verified, you will be disqualified. Giveaway open to US residents only._
 

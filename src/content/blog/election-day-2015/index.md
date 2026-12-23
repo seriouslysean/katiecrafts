@@ -25,17 +25,9 @@ There are a lot of important issues to address this Election Day, so it’s IMPO
 
 Before you head off to the polls, here are a few things to check off your to-do list…
 
-1. Make sure you’re a registered voter! Your state’s website should have a place for you to check. Pennsylvania’s Voter Services will let you
+1. Make sure you’re a registered voter! Your state’s website should have a place for you to check. Pennsylvania’s Voter Services will let you **[check your status here](https://www.pavoterservices.state.pa.us/Pages/VoterRegistrationStatus.aspx)**.
 
-   **[check your status here](https://www.pavoterservices.state.pa.us/Pages/VoterRegistrationStatus.aspx)**
-
-   .
-
-2. Do some research. Check out websites like
-
-   **[CrowdPac](https://www.crowdpac.com/)**
-
-   to find info on all the candidates in one place, see where the money flow is going, etc.
+2. Do some research. Check out websites like **[CrowdPac](https://www.crowdpac.com/)** to find info on all the candidates in one place, see where the money flow is going, etc.
 
 3. Be sure to familiarize yourself with the candidates in your area. Find out what issues they are for and against and make the best decision for you.
 
@@ -45,10 +37,6 @@ Before you head off to the polls, here are a few things to check off your to-do 
 
 6. Find your polling place.
 
-If you are a registered voter living in Pennsylvania but aren’t sure where your Polling Place is,
-
-**[you can find it right here!](https://www.pavoterservices.state.pa.us/Pages/PollingPlaceInfo.aspx)**
-
-Mine is in a Vietnamese restaurant around the corner from my house… who knew! Maybe I’ll treat myself to lunch afterwards… 🙂
+If you are a registered voter living in Pennsylvania but aren’t sure where your Polling Place is, **[you can find it right here!](https://www.pavoterservices.state.pa.us/Pages/PollingPlaceInfo.aspx)** Mine is in a Vietnamese restaurant around the corner from my house… who knew! Maybe I’ll treat myself to lunch afterwards… 🙂
 
 Happy voting!

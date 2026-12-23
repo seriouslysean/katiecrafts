@@ -42,8 +42,4 @@ I love mint greens and teals, corals and peach hues during the summertime. Since
 15. [Wild Rose Herbs](https://www.etsy.com/listing/123556783/natural-lipstick-lip-tint-balm-peach?ref=tre-2726178676-15 "Wild Rose Herbs")
 16. [Pineapple Bay Studio](https://www.etsy.com/listing/178861897/watercolor-fabric-cherry-blossoms-peach?ref=tre-2726178676-16 "Pineapple Bay Studio")
 
-Head on over the the
-
-[**treasury on Etsy**](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNjE3ODY3Ng/millions-of-peaches "Etsy Treasury")
-
-to comment and fave your favorite items! Let me know in the comments what you like the best!
+Head on over the the [**treasury on Etsy**](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNjE3ODY3Ng/millions-of-peaches "Etsy Treasury") to comment and fave your favorite items! Let me know in the comments what you like the best!

@@ -21,11 +21,7 @@ tags:
     name: "tag"
 ---
 
-I was recently tagged in a fun get-to-know-you blogger game from May over at
-
-[La Vie En May](http://www.lavieenmay.com/ "La Vie En May")
-
-! It’s called “Life In Letters” and (as you probably have already guessed) includes a fun fact about me using each letter of the alphabet! It was cute and fun to do, and hopefully you all enjoy reading all about me, A through Z as much as I liked writing it!
+I was recently tagged in a fun get-to-know-you blogger game from May over at [La Vie En May](http://www.lavieenmay.com/ "La Vie En May")! It’s called “Life In Letters” and (as you probably have already guessed) includes a fun fact about me using each letter of the alphabet! It was cute and fun to do, and hopefully you all enjoy reading all about me, A through Z as much as I liked writing it!
 
 A- Artist. I went to school for art. Sadly, I rarely use it now. Except for the craftiness I do for this blog, that is!
 
@@ -77,9 +73,7 @@ T- Thanksgiving Dinner. My favorite meal of the whole year. Especially now that 
 
 U- Uniform. I went to Catholic school for 13 years. First, K thru 8th. Then High School. All 13 years I wore a uniform. 9 years of maroon skirts with white plaid, then 4 years of grey skirts with maroon plaid. When I had to figure out my daily outfits in college without the ease of throwing on the same uniform every day, I was at a loss. I ended up wearing pajama pants to class a lot my first year!
 
-V- Victoria. One of my favorite songs by one of my favorite bands, “Jukebox the Ghost.”
-
-[_Listen Here!_](https://www.youtube.com/watch?v=bnIJYJkFuBM "Victoria by Jukebox The Ghost")
+V- Victoria. One of my favorite songs by one of my favorite bands, “Jukebox the Ghost.” [_Listen Here!_](https://www.youtube.com/watch?v=bnIJYJkFuBM "Victoria by Jukebox The Ghost")
 
 W- Wine. White wine, specifically. I used to only drink red, but over the last couple of years I’ve slowly started changing my tastes to white and rose. Mmmm!
 
@@ -91,11 +85,7 @@ X- X-Box. This really has nothing to do with me, but my cat! Our X-box sits atop
 
 Y- Yellow. The color of the walls we just painted my childhood bedroom over the weekend! Dad had a few cans of “Golden Opportunity” in the basement and wanted us to throw out everything in my childhood bedroom, paint the walls, and fix it up so that it was nice. The yellow paint is still stuck to my nail polish.
 
-Z- Zeppoles. Every single year of Catholic school in Jersey ended with an end-of-year carnivals (also called fun-stival, because we were adorable.) All carnivals had a tent that sold funnel cake and zeppoles. Think smaller version of
-
-[beignets](/blog/nola-in-a-nutshell/ "NOLA in a Nutshell")
-
-. Hot, crispy on outside/soft on inside, covered in powdered sugar deliciousness and tossed in a greasy paper bag. I miss them.
+Z- Zeppoles. Every single year of Catholic school in Jersey ended with an end-of-year carnivals (also called fun-stival, because we were adorable.) All carnivals had a tent that sold funnel cake and zeppoles. Think smaller version of [beignets](/blog/nola-in-a-nutshell/ "NOLA in a Nutshell"). Hot, crispy on outside/soft on inside, covered in powdered sugar deliciousness and tossed in a greasy paper bag. I miss them.
 
 [![Life In Letters](./fnu7izgh0dm2pok-medium.jpg)](http://www.instructables.com/id/Zippy-Zeppoles-Italian-Fried-Doughnuts/)
 

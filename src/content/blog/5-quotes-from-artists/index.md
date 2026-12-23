@@ -35,11 +35,7 @@ tags:
     name: "van gogh"
 ---
 
-I really liked looking for
-
-[quotes on creativity](/blog/5-quotes-about-creativity/ "5 Quotes About Creativity")
-
-for my post awhile back. They were so inspiring, and I found SO many good ones while I was searching Pinterest. I’ve been gathering up quotes ever since, and have five new ones to share with you today! These aren’t just quotes about being creative, getting inspired or dreaming big- they are quotes FROM famous artists. That makes me love them even more. 🙂 Hope you find them as inspiring as I do!
+I really liked looking for [quotes on creativity](/blog/5-quotes-about-creativity/ "5 Quotes About Creativity") for my post awhile back. They were so inspiring, and I found SO many good ones while I was searching Pinterest. I’ve been gathering up quotes ever since, and have five new ones to share with you today! These aren’t just quotes about being creative, getting inspired or dreaming big- they are quotes FROM famous artists. That makes me love them even more. 🙂 Hope you find them as inspiring as I do!
 
 [![5 Quotes From Artists](./henri-matisse-3.jpg)](http://www.earlylearninghq.org.uk/class-management/inspirational-quotes/inspirational-quotation-poster-henri-matisse/)
 

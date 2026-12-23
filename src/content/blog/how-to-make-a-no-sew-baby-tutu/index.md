@@ -35,25 +35,9 @@ tags:
 
 Project: How to Make a No Sew Baby Tutu
 
-My best friend from home,
+My best friend from home, **K**, is having her second baby **TODAY**– this time a little girl! She found lots of things on Etsy that she wants to get baby-to-be, but most of them are very expensive. I told her I’d take care of a few of them myself, including the tutu she wanted for the newborn photos! This project was so much fun and maybe one of the easiest I’ve made, using just a simple slip knot technique. I wish I had a reason to make a ton more!
 
-**K**
-
-, is having her second baby
-
-**TODAY**
-
-– this time a little girl! She found lots of things on Etsy that she wants to get baby-to-be, but most of them are very expensive. I told her I’d take care of a few of them myself, including the tutu she wanted for the newborn photos! This project was so much fun and maybe one of the easiest I’ve made, using just a simple slip knot technique. I wish I had a reason to make a ton more!
-
-You may remember when I shared how to make little
-
-[_tulle pom pom flowers_](/blog/5-minute-tulle-pom-pom-flowers/ "5 Minute Tulle Pom Pom Flowers")
-
-a few weeks ago, and then how to make
-
-[_baby headbands_](/blog/how-to-make-baby-headbands/ "How To Make Baby Headbands")
-
-after that. All that work was to match this tutu for one super cute baby shower gift! It’s all starting to make sense now, right? 😉
+You may remember when I shared how to make little [_tulle pom pom flowers_](/blog/5-minute-tulle-pom-pom-flowers/ "5 Minute Tulle Pom Pom Flowers") a few weeks ago, and then how to make [_baby headbands_](/blog/how-to-make-baby-headbands/ "How To Make Baby Headbands") after that. All that work was to match this tutu for one super cute baby shower gift! It’s all starting to make sense now, right? 😉
 
 ## Materials:
 
@@ -73,15 +57,9 @@ after that. All that work was to match this tutu for one super cute baby shower 
 
 - Hot glue gun OR sewing machine (not pictured)
 
-\*I used
+\*I used [_Expo tulle_](http://amzn.to/14wPINX "Expo Tulle on Amazon") in “shiny” because I want it to catch the light a little more in photos! You can use the glitter kind or regular kind if you don’t want the shiny one (but it’s subtle shimmery tone is so cute!) The newborn skirt used a little more than half of each roll. If you aren’t sure how much you’ll need, always get extra, just in case.
 
-[_Expo tulle_](http://amzn.to/14wPINX "Expo Tulle on Amazon")
-
-in “shiny” because I want it to catch the light a little more in photos! You can use the glitter kind or regular kind if you don’t want the shiny one (but it’s subtle shimmery tone is so cute!) The newborn skirt used a little more than half of each roll. If you aren’t sure how much you’ll need, always get extra, just in case.
-
-> _Note: Using a hot glue gun will make this tutu_
->
-> _**100% completely no sew**! However, I sewed the elastic together simply because it is stronger and has a better chance of staying in one piece longer. Obviously, sewing this spot together negates the whole “no sew” idea, so it’s up to you! The rest of the tutu is made without sewing, so even if you do sew together the elastic, it is super minimal and can be done by hand in just a few minutes!\&#xA;_
+> _Note: Using a hot glue gun will make this tutu **100% completely no sew**! However, I sewed the elastic together simply because it is stronger and has a better chance of staying in one piece longer. Obviously, sewing this spot together negates the whole “no sew” idea, so it’s up to you! The rest of the tutu is made without sewing, so even if you do sew together the elastic, it is super minimal and can be done by hand in just a few minutes!_
 
 ## Instructions:
 
@@ -93,19 +71,13 @@ in “shiny” because I want it to catch the light a little more in photos! You
 
 ![How to Make a No Sew Baby Tutu tutorial by](./baby-tutu-7.jpg)
 
-- Now that your waistband is made, stretch it out on the hooks of the hanger, or a roll of paper towels, or a square of cardboard or even your thigh! As long as the elastic is stretched a little bit, just not TOO much.
-
-  _I started out using a hanger but realized since it’s a newborn tutu, the smallest tutu I could make, it would be too large for the elastic. SO I switched to cardboard. You’ll see what works best for you!_
+- Now that your waistband is made, stretch it out on the hooks of the hanger, or a roll of paper towels, or a square of cardboard or even your thigh! As long as the elastic is stretched a little bit, just not TOO much. _I started out using a hanger but realized since it’s a newborn tutu, the smallest tutu I could make, it would be too large for the elastic. SO I switched to cardboard. You’ll see what works best for you!_
 
 ![How to Make a No Sew Baby Tutu tutorial by](./baby-tutu-8.jpg)
 
 - Next, you will need to cut your tulle in to neat 14 inch strips. I ended up using 36 strips of each color. Combining the two pinks that are just a couple shades apart gives a great dimension to the skirt, but you can use all one color, or completely varying colors if you like.
 
-- Cutting all the strips at once makes the next part go much quicker, so cut ahead of time for ready to go piles. If you run out of strips, you can of course pause and make more. There was a
-
-  _ton_
-
-  of static electricity on my cutting mat so my piles were more like giant messy lumps. I tried to make them neat piles for the photo, but that didn’t work out very well.
+- Cutting all the strips at once makes the next part go much quicker, so cut ahead of time for ready to go piles. If you run out of strips, you can of course pause and make more. There was a _ton_ of static electricity on my cutting mat so my piles were more like giant messy lumps. I tried to make them neat piles for the photo, but that didn’t work out very well.
 
 ![How to Make a No Sew Baby Tutu tutorial by](./baby-tutu-9.jpg)
 
@@ -139,15 +111,7 @@ in “shiny” because I want it to catch the light a little more in photos! You
 
 ![How to Make a No Sew Baby Tutu tutorial by](./baby-tutu-4.jpg)
 
-- Step back and
-
-  _ooh_
-
-  and
-
-  _ahh_
-
-  at your adorable work!
+- Step back and _ooh_ and _ahh_ at your adorable work!
 
 ![How to Make a No Sew Baby Tutu tutorial by](./baby-tutu-2.jpg)
 
@@ -167,8 +131,4 @@ in “shiny” because I want it to catch the light a little more in photos! You
 
 ![How to Make a No Sew Baby Tutu tutorial by](./baby-tutu-1.jpg)
 
-Welcome to the world, little
-
-**E**
-
-! I can’t wait to meet you!
+Welcome to the world, little **E**! I can’t wait to meet you!

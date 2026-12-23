@@ -29,9 +29,7 @@ tags:
     name: "sassy"
 ---
 
-It’s officially the last Wednesday of March, thus the end of National Crochet Month is nearing. Fear not, though! That doesn’t mean Etsy Featured Shops are a thing of the past. In fact, there are a few more already lined up, so stay tuned! For now, we will close out National Crochet Month with an interview by an extremely talented (and awesome!) Etsy newcomer: Allison from
-
-**[omgsrsly: handcrafted sass!](https://www.etsy.com/shop/omgsrsly?ref=pr_shop_more "omgsrsly on Etsy")**
+It’s officially the last Wednesday of March, thus the end of National Crochet Month is nearing. Fear not, though! That doesn’t mean Etsy Featured Shops are a thing of the past. In fact, there are a few more already lined up, so stay tuned! For now, we will close out National Crochet Month with an interview by an extremely talented (and awesome!) Etsy newcomer: Allison from **[omgsrsly: handcrafted sass!](https://www.etsy.com/shop/omgsrsly?ref=pr_shop_more "omgsrsly on Etsy")**
 
 ## Tell us a little about yourself…
 
@@ -63,16 +61,4 @@ _I’ve only recently opened my shop, so I don’t have too much in the way of v
 
 [![Featured Etsy Shop: Omgsrsly](./omg-cross-stitch.jpg)](https://www.etsy.com/listing/183040855/omg-framed-cross-stitch?ref=listing-shop-header-0)
 
-Allison’s shop,
-
-[**omgsrsly**](https://www.etsy.com/shop/omgsrsly?ref=pr_shop_more "omgsrsly on Etsy")
-
-, is super mega brand new to the Etsy marketplace, so be sure to pop on over to her page, check out her stuff, and give her a few faves! If you fall in love with one of her amazing infinity scarves (or super sassy cross stitches!), you can use our
-
-**exclusive coupon code****KATIESCRAFTS**
-
-to get
-
-_15% off of ANY order_
-
-!! As soon as I’m done writing this post, I’ll be heading over and getting something myself!
+Allison’s shop, [**omgsrsly**](https://www.etsy.com/shop/omgsrsly?ref=pr_shop_more "omgsrsly on Etsy"), is super mega brand new to the Etsy marketplace, so be sure to pop on over to her page, check out her stuff, and give her a few faves! If you fall in love with one of her amazing infinity scarves (or super sassy cross stitches!), you can use our **exclusive coupon code** **KATIESCRAFTS** to get _15% off of ANY order_!! As soon as I’m done writing this post, I’ll be heading over and getting something myself!

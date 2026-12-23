@@ -29,11 +29,7 @@ My father doesn’t really like sports that much. He isn’t in to golf. He does
 
 Most items marketed for Father’s Day aren’t relevant to my Dad’s likes, which always made the holiday hard. But like I said before, Etsy is a life saver. Here are a ton of items I know he would appreciate! I love the last t-shirt, though I’m married and no longer dating now. Still, I know if I bought that for him back when I was in high school, he would have worn it practically every day!
 
-Father’s Day is Sunday, June 21st, so you totally have enough time to shop these wonderful stores! Check out all the shops below and the
-
-_[original Etsy treasury right here](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNDk1NDM2Nw/fathers-day-gift-ideas-2015)_
-
-! Happy shopping!
+Father’s Day is Sunday, June 21st, so you totally have enough time to shop these wonderful stores! Check out all the shops below and the _[original Etsy treasury right here](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNDk1NDM2Nw/fathers-day-gift-ideas-2015)_! Happy shopping!
 
 1. [Shirt Candy](https://www.etsy.com/listing/201055865/pops-since-t-shirt-fathers-day-custom?ref=tre-2724954367-1)
 2. [Sweet Pine Hills](https://www.etsy.com/listing/190587045/fathers-day-gift-custom-engraved-cutting?ref=tre-2724954367-2)

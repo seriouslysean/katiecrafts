@@ -43,25 +43,9 @@ tags:
     name: "wedding planning"
 ---
 
-Last week’s
+Last week’s [4th of July Mason Jar DIY](/blog/4th-of-july-mason-jar-candles/ "4th of July Mason Jar Candles") made me think back to my wedding! I used Mason jars in a few different ways, and had even more ways that I had wanted to use them (but simply ran out of time to do so!) Since we are smack in the middle of Wedding Season right now, I thought there would be no better time to share some great do-it-yourself ideas on how to use Mason jars at your own rustic shabby chic wedding!
 
-[4th of July Mason Jar DIY](/blog/4th-of-july-mason-jar-candles/ "4th of July Mason Jar Candles")
-
-made me think back to my wedding! I used Mason jars in a few different ways, and had even more ways that I had wanted to use them (but simply ran out of time to do so!) Since we are smack in the middle of Wedding Season right now, I thought there would be no better time to share some great do-it-yourself ideas on how to use Mason jars at your own rustic shabby chic wedding!
-
-If you are looking for some wedding décor that is less DIY but still super personalized, you have lots of options to help you plan your wedding. Put your engagement photos to good use by featuring them on some of your wedding decorations! Sites like
-
-[Shutterfly](http://www.shutterfly.com)
-
-have got you covered for
-
-[tabletop decoration ideas](http://www.shutterfly.com/home-decor-new?esch=1\&s_tnt=165904:8:0)
-
-that you and your fiancé will love! (They’ve even got some pretty amazing
-
-[gift ideas](http://www.shutterfly.com/weddings/)
-
-!) No matter what you end up choosing, as long as you love it, everyone else will too!
+If you are looking for some wedding décor that is less DIY but still super personalized, you have lots of options to help you plan your wedding. Put your engagement photos to good use by featuring them on some of your wedding decorations! Sites like [Shutterfly](http://www.shutterfly.com) have got you covered for [tabletop decoration ideas](http://www.shutterfly.com/home-decor-new?esch=1\&s_tnt=165904:8:0) that you and your fiancé will love! (They’ve even got some pretty amazing [gift ideas](http://www.shutterfly.com/weddings/)!) No matter what you end up choosing, as long as you love it, everyone else will too!
 
 All of my ideas down below would make a fabulous wedding favor, as well as a really cute centerpiece or decoration on the tables! I love when things have a dual purpose, don’t you? I used 4-ounce quilted Jelly jars for these projects, but other sizes would work too! Just adjust your materials to fit. Here are each of the three ideas, complete with photos, tutorials and even a recipe thrown in the mix! Enjoy!
 
@@ -243,11 +227,7 @@ Instructions:
 
 What it looks like dry!
 
-- When your jar is
-
-  _totally dry,_
-
-  use the sandpaper to go over the raised areas of glass. This will give it the distressed vintage look! If you are using a jar with raised text on it (such as Ball), then you can gently scrape away the paint from the word so it becomes visible. Because I used the quilted jars, I was able to distress many spots! Do this to your heart’s content- it is up to you how you want it to look.
+- When your jar is _totally dry,_ use the sandpaper to go over the raised areas of glass. This will give it the distressed vintage look! If you are using a jar with raised text on it (such as Ball), then you can gently scrape away the paint from the word so it becomes visible. Because I used the quilted jars, I was able to distress many spots! Do this to your heart’s content- it is up to you how you want it to look.
 
 ![Wedding Mason Jars: 3 DIYs by](./img-4454.jpg)
 

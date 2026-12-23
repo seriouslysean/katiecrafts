@@ -28,35 +28,13 @@ tags:
     name: "national crochet month"
 ---
 
-If you weren’t already aware, the entire month of
-
-**March**
-
-is
-
-**National Crochet Month**
-
-! In celebration of such, I’ll be featuring one
-
-**Etsy**
-
-shop each week that specializes in crocheted items! First up is the very talented
-
-**Zainab**
-
-of
-
-**[Made With Sweetness](https://www.etsy.com/shop/MadeWithSweetness "MadeWithSweetness on Etsy")**
-
-! You’re going to love the handmade headbands and flowers!
+If you weren’t already aware, the entire month of **March** is **National Crochet Month**! In celebration of such, I’ll be featuring one **Etsy** shop each week that specializes in crocheted items! First up is the very talented **Zainab** of **[Made With Sweetness](https://www.etsy.com/shop/MadeWithSweetness "MadeWithSweetness on Etsy")**! You’re going to love the handmade headbands and flowers!
 
 
 
 ## Tell us a little about yourself…
 
-_My name is Zainab and I live somewhere close to the beaches in Florida. I crochet children’s accessories and have an Etsy shop called_
-
-_[**MadeWithSweetness.**](https://www.etsy.com/shop/MadeWithSweetness "MadeWithSweetness on Etsy")_
+_My name is Zainab and I live somewhere close to the beaches in Florida. I crochet children’s accessories and have an Etsy shop called [**MadeWithSweetness.**](https://www.etsy.com/shop/MadeWithSweetness "MadeWithSweetness on Etsy")_
 
 ## What do you love about crocheting?
 

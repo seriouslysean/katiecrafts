@@ -35,11 +35,7 @@ tags:
 
 Project: DIY Handmade Stamps
 
-I recently bought little kraft brown jewelry boxes to ship my rings and earrings on
-
-[Etsy](http://katiecrafts.etsy.com "Katie Crafts on Etsy")
-
-, but they are plain and I wanted to give them my personal touch. I have Katie Crafts logo stickers, and they are cute! But they are white. I really wanted to keep the handmade kraft brown look with a logo stamp instead. They can get expensive- so I decided (of course!) to just make it myself. It was SUCH a fun little project and I can’t wait to make more!
+I recently bought little kraft brown jewelry boxes to ship my rings and earrings on [Etsy](http://katiecrafts.etsy.com "Katie Crafts on Etsy"), but they are plain and I wanted to give them my personal touch. I have Katie Crafts logo stickers, and they are cute! But they are white. I really wanted to keep the handmade kraft brown look with a logo stamp instead. They can get expensive- so I decided (of course!) to just make it myself. It was SUCH a fun little project and I can’t wait to make more!
 
 A couple of years ago, I took a printmaking class that focused on three techniques: lithography, etching (aquatint) and relief (linocut). The linocut printing technique is about removing ALL the negative space, and leaving your image raised so that it’s the only part that catches the ink- much like a stamp.
 
@@ -47,9 +43,7 @@ I bought a super cheap kit (it was under ten bucks!) that included a 4×6 sheet 
 
 ## Materials:
 
-- [Speedball Stamp Making Kit](http://amzn.to/1jHoI2i "Speedball Stamp Making Kit")
-
-  (or the above contents of such a kit)
+- [Speedball Stamp Making Kit](http://amzn.to/1jHoI2i "Speedball Stamp Making Kit") (or the above contents of such a kit)
 
 - Ink pad, water-based
 

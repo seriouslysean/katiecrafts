@@ -33,11 +33,7 @@ tags:
 
 It’s New Year’s Eve! I cannot believe this year went by so quickly… and yet, I’m SO happy for 2016 to get here! You may have big plans of heading out on the town tonight, or maybe you’re staying in with a few good friends- no matter what your night entails, wouldn’t it be nice to have super cute NYE nails? Here’s a last minute New Year’s Eve nail art design that anyone can pull off, is quick to do and will go with any outfit!
 
-First, let me tell you about this awesome
-
-**[e.l.f. glam color collection](http://www.amazon.com/gp/product/B019AE7A9U/ref=as_li_qf_sp_asin_il_tl?ie=UTF8\&camp=1789\&creative=9325\&creativeASIN=B019AE7A9U\&linkCode=as2\&tag=katicraf-20\&linkId=QMJHOBMNDW4H5SKM)**
-
-I got for Christmas! It has 8 amazing nail polish shades in it, plus a bottle of matte top coat. I can’t wait to try them all out, but for this tutorial I paired just three of them (Gold Star, Pot of Gold and Liquid Metal) with my trusty black polish. I thought the gold and silver polishes may need a base coat of something else but they weren’t transparent at all! That’s why for one photo, you’ll see my thumb with gray polish on it. Don’t worry though- it was completely covered with just one coat of silver!
+First, let me tell you about this awesome **[e.l.f. glam color collection](http://www.amazon.com/gp/product/B019AE7A9U/ref=as_li_qf_sp_asin_il_tl?ie=UTF8\&camp=1789\&creative=9325\&creativeASIN=B019AE7A9U\&linkCode=as2\&tag=katicraf-20\&linkId=QMJHOBMNDW4H5SKM)** I got for Christmas! It has 8 amazing nail polish shades in it, plus a bottle of matte top coat. I can’t wait to try them all out, but for this tutorial I paired just three of them (Gold Star, Pot of Gold and Liquid Metal) with my trusty black polish. I thought the gold and silver polishes may need a base coat of something else but they weren’t transparent at all! That’s why for one photo, you’ll see my thumb with gray polish on it. Don’t worry though- it was completely covered with just one coat of silver!
 
 Now on to the lovely black, silver and gold look that I think is a perfect complement to any NYE outfit! You’re really going to love it- it’s the easiest design EVER (even if it looks kind of fancy!)
 

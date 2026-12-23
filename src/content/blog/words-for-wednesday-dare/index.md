@@ -18,19 +18,11 @@ tags:
 
 Happy Wednesday! Today’s wonderful quote is one from the dreamer himself, Walt Disney.
 
-> __
->
 > _**“First, Think.**_
->
-> __
 >
 > _**Second, Believe.**_
 >
-> __
->
 > _**Third, Dream.**_
->
-> __
 >
 > _**& Finally, Dare.”**_
 

@@ -35,11 +35,7 @@ tags:
 
 Project: DIY Decorative Thumb Tacks
 
-I bought two really cute
-
-[Martha Stewart](http://www.staples.com/Message-Boards/cat_CL204819 "Martha Stewart Message Boards at Staples")
-
-(of course!) message boards at Staples to go above my new work area, and while some of the push pins come in fun colors, it wasn’t quite enough. Obviously I had to make my own! I love the way these fabric covered thumb tacks came out, and love even more that they only took 5 steps!
+I bought two really cute [Martha Stewart](http://www.staples.com/Message-Boards/cat_CL204819 "Martha Stewart Message Boards at Staples") (of course!) message boards at Staples to go above my new work area, and while some of the push pins come in fun colors, it wasn’t quite enough. Obviously I had to make my own! I love the way these fabric covered thumb tacks came out, and love even more that they only took 5 steps!
 
 I love these little decorative thumb tacks and plan on making more for my second board. It’s also a chance to use up more fabric from my scrap basket! Yay for fabric scrap basket projects!
 
@@ -55,19 +51,7 @@ I love these little decorative thumb tacks and plan on making more for my second
 
 \*Tool consists of two rubber/plastic pieces and comes with most kits. Just check!
 
-The thumb tacks I used fit EXACTLY inside the covered button tops,
-
-**sans**
-
-backs (I used
-
-**Size 20**
-
-, 1/2 inch). If you have larger button covers, you can still make the tacks! Just
-
-**use**
-
-the back and then glue the thumb tack to the back.
+The thumb tacks I used fit EXACTLY inside the covered button tops, **sans** backs (I used **Size 20**, 1/2 inch). If you have larger button covers, you can still make the tacks! Just **use** the back and then glue the thumb tack to the back.
 
 ## Instructions:
 
@@ -87,11 +71,7 @@ And now on to the five easy (if not SOMETIMES ANNOYING) steps- don’t let the a
 
 ![DIY Decorative Thumb Tacks by](./tacks-step-3-b.png)
 
-- Once it’s pushed in, it will look like the above photo. If there are extra shreds of fabric, or a lot of fabric sticking out the top,
-
-  **CUT**
-
-  it. You don’t want too much fabric! But don’t cut it too short, either!
+- Once it’s pushed in, it will look like the above photo. If there are extra shreds of fabric, or a lot of fabric sticking out the top, **CUT** it. You don’t want too much fabric! But don’t cut it too short, either!
 
 ![DIY Decorative Thumb Tacks by](./tacks-step-4.png)
 

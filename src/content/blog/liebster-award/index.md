@@ -17,27 +17,7 @@ tags:
     name: "liebster award"
 ---
 
-Hip hip hooray! Katie Crafts has been nominated for a
-
-**Liebster Award**
-
-! “What the heck is that?” you ask? Well, I’ll tell you. First, let’s define Liebster: it’s German origins tag it as meaning
-
-**“beloved, sweetheart, darling.”**
-
-That being said, it’s an award that is given to bloggers by bloggers, to recognize us little guys who are just starting out and/or haven’t made it big yet- those of us who are just
-
-**darling**
-
-and deserve for others to know that! My nomination came from the lovely Alison (thank you!) over at
-
-[**Texas Farmer’s Daughter**](http://texasfarmersdaughter.com/the-liebster-award/ "Texas Farmer's Daughter")
-
-. I’m in love with her blog (and her
-
-[**Etsy**](https://www.etsy.com/shop/TexasFarmersDaughter "Texas Farmer's Daughter on Etsy")
-
-shop!) so be sure to check both of them out!
+Hip hip hooray! Katie Crafts has been nominated for a **Liebster Award**! “What the heck is that?” you ask? Well, I’ll tell you. First, let’s define Liebster: it’s German origins tag it as meaning **“beloved, sweetheart, darling.”** That being said, it’s an award that is given to bloggers by bloggers, to recognize us little guys who are just starting out and/or haven’t made it big yet- those of us who are just **darling** and deserve for others to know that! My nomination came from the lovely Alison (thank you!) over at [**Texas Farmer’s Daughter**](http://texasfarmersdaughter.com/the-liebster-award/ "Texas Farmer's Daughter"). I’m in love with her blog (and her [**Etsy**](https://www.etsy.com/shop/TexasFarmersDaughter "Texas Farmer's Daughter on Etsy") shop!) so be sure to check both of them out!
 
 I love the way this Award works. It’s all about meeting new bloggers, networking, making friends and discovering new blogs that you may not have known existed before! You can accept the Award and continue to pay-it-forward by nominating blogs you believe deserve a nod, or you can decline and wonder why that rain cloud is suddenly following you around 24/7. Okay, maybe I’m kidding about the last part.. or am I? I don’t want to find out, so I’m happily accepting! If you are too, read the rules below!
 
@@ -71,13 +51,9 @@ _I want all the pets! I want a cute little hedgehog, and I want a fuzzy little p
 
 _Besides my really bad TV? I suppose turning my music up way-too-loudly-for-apartment-building-standards and dancing around (…with my cats…) while I craft and work._
 
-_\&#xA;_
-
 5\. What’s the last book you read?
 
-_“Meet Me at the Cupcake Café” by Jenny Colgan! I talk about it in my first_
-
-_[Sunday Funday Issue](/blog/sunday-funday-issue-1/ "Sunday Funday: Issue 1")! So adorable. I just picked up another book by her in the same vein, “The Loveliest Chocolate Shop in Paris.” I hope to snuggle up on the couch in my PJs and start it soon!_
+_“Meet Me at the Cupcake Café” by Jenny Colgan! I talk about it in my first [Sunday Funday Issue](/blog/sunday-funday-issue-1/ "Sunday Funday: Issue 1")! So adorable. I just picked up another book by her in the same vein, “The Loveliest Chocolate Shop in Paris.” I hope to snuggle up on the couch in my PJs and start it soon!_
 
 6\. What’s your biggest pet peeve?
 

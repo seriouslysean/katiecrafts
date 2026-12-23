@@ -33,11 +33,7 @@ Now that it’s Summer and school is out, there is a great chance you have a Gra
 
 How great are these Etsy shops?! Grad costumes for puppies, inspirational artwork and jewelry, maps of your old (or new!) school, stuff for your dorm: what fantastic ideas for a new graduate! Hope you find it as helpful as I do!
 
-You can find the link to the full treasury
-
-[**here on Etsy**](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNjM5MTgzNg/great-grad-gifts "Great Grad Gifts: Gift Ideas from Katie Crafts on Etsy")
-
-.
+You can find the link to the full treasury [**here on Etsy**](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNjM5MTgzNg/great-grad-gifts "Great Grad Gifts: Gift Ideas from Katie Crafts on Etsy").
 
 Here is each shop above, if you want to get a closer look at their items!
 

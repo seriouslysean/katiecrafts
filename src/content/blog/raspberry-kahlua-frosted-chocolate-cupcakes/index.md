@@ -32,11 +32,7 @@ Some of you may not know this about me, but I used to be a little obsessed with 
 
 This recipe is for cupcakes that are made completely from scratch. Not all of my recipes are, though. You can (as I’ve done with this recipe several times) use a boxed mix as your starting point and add to it. Even if you make the cupcakes entirely out of a box, it really doesn’t matter. The key is having freshly made frosting- it really makes all the difference in the world.
 
-I came up with this recipe one evening in a fit of pure genius. I was in the mood to bake. I had
-
-[**Torani raspberry syrup**](http://amzn.to/1f6DpWj "Torani Raspberry Syrup")
-
-on hand, though I can’t remember where it came from. I had just bought a bottle of Kahlua. I already loved the flavoring of dark chocolate with raspberry, so I figured I would just combine it all and see what happened. It was a pretty damn good choice.
+I came up with this recipe one evening in a fit of pure genius. I was in the mood to bake. I had [**Torani raspberry syrup**](http://amzn.to/1f6DpWj "Torani Raspberry Syrup") on hand, though I can’t remember where it came from. I had just bought a bottle of Kahlua. I already loved the flavoring of dark chocolate with raspberry, so I figured I would just combine it all and see what happened. It was a pretty damn good choice.
 
 ## Ingredients for Chocolate Cake\*:
 
@@ -108,17 +104,9 @@ _\*I usually use butter flavored shortening for its lovely buttery flavor. Being
 
 - I also wanted the frosting to be a raspberry color, so I used two drops of pink and three drops of purple food coloring.
 
-- Ice your cupcakes only when completely cooled. Use a
+- Ice your cupcakes only when completely cooled. Use a [fun frosting tip](http://amzn.to/1jmVwN0 "Wilton Master Decorating Tips Set") if you like.
 
-  [fun frosting tip](http://amzn.to/1jmVwN0 "Wilton Master Decorating Tips Set")
-
-  if you like.
-
-- Shave chocolate (I’d go with a good one, like
-
-  [**Lindt**](http://amzn.to/1gpzwhM "Lindt 70% Dark Chocolate")
-
-  . It’s the first thing you’ll taste!) on top of each cupcake to give a little something extra. If you have raspberries on hand, put one or two on top. Be creative!
+- Shave chocolate (I’d go with a good one, like [**Lindt**](http://amzn.to/1gpzwhM "Lindt 70% Dark Chocolate"). It’s the first thing you’ll taste!) on top of each cupcake to give a little something extra. If you have raspberries on hand, put one or two on top. Be creative!
 
 ![](./dsc-0178.jpg)
 

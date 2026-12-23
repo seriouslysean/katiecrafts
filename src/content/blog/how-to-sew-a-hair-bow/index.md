@@ -33,11 +33,7 @@ tags:
 
 Project: How To Sew A Hair Bow
 
-Today is
-
-_National Sewing Machine Day_
-
-! Break out your old Singer and follow my tutorial to make yourself a mega cute hair bow in honor of the ‘holiday’! 😉
+Today is _National Sewing Machine Day_! Break out your old Singer and follow my tutorial to make yourself a mega cute hair bow in honor of the ‘holiday’! 😉
 
 > Don’t tell your sewing machine this, since it’s her big day and all, but you can hand stitch this project, too! A sewing machine just makes it go by that much quicker. In under ten minutes your bow is made, and then you are just waiting on glue to dry to clip it in your hair. It’s a great weekend project- by Monday you’ll have half a dozen to match your outfits!
 

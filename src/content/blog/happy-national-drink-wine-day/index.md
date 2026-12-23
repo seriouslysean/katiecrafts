@@ -27,17 +27,9 @@ tags:
     name: "wine"
 ---
 
-GREAT NEWS!! Today, February 18th, is
+GREAT NEWS!! Today, February 18th, is **[National Drink Wine Day](http://nationaldrinkwineday.org/)**! Just in case you needed another reason to pour yourself a glass of red or white with dinner, this is the perfect excuse. Did you say that you wanted to shop, too? Perfect! Here is a treasury with my favorite Etsy picks for all things wine!
 
-**[National Drink Wine Day](http://nationaldrinkwineday.org/)**
-
-! Just in case you needed another reason to pour yourself a glass of red or white with dinner, this is the perfect excuse. Did you say that you wanted to shop, too? Perfect! Here is a treasury with my favorite Etsy picks for all things wine!
-
-How absolutely wonderful are these items!? I think I need all of them.
-
-_**[You can shop the original treasury right here](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNTY4Nzk2MQ/celebrating-national-drink-wine-day)**_
-
-, or click on each of the items below to take you to their pages! Happy shopping (and Happy National Drink Wine Day!)
+How absolutely wonderful are these items!? I think I need all of them. _**[You can shop the original treasury right here](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNTY4Nzk2MQ/celebrating-national-drink-wine-day)**_, or click on each of the items below to take you to their pages! Happy shopping (and Happy National Drink Wine Day!)
 
 1. **[Wine It Out](https://www.etsy.com/listing/240042207/wine-cork-letters-handmade-and?ref=tre-2725687961-1)**
 2. **[15 Tangerines](https://www.etsy.com/listing/110334937/periodic-table-of-elements-wine-wooden?ref=tre-2725687961-2)**
