@@ -37,88 +37,38 @@ Anyway, back to the free printables! I have little glass jars that I used for so
 
 On to the freebies! Please be sure to stop by the websites who created each of these wonderful printables and download from them!
 
-This first one comes from
+This first one comes from **[Craftily Ever After](http://craftily-ever-after.blogspot.com/2010/10/free-download-halloween-version-of-keep.html)** and features a witch reminding you to Eat, Drink and Be Scary! The plates I have for my party have this same saying on them, so this would make a great sign to match my stuff!
 
-**[Craftily Ever After](http://craftily-ever-after.blogspot.com/2010/10/free-download-halloween-version-of-keep.html)**
+Making cupcakes for your party this year? Print out these super cute Cupcake Toppers from **[Life Made Simple](http://lifemadesimplebakes.com/2012/10/halloween-cupcake-toppers/)**! Print, cut out, stick on toothpicks and you’ve got cupcakes that match your festivities!
 
-and features a witch reminding you to Eat, Drink and Be Scary! The plates I have for my party have this same saying on them, so this would make a great sign to match my stuff!
-
-Making cupcakes for your party this year? Print out these super cute Cupcake Toppers from
-
-**[Life Made Simple](http://lifemadesimplebakes.com/2012/10/halloween-cupcake-toppers/)**
-
-! Print, cut out, stick on toothpicks and you’ve got cupcakes that match your festivities!
-
-These are the labels I used from
-
-**[HubPages](http://hubpages.com/holidays/free-halloween-bottle-labels)**
-
-, but there are other choices as well! Check them all out!
+These are the labels I used from **[HubPages](http://hubpages.com/holidays/free-halloween-bottle-labels)**, but there are other choices as well! Check them all out!
 
 ![Free Halloween Printables](./halloween-bingo-free-printable.jpg)
 
-[Artsy Fartsy Mama](http://www.artsyfartsymama.com/2011/10/halloween-bingo-free-printable.html)
-
-shared a really cute printable Bingo game that is Halloween themed! Perfect for any kiddies attending your party!
+[Artsy Fartsy Mama](http://www.artsyfartsymama.com/2011/10/halloween-bingo-free-printable.html) shared a really cute printable Bingo game that is Halloween themed! Perfect for any kiddies attending your party!
 
 ![Free Halloween Printables](./5-halloween-silhouettes-free-printables-nobiggie-net.jpg)
 
-I love these Halloween silhouettes from
-
-**[No Biggie](http://www.nobiggie.net/5-simple-halloween-silhouettes-free-printables/)**
-
-! If you have some matching frames or some spray paint to make them match, you can print these out and make a little scary wall collage!
+I love these Halloween silhouettes from **[No Biggie](http://www.nobiggie.net/5-simple-halloween-silhouettes-free-printables/)**! If you have some matching frames or some spray paint to make them match, you can print these out and make a little scary wall collage!
 
 ![Free Halloween Printables](./halloween-chalkboard-printables.png)
 
-These chalkboard printables from
-
-**[The Shabby Creek Cottage](http://www.theshabbycreekcottage.com/2014/09/free-printable-halloween-art.html)**
-
-are so fun! Instead of print one out, I used the “Double, Double, Toil and Trouble…” one as my reference and drew it on my wall chalkboard. It looks great!
+These chalkboard printables from **[The Shabby Creek Cottage](http://www.theshabbycreekcottage.com/2014/09/free-printable-halloween-art.html)** are so fun! Instead of print one out, I used the “Double, Double, Toil and Trouble…” one as my reference and drew it on my wall chalkboard. It looks great!
 
 ![Free Halloween Printables](./candy-collectors-web1.jpg)
 
-This printable from
-
-**[Eighteen 25](http://eighteen25.com/2013/10/candy-collectors-halloween-print/)**
-
-would make a great sign for a front door, to let Trick-or-Treaters know you mean business!
+This printable from **[Eighteen 25](http://eighteen25.com/2013/10/candy-collectors-halloween-print/)** would make a great sign for a front door, to let Trick-or-Treaters know you mean business!
 
 ![Free Halloween Printables](./halloween-labels-ppc.jpg)
 
-Here are some more apothecary labels that would make your bottles look great! They come from
-
-**[Party Planning Center](http://partyplanningcenter.blogspot.com/2014/09/printable-halloween-apothecary-labels.html)**
-
-.
+Here are some more apothecary labels that would make your bottles look great! They come from **[Party Planning Center](http://partyplanningcenter.blogspot.com/2014/09/printable-halloween-apothecary-labels.html)**.
 
 ![Free Halloween Printables](./16-easy-but-awesome-homemade-halloween-decorations-mice.jpg)
 
-I bought these mice silhouettes from Martha Stewart a few years ago, and they look SUPER cute going up my stairs! If I’d thought about it then, I probably could have just found and printed some at home instead! You can print some from
-
-**[Listotic](http://www.listotic.com/16-awesome-homemade-halloween-decorations/16/)**
-
-.
+I bought these mice silhouettes from Martha Stewart a few years ago, and they look SUPER cute going up my stairs! If I’d thought about it then, I probably could have just found and printed some at home instead! You can print some from **[Listotic](http://www.listotic.com/16-awesome-homemade-halloween-decorations/16/)**.
 
 ![Free Halloween Printables](./halloween-party-sample-01-edab8c19-31a8-47da-a50e-8b9192d2c30f.png)
 
-Lastly,
+Lastly, **[We Heart Parties](http://www.weheartparties.com/free-printables/post/2013/9/bright-halloween-party)** has everything you need in one place to turn out a cute Halloween party!
 
-**[We Heart Parties](http://www.weheartparties.com/free-printables/post/2013/9/bright-halloween-party)**
-
-has everything you need in one place to turn out a cute Halloween party!
-
-Hope you liked all the free Halloween printables I found! I think they’re pretty great! Don’t forget about my ideas for
-
-**[last minute Halloween costumes](/blog/last-minute-halloween-costume-idea-diy/)**
-
-,
-
-**[DIY veils](/blog/day-of-the-dead-easy-diy-veil/)**
-
-, and my
-
-**[several](/blog/tombstone-nail-art/)[different](/blog/nail-art-design-halloween-manicure/)[Halloween](/blog/boo-tiful-halloween-nails/)[nail art tutorials](/blog/frankenstein-nail-art-tutorial/)!**
-
-Hope you have a happy and safe Halloweeeeeeen!
+Hope you liked all the free Halloween printables I found! I think they’re pretty great! Don’t forget about my ideas for **[last minute Halloween costumes](/blog/last-minute-halloween-costume-idea-diy/)**, **[DIY veils](/blog/day-of-the-dead-easy-diy-veil/)**, and my **[several](/blog/tombstone-nail-art/) [different](/blog/nail-art-design-halloween-manicure/) [Halloween](/blog/boo-tiful-halloween-nails/) [nail art tutorials](/blog/frankenstein-nail-art-tutorial/)!** Hope you have a happy and safe Halloweeeeeeen!

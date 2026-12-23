@@ -27,11 +27,7 @@ tags:
 
 It’s that time of year again! Back to school shopping used to be my favorite thing. New and colorful folders, pencil cases and gel pens; book bags, accessories and clothes- nothing like getting a chance to start anew. Here are all the beautiful Etsy items that made my cut this year for my Back to School Guide 2015!
 
-Whether you or your child is in kindergarten, grade school, high school or college (or even if you’re a teacher!), this treasury has something for you! Check out all the links below or find the
-
-[original Etsy treasury here](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNTE3NDU1OQ/back-to-school-guide-2015)
-
-. Happy shopping!
+Whether you or your child is in kindergarten, grade school, high school or college (or even if you’re a teacher!), this treasury has something for you! Check out all the links below or find the [original Etsy treasury here](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNTE3NDU1OQ/back-to-school-guide-2015). Happy shopping!
 
 1. [Summerlin Design Co.](https://www.etsy.com/listing/197815964/comic-pow-retro-personalized-lunch-box?ref=tre-2725174559-1)
 2. [Fox and Wit](https://www.etsy.com/listing/170945115/2015-2016-planner-organizer-agenda-daily?ref=tre-2725174559-2)

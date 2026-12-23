@@ -31,15 +31,7 @@ tags:
 
 _♫ On the second day of Christmas, Katie Crafts gave to me- A gift guide filled with artists from Etsy! ♫_
 
-Today is our second day of Christmas, so that means more festive fun!
-
-**Natalia Khon**
-
-of
-
-[**Natalia’s Jewellry**](https://www.etsy.com/shop/nataliasjewellery "Natalia's Jewellry on Etsy")
-
-made us a beautiful treasury for today’s post, filled with fabulous items from Etsy that will surely put you in the holiday spirit!
+Today is our second day of Christmas, so that means more festive fun! **Natalia Khon** of [**Natalia’s Jewellry**](https://www.etsy.com/shop/nataliasjewellery "Natalia's Jewellry on Etsy") made us a beautiful treasury for today’s post, filled with fabulous items from Etsy that will surely put you in the holiday spirit!
 
 Like something you see above? Here are all the Etsy shops so you can visit them!
 
@@ -60,18 +52,6 @@ Like something you see above? Here are all the Etsy shops so you can visit them!
 15. [Sunny Chocolate](https://www.etsy.com/listing/211813614/assorti-6-candies-box-raw-chocolate?ref=tre-2724518341-15 "Sunny Chocolate on Etsy")
 16. [Viya’s Wickerworks](https://www.etsy.com/listing/185554377/christmas-gift-idea-woven-nesting-basket?ref=tre-2724518341-16 "Viya's Wickerworks on Etsy")
 
-Thanks so much for the wonderful gift guide,
-
-**Natalia!**
-
-Don’t forget to check out
-
-**Natalia**
-
-‘s own
-
-**[_Etsy shop_](https://www.etsy.com/shop/nataliasjewellery "Natalia Khon Jewellry on Facebook")**
-
-for more great ideas!
+Thanks so much for the wonderful gift guide, **Natalia!** Don’t forget to check out **Natalia**‘s own **[_Etsy shop_](https://www.etsy.com/shop/nataliasjewellery "Natalia Khon Jewellry on Facebook")** for more great ideas!
 
 What is your favorite item above?

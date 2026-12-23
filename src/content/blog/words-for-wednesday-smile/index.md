@@ -21,8 +21,6 @@ tags:
     name: "words for wednesday"
 ---
 
-_“Be Happy And Smile!”_
-
-Sometimes it’s as easy as that! It may be a hard thing to do, but simply smiling can improve your mood.
+_“Be Happy And Smile!”_ Sometimes it’s as easy as that! It may be a hard thing to do, but simply smiling can improve your mood.
 
 No matter what you’re doing right now, stop and smile! And have a great (happy) Wednesday! 🙂

@@ -49,15 +49,7 @@ First, let’s talk about how cute this basket is. It was one of those really aw
 
 ## Contents of the basket…
 
-- Two adorable books that are easy to read and fluffy to take her mind off drama! The first is
-
-  [“The Wedding Girl” by Madeleine Wickham](http://amzn.to/1nF71EN "The Wedding Girl by Madeliene Wickham")
-
-  . The second is
-
-  [“I Loved, I Lost, I Made Spaghetti” by Giulia Melucci](http://amzn.to/1enylkH "I Lived, I Lost, I Made Spaghetti by Giulia Melucci")
-
-  . Both are great reads that I definitely recommend!
+- Two adorable books that are easy to read and fluffy to take her mind off drama! The first is [“The Wedding Girl” by Madeleine Wickham](http://amzn.to/1nF71EN "The Wedding Girl by Madeliene Wickham"). The second is [“I Loved, I Lost, I Made Spaghetti” by Giulia Melucci](http://amzn.to/1enylkH "I Lived, I Lost, I Made Spaghetti by Giulia Melucci"). Both are great reads that I definitely recommend!
 
 - A cute little mug for tea, with little birds on it (she’s obsessed with birds!)
 

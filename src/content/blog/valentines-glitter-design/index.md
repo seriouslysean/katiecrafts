@@ -48,19 +48,11 @@ Instructions:
 
 - Next, I painted two layers of red polish on each nail, letting it dry in between.
 
-- When those were all dry, I moved on to my hearts. You can draw hearts on all your fingers or just a few for accent. I chose two on each hand. To make the hearts, I used a toothpick (or dotting tool) to create little hearts using the
-
-  **black polish only.**
-
-  Let dry.
+- When those were all dry, I moved on to my hearts. You can draw hearts on all your fingers or just a few for accent. I chose two on each hand. To make the hearts, I used a toothpick (or dotting tool) to create little hearts using the **black polish only.** Let dry.
 
 - When the black is done drying, you’ll draw inside the heart with the white polish and toothpick. This will make it look like it’s outlined in black. So cute!
 
-- When the white is finally all dry, use your favorite glitter polish. I like something a little on the clear side so you can see the nail art underneath, like
-
-  [**Snow Globe by China Glaze**](http://amzn.to/1c7QMp1 "Snow Globe Nail Polish by China Glaze")
-
-  or something else clear-ish.
+- When the white is finally all dry, use your favorite glitter polish. I like something a little on the clear side so you can see the nail art underneath, like [**Snow Globe by China Glaze**](http://amzn.to/1c7QMp1 "Snow Globe Nail Polish by China Glaze") or something else clear-ish.
 
 - To finish off your look, lock it in with a clear top coat.
 

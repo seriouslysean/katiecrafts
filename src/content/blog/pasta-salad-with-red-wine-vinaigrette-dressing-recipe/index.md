@@ -57,11 +57,7 @@ The dressing actually has some red wine in it, so don’t feed it to your babies
 
 - Add all to bowl, topping with a little of the dressing. Toss and set aside.
 
-- Cook pasta and let it cool
-
-  _completely_
-
-  .
+- Cook pasta and let it cool _completely_.
 
 - Add all ingredients together, top with dressing, mix and place in refrigerator until ready to eat! Best if given at least a few hours to get cold and let the dressing sink in.
 

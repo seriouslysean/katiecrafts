@@ -53,15 +53,9 @@ Okay, tutorial time!
 
 - Nail art brush
 
-- _Optional:_
+- _Optional:_ Elmer’s Glue (not pictured), small paint brush and tweezers\*
 
-  Elmer’s Glue (not pictured), small paint brush and tweezers\*
-
-_\*_
-
-“WHY Elmer’s Glue!?!?,”
-
-_you ask? If you paint the safe-for-your-skin schoolhouse glue on your cuticles and the skin surrounding the nails, you can get messy with the painting/being abstract/using stamps/etc. and not worry about it getting all over your skin. You let it dry completely before you do your normal design and at the end, you use the tweezers to gently peel it off. Easy!_
+_\*_“WHY Elmer’s Glue!?!?,” _you ask? If you paint the safe-for-your-skin schoolhouse glue on your cuticles and the skin surrounding the nails, you can get messy with the painting/being abstract/using stamps/etc. and not worry about it getting all over your skin. You let it dry completely before you do your normal design and at the end, you use the tweezers to gently peel it off. Easy!_
 
 ## Instructions:
 

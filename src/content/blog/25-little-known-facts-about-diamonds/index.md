@@ -31,25 +31,13 @@ tags:
     name: "regent diamond"
 ---
 
-A few weeks ago, my friend
-
-**[Natalia Khon](http://magicjewellerybox.blogspot.ca "Natalia Khon's Magic Jewellry Box")**
-
-posted on her blog 25 facts about diamonds that you probably don’t know, and I thought they were so interesting! I asked her if I could share them with you guys today, and thankfully she agreed. Be sure to check out her
-
-_[original post here](http://magicjewellerybox.blogspot.ca/2015/02/25-diamond-facts-that-you-possibly-did.html "25 Diamond Facts That You Possibly Didn't Know on Natalia Khon")!_
-
-Read below for the re-post of Natalia’s diamond findings!
+A few weeks ago, my friend **[Natalia Khon](http://magicjewellerybox.blogspot.ca "Natalia Khon's Magic Jewellry Box")** posted on her blog 25 facts about diamonds that you probably don’t know, and I thought they were so interesting! I asked her if I could share them with you guys today, and thankfully she agreed. Be sure to check out her _[original post here](http://magicjewellerybox.blogspot.ca/2015/02/25-diamond-facts-that-you-possibly-did.html "25 Diamond Facts That You Possibly Didn't Know on Natalia Khon")!_ Read below for the re-post of Natalia’s diamond findings!
 
 _“When I studied diamonds during my gemology course, I had an assignment to come up with as many diamond facts as I could. I have found 200+ diamond facts at that time! Here I would like to share only 25 the most interesting facts about diamonds.”_
 
 - Diamond has got its name from the Greek “adamas” meaning “hard”.
 
-- Diamond has three varieties: gem diamond, industrial diamond,
-
-  [carbonado](http://en.wikipedia.org/wiki/Carbonado "Definition: Carbonado")
-
-  .
+- Diamond has three varieties: gem diamond, industrial diamond, [carbonado](http://en.wikipedia.org/wiki/Carbonado "Definition: Carbonado").
 
 - Many new styles of cut for diamonds are invented every year.
 
@@ -59,11 +47,7 @@ _“When I studied diamonds during my gemology course, I had an assignment to co
 
 The Regent Diamond can be found at the Louvre in Paris. Photo Source: http\://famousdiamonds.tripod.com
 
-- Diamond has supreme position among gemstones because of its hardness, luster, high RI (
-
-  [Refractive Index](http://en.wikipedia.org/wiki/Refractive_index "Definition: Refractive Index")
-
-  ) and high dispersion.
+- Diamond has supreme position among gemstones because of its hardness, luster, high RI ([Refractive Index](http://en.wikipedia.org/wiki/Refractive_index "Definition: Refractive Index")) and high dispersion.
 
 - If diamond colored by radiation, they are not as valuable as those with natural tints.
 

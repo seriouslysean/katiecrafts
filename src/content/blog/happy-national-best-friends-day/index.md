@@ -17,11 +17,7 @@ tags:
     name: "friendship quotes"
 ---
 
-Happy Monday! And also,
-
-_Happy National Best Friends Day!_
-
-No matter what you do today, be sure to reach out to your besties and wish them a great BFF Day. Here are a few quotes about friendship that you may want to send them, so they know how special they are to you!
+Happy Monday! And also, _Happy National Best Friends Day!_ No matter what you do today, be sure to reach out to your besties and wish them a great BFF Day. Here are a few quotes about friendship that you may want to send them, so they know how special they are to you!
 
 Some of these are sweet and sentimental, and some are just downright silly- just like your best friend may be! I thought they were all pretty perfect to celebrate today with, no matter what type of friend you have. Be sure to share your favorite!
 

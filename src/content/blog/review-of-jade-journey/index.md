@@ -29,15 +29,7 @@ tags:
 
 Review of Jade Journey on Etsy
 
-A couple of weeks ago, I revealed my total obsession with all things anchors! In my
-
-[**“Anchors Away”**](/blog/anchors-away-etsy-picks/ "Anchor’s Away: My Etsy Picks")
-
-Etsy treasury, I included this really adorable Key Fob by a shop named
-
-[**Jade Journey**](https://www.etsy.com/listing/111253605/seersucker-anchor-monogram-wristlet-key "Anchor Key Fob by Jade Journey")
-
-. As a ‘thank you’ for including her, the shop owner, Dawn, sent me my very own personalized fob!
+A couple of weeks ago, I revealed my total obsession with all things anchors! In my [**“Anchors Away”**](/blog/anchors-away-etsy-picks/ "Anchor’s Away: My Etsy Picks") Etsy treasury, I included this really adorable Key Fob by a shop named [**Jade Journey**](https://www.etsy.com/listing/111253605/seersucker-anchor-monogram-wristlet-key "Anchor Key Fob by Jade Journey"). As a ‘thank you’ for including her, the shop owner, Dawn, sent me my very own personalized fob!
 
 First of all, this is the very first thing with my new initials on it! As you may know, I was married back in October. However, I didn’t officially change my last name until just a few weeks ago. When Dawn asked me what initials I wanted for the monogram, I was quite excited to be able to use my brand new ones!
 
@@ -55,8 +47,4 @@ The fob is nice and sturdy and definitely very well made. I know I’ll be using
 
 ![Review of Jade Journey](./img-4048.jpg)
 
-Pop on in to
-
-[**Jade Journey on Etsy**](https://www.etsy.com/shop/jadejourney "Jade Journey on Etsy")
-
-to see more of her monogrammed key fobs as well as wristlets, clutches, belts and more! And thanks again, Dawn! It was so very sweet of you to send me such a great gift!
+Pop on in to [**Jade Journey on Etsy**](https://www.etsy.com/shop/jadejourney "Jade Journey on Etsy") to see more of her monogrammed key fobs as well as wristlets, clutches, belts and more! And thanks again, Dawn! It was so very sweet of you to send me such a great gift!

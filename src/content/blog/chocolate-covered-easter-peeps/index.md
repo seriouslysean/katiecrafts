@@ -45,9 +45,7 @@ Last year, I tried covering them in chocolate and sprinkles. This made them even
 
 ## Ingredients/Materials:
 
-- [Peep](http://amzn.to/1fppJHl "Peeps on Amazon")
-
-  s\*
+- [Peep](http://amzn.to/1fppJHl "Peeps on Amazon")s\*
 
 - White chocolate chips or candy melts
 
@@ -61,9 +59,7 @@ Last year, I tried covering them in chocolate and sprinkles. This made them even
 
 ## Instructions:
 
-- Melt your white chocolate in a double boiler or in small increments in the microwave. Don’t forget to stir
-
-  **often!**
+- Melt your white chocolate in a double boiler or in small increments in the microwave. Don’t forget to stir **often!**
 
 - When it’s melted, add whatever food coloring you want your Peeps covered in. If you want two or three different colors (we did pink, purple and some we left white) then you’ll need two or three different bowls of chocolate. Melt them separately, add the dye, and dip. When finished, go on to your next bowl/color combo. If you try to do all at once, one will likely harden up before it’s used. You must always work quickly with melted chocolate!
 

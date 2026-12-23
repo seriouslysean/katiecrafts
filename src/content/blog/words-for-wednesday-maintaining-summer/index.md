@@ -21,8 +21,6 @@ tags:
 
 Today is supposed to bring freezing weather and snow to my area. Fun! It made me wish for the days of Summer- though not really. I hate being hot. Maybe Spring or Fall will be better. 😉 Either way, I found this quote by Henry David Thoreau that I thought would be perfect for today!
 
-__
-
 _**“One must maintain a little bit of Summer, even in the middle of Winter.”**_
 
 I was trying to think of ways to “maintain Summer” and came up with a few ideas!

@@ -35,15 +35,7 @@ tags:
 
 Project: Butterfly Wing Nail Art Design
 
-A few weeks ago, I shared a nail art design I was inspired to try called
-
-[Monarch Butterfly](/blog/sunday-funday-issue-3/ "Sunday Funday: Issue 3")
-
-nails! I was really psyched to try out the design so that I could wear them to the
-
-[Philly Flower Show](/blog/2014-philadelphia-flower-show-recap/ "2014 Philadelphia Flower Show Recap!")
-
-and to visit the butterflies! I did just that, putting my own spin on the design to make it more abstract, and using an array of different colors.
+A few weeks ago, I shared a nail art design I was inspired to try called [Monarch Butterfly](/blog/sunday-funday-issue-3/ "Sunday Funday: Issue 3") nails! I was really psyched to try out the design so that I could wear them to the [Philly Flower Show](/blog/2014-philadelphia-flower-show-recap/ "2014 Philadelphia Flower Show Recap!") and to visit the butterflies! I did just that, putting my own spin on the design to make it more abstract, and using an array of different colors.
 
 ## Materials:
 
@@ -73,25 +65,13 @@ If you have a glittery version of any of the above colors, feel free to use it f
 
 ![Nail Art: Butterfly Wings Design by](./butterfly-nails-1.jpg)
 
-- Shape your nails as normal, and start with a coat of clear polish. I used my
+- Shape your nails as normal, and start with a coat of clear polish. I used my [Nail Tek](http://amzn.to/1h4wz5g "Nail Tek") in lieu of top coat in this design.
 
-  [Nail Tek](http://amzn.to/1h4wz5g "Nail Tek")
-
-  in lieu of top coat in this design.
-
-- Do one coat of the purple polish on each of your nails. I used
-
-  [NYC Expert Last Nail Polish in Pure Orchid](http://amzn.to/1f1llOw "NYC Nail Polish Pure Orchid")
-
-  . Let dry completely. Do a second coat. Let dry! You MAY be able to get away with just one coat of purple in this layer, simply because you’re going to have other layers of other colors covering most of the purple up. Still, I didn’t like the idea of POSSIBLY seeing streaks, so I did two layers!
+- Do one coat of the purple polish on each of your nails. I used [NYC Expert Last Nail Polish in Pure Orchid](http://amzn.to/1f1llOw "NYC Nail Polish Pure Orchid"). Let dry completely. Do a second coat. Let dry! You MAY be able to get away with just one coat of purple in this layer, simply because you’re going to have other layers of other colors covering most of the purple up. Still, I didn’t like the idea of POSSIBLY seeing streaks, so I did two layers!
 
 ![Nail Art: Butterfly Wings Design by](./butterfly-nails-2.jpg)
 
-- Using one side of your makeup sponge, dab on some blue (I used
-
-  [Sally Hansen Hard As Nails Xtreme Wear in Pacific Blue](http://amzn.to/1jjGyX6 "Sally Hansen Pacific Blue")
-
-  ). You’re going to go for an ombré style, though once again, some will be covered by the other layers. Sponge paint the blue on, repeating steps until you are satisfied with the coverage. Don’t worry about the mess- this whole design is definitely a messy one!
+- Using one side of your makeup sponge, dab on some blue (I used [Sally Hansen Hard As Nails Xtreme Wear in Pacific Blue](http://amzn.to/1jjGyX6 "Sally Hansen Pacific Blue")). You’re going to go for an ombré style, though once again, some will be covered by the other layers. Sponge paint the blue on, repeating steps until you are satisfied with the coverage. Don’t worry about the mess- this whole design is definitely a messy one!
 
 ![Nail Art: Butterfly Wings Design by](./butterfly-nails-3.jpg)
 
@@ -101,11 +81,7 @@ If you have a glittery version of any of the above colors, feel free to use it f
 
 ![Nail Art: Butterfly Wings Design by](./butterfly-nails-5.jpg)
 
-- After the blue is all dry, you’ll move on to the green. I used
-
-  [Confetti brand in My Favorite Martian](http://amzn.to/1h4x0wh "Confetti - My Favorite Martian ")
-
-  . Use the other side of your makeup sponge and sponge paint on top of the blue, but not covering it all. You want to be able to see all three colors (see below).
+- After the blue is all dry, you’ll move on to the green. I used [Confetti brand in My Favorite Martian](http://amzn.to/1h4x0wh "Confetti - My Favorite Martian "). Use the other side of your makeup sponge and sponge paint on top of the blue, but not covering it all. You want to be able to see all three colors (see below).
 
 ![Nail Art: Butterfly Wings Design by](./butterfly-nails-7.jpg)
 
@@ -133,11 +109,7 @@ If you have a glittery version of any of the above colors, feel free to use it f
 
 ![Nail Art: Butterfly Wings Design by](./butterfly-nails-17.jpg)
 
-- Wait til nails are
-
-  **110% dried**
-
-  and then remove the excess polish from your skin! ENJOY!
+- Wait til nails are **110% dried** and then remove the excess polish from your skin! ENJOY!
 
 ![Nail Art: Butterfly Wings Design by](./butterfly-nails-19.jpg)
 

@@ -27,11 +27,7 @@ tags:
     name: "recipe"
 ---
 
-Now that you know how to make my homemade
-
-**[cherry pie filling](/blog/cherry-pie-filling/)**
-
-, let’s put it to use in the easiest possible way: cherry tarts! This dessert will take you all of five minutes to prepare- seriously. And it’s so delicious!
+Now that you know how to make my homemade **[cherry pie filling](/blog/cherry-pie-filling/)**, let’s put it to use in the easiest possible way: cherry tarts! This dessert will take you all of five minutes to prepare- seriously. And it’s so delicious!
 
 I don’t even think this can be considered a recipe, since there is no cooking involved once the filling is made. I \*SUPPOSE\*, though, since you presumably just made fresh filling, thats all the cooking you feel like doing right now and you’d like an easy dessert to complete it. Well, I’ve got you covered.
 
@@ -45,11 +41,7 @@ I don’t even think this can be considered a recipe, since there is no cooking 
 
 - Blueberries, or another fruit or topping
 
-\*I used
-
-_[Keebler’s Ready Crust 3 inch Mini Graham Cracker Crusts](http://amzn.to/1LqtXRG)_
-
-, 4 oz each. They come in a six pack! If you make the cherry pie filling exactly as listed in my other post, you will have enough cherries to make 15 tarts.
+\*I used _[Keebler’s Ready Crust 3 inch Mini Graham Cracker Crusts](http://amzn.to/1LqtXRG)_, 4 oz each. They come in a six pack! If you make the cherry pie filling exactly as listed in my other post, you will have enough cherries to make 15 tarts.
 
 ## Instructions:
 
@@ -57,21 +49,13 @@ _[Keebler’s Ready Crust 3 inch Mini Graham Cracker Crusts](http://amzn.to/1Lqt
 
 - Scoop in room temperature cherry pie filling.
 
-- Add whipped cream on top (store bought or
-
-  **[homemade](/blog/homemade-whipped-cream-recipe/)**
-
-  ).
+- Add whipped cream on top (store bought or **[homemade](/blog/homemade-whipped-cream-recipe/)**).
 
 - Throw a decoration of blueberries or another fruit on top. OR dark chocolate chips, because cherries and dark chocolate are great together! I went with blueberries for a red, white and blue 4th of July dessert!
 
 DONE- yes, that’s really it. Enjoy immediately, as the whipped cream melts pretty quickly.
 
-__
-
-_**PIN THIS**_
-
-_image so you remember how to make these fantastic 5 minute cherry tarts!_
+_**PIN THIS** image so you remember how to make these fantastic 5 minute cherry tarts!_
 
 ## Tips:
 

@@ -61,11 +61,7 @@ Halloween is under a week away! My last nail design for this season is my favori
 
 ![Frankenstein Nail Art Tutorial](./img-4232.jpg)
 
-- Use the green nail polish to completely cover all white polish. The white will help the green POP!
-
-  _Let dry completely_
-
-  .
+- Use the green nail polish to completely cover all white polish. The white will help the green POP! _Let dry completely_.
 
 * Do a second coat of green if needed. Let dry.
 

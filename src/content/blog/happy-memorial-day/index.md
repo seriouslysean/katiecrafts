@@ -19,21 +19,11 @@ tags:
     name: "memorial day"
 ---
 
-Today is a twofer- it’s both
-
-**Memorial Day**
-
-AND
-
-**The Husband’s birthday**
-
-! We are celebrating both with a few good friends, grilled food, tasty beer and some really exciting Paleo desserts. If they go over well, I’ll be sure to post them soon!
+Today is a twofer- it’s both **Memorial Day** AND **The Husband’s birthday**! We are celebrating both with a few good friends, grilled food, tasty beer and some really exciting Paleo desserts. If they go over well, I’ll be sure to post them soon!
 
 No matter what you’re doing today, I hope you enjoy your day! Don’t forget to give thanks to those who lost their lives fighting for this country- it is why you have off, after all!
 
 And….
-
-__
 
 _**HAPPY BIRTHDAY, HUSBAND!!! <3 I LOVE YOU!**_
 

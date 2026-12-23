@@ -25,11 +25,7 @@ tags:
     name: "shopping"
 ---
 
-Today’s featured Wednesday artist is Laurie Anne of
-
-[Artful Bits and Bytes on Etsy](https://www.etsy.com/shop/ArtfulBitsAndBytes?ref=pr_shop_more "Artful Bits and Bytes on Etsy")
-
-! She makes awesome whimsical one-of-a-kind artworks using acrylic, mixed media, collage and more! Check out her unique works below and find out how you can get a great discount in her shop!
+Today’s featured Wednesday artist is Laurie Anne of [Artful Bits and Bytes on Etsy](https://www.etsy.com/shop/ArtfulBitsAndBytes?ref=pr_shop_more "Artful Bits and Bytes on Etsy")! She makes awesome whimsical one-of-a-kind artworks using acrylic, mixed media, collage and more! Check out her unique works below and find out how you can get a great discount in her shop!
 
 ## Tell us a little about yourself…
 
@@ -37,9 +33,7 @@ _I am an architect by day, artist/crafter by night. I live in Fairhope Alabama, 
 
 ## What do you love about your craft?
 
-_I love that messy total consuming focus of creating something from the heart. I love color, all color, every color. I love words, lyrics, and stories. I love putting them all together and making something interesting that speaks to those who view it. Art just plain makes me happy!_
-
-_[Here is a link](http://artfulbitsandbytes.blogspot.com/2013/06/the-making-of-friendship.html "The Making of Friendship on Artful Bits and Bytes Blog")showing the creation of a piece called friendship from idea to final product (I think this bog post reflects/represents my love of what I do rather well)._
+_I love that messy total consuming focus of creating something from the heart. I love color, all color, every color. I love words, lyrics, and stories. I love putting them all together and making something interesting that speaks to those who view it. Art just plain makes me happy! [Here is a link](http://artfulbitsandbytes.blogspot.com/2013/06/the-making-of-friendship.html "The Making of Friendship on Artful Bits and Bytes Blog") showing the creation of a piece called friendship from idea to final product (I think this bog post reflects/represents my love of what I do rather well)._
 
 [![Featured Etsy Shop: Artful Bits and Bytes](./il-570xn-547758854-4rcw.jpg)](https://www.etsy.com/listing/174949263/tempus-fugit-art-print-beautiful-surreal)
 
@@ -47,21 +41,9 @@ _[Here is a link](http://artfulbitsandbytes.blogspot.com/2013/06/the-making-of-f
 
 _That is like asking which of my children do I love the most- impossible as each is different and I like for different reasons but since I must, I’ll narrow it down to two._
 
-_First is_
+_First is [“Tempus Fugit”](https://www.etsy.com/listing/174949263/tempus-fugit-art-print-beautiful-surreal "Tempus Fugit by Artful Bits and Bytes on Etsy") or “Time Flies”, a large mixed media painting_ \[pictured above]_. It is my my largest and most ambitious canvas yet (48″ x 60″) I created it first by collaging old journal pages on to the canvas then texturing it with a combination of modeling paste and paints. I then began painting both directly on to the canvas and also on separate papers that I collaged on at various stages of the process. The base of the body is a photo of plywood from an old abandoned church. The base of the branches and some of the leaves are printed from an old Polish prayer book. Sheet music is also collaged into the art. There are lots of subtle layers of meaning embedded within it and I am very happy how it turned out._
 
-_[“Tempus Fugit”](https://www.etsy.com/listing/174949263/tempus-fugit-art-print-beautiful-surreal "Tempus Fugit by Artful Bits and Bytes on Etsy")or “Time Flies”, a large mixed media painting_
-
-\[pictured above]
-
-_. It is my my largest and most ambitious canvas yet (48″ x 60″) I created it first by collaging old journal pages on to the canvas then texturing it with a combination of modeling paste and paints. I then began painting both directly on to the canvas and also on separate papers that I collaged on at various stages of the process. The base of the body is a photo of plywood from an old abandoned church. The base of the branches and some of the leaves are printed from an old Polish prayer book. Sheet music is also collaged into the art. There are lots of subtle layers of meaning embedded within it and I am very happy how it turned out._
-
-_The second are my literary ladies. I’ve selected one really at random,_
-
-_[“Magenta”](https://www.etsy.com/listing/191398771/modern-african-american-young-woman-with "Modern African American Woman Art by Artful Bits and Bytes")_
-
-\[pictured below]
-
-_. Painting these women, is so addictive. Everyone I see plants the seed of a new painting. The whole collection represents a bit of all women. We are each beautiful, homely, pious, provocative, joyful, sorrowful, black, white, …. We have so many sides that it is therapeutic to give them an almost intuitive form and I love the extra layer of depth that the recycled book pages add._
+_The second are my literary ladies. I’ve selected one really at random, [“Magenta”](https://www.etsy.com/listing/191398771/modern-african-american-young-woman-with "Modern African American Woman Art by Artful Bits and Bytes")_ \[pictured below]_. Painting these women, is so addictive. Everyone I see plants the seed of a new painting. The whole collection represents a bit of all women. We are each beautiful, homely, pious, provocative, joyful, sorrowful, black, white, …. We have so many sides that it is therapeutic to give them an almost intuitive form and I love the extra layer of depth that the recycled book pages add._
 
 ## [![Featured Etsy Shop: Artful Bits and Bytes](./il-570xn-608946710-698i.jpg)](https://www.etsy.com/listing/191398771/modern-african-american-young-woman-with)Where do you find your creative inspiration?
 
@@ -87,33 +69,13 @@ _I’m still learning and often feel a bit overwhelmed but its ok, I’m slowly 
 
 Be sure to check out Artful Bits and Bytes on all social media accounts!
 
-[Etsy](https://www.etsy.com/shop/ArtfulBitsAndBytes "Artful Bits and Bytes on Etsy")
+[Etsy](https://www.etsy.com/shop/ArtfulBitsAndBytes "Artful Bits and Bytes on Etsy") ♥︎
 
-♥︎
+**[Blog](http://artfulbitsandbytes.blogspot.com/ "Arful Bits and Bytes Blog")**♥︎**[Pinterest](http://www.pinterest.com/artfulbits/ "Artful Bits and Bytes on Pinterest") **♥︎** [Instagram](http://instagram.com/artfulbitsandbytes_laurieanne/ "Arful Bits and Bytes Instagram") **♥︎** [Twitter](https://twitter.com/ArtfulBytes "Artful Bits and Bytes on Twitter") **♥︎** [Facebook](https://www.facebook.com/pages/Artfulbitsandbytes/677892708964502 "Facebook Artful Bits and Bytes")**
 
-**[Blog](http://artfulbitsandbytes.blogspot.com/ "Arful Bits and Bytes Blog")**♥︎**[Pinterest](http://www.pinterest.com/artfulbits/ "Artful Bits and Bytes on Pinterest")**♥︎**[Instagram](http://instagram.com/artfulbitsandbytes_laurieanne/ "Arful Bits and Bytes Instagram")**♥︎**[Twitter](https://twitter.com/ArtfulBytes "Artful Bits and Bytes on Twitter")**♥︎**[Facebook](https://www.facebook.com/pages/Artfulbitsandbytes/677892708964502 "Facebook Artful Bits and Bytes")**
+or contact her at **artfilledheart** at **gmail** dot **com**
 
-or contact her at
-
-**artfilledheart**
-
-at
-
-**gmail**
-
-dot
-
-**com**
-
-Laurie Anne has a promo code especially for Katie Crafts readers! Use code
-
-**Katie10**
-
-at checkout which is good for
-
-**10% off**
-
-everything over $10 for the year 2014.
+Laurie Anne has a promo code especially for Katie Crafts readers! Use code **Katie10** at checkout which is good for **10% off** everything over $10 for the year 2014.
 
 [![Featured Etsy Shop: Artful Bits and Bytes](./il-570xn-375237601-aqhe.jpg)](https://www.etsy.com/listing/109466942/bookish-beauty-in-red-cat-eye-glasses?ref=listing-shop-header-0)
 

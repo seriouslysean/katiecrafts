@@ -31,9 +31,7 @@ tags:
 
 This month is Graduation month for tons of students! They are moving on to a new school in the Fall, or perhaps are done all together! No matter where they are in life, let us celebrate their hard work and accomplishments with some seriously awesome handmade gift ideas. Check out what made my “gifts for grads” list for 2016.
 
-Whether you are headed to a party for a high schooler going on to college, a college kid saying goodbye to his dorm days, or just a little one moving from Kindergarten to first grade, there is something for everyone on this list. Snag one before all the grad parties begin!
-
-[Shop the original treasury on Etsy.](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyODQ1NTMyNA/gifts-for-grads-2016)
+Whether you are headed to a party for a high schooler going on to college, a college kid saying goodbye to his dorm days, or just a little one moving from Kindergarten to first grade, there is something for everyone on this list. Snag one before all the grad parties begin! [Shop the original treasury on Etsy.](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyODQ1NTMyNA/gifts-for-grads-2016)
 
 1. [**Prints by MA Design**](https://www.etsy.com/listing/279599934/tassel-was-worth-the-hassle-graduation?ref=tre-2728455324-1)
 2. [**Scrapheart Gifts**](https://www.etsy.com/listing/258119607/graduation-gift-bangle-bracelet-she?ref=tre-2728455324-2)

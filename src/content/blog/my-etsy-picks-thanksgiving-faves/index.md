@@ -27,11 +27,7 @@ tags:
 
 Thanksgiving is two weeks from today! It’s been my holiday to cook for over ten years, but this year we are heading to my aunt’s house instead. I’ll miss cooking everything, but I’ll still enjoy my favorite meal of the year- and this year I’ll get to actually see the Philly Thanksgiving Day Parade, which is pretty awesome! Whatever you are doing for the holiday, there is something on this shopping list that would make your family gathering even better!
 
-I really love the Gobble Til You Wobble shirt! So cute. All these items would make a great addition to Thanksgiving, though!
-
-**[Shop the original treasury here](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyODAwMDA3Mg/thanksgiving-etsy-faves)**
-
-, or click on the links to each item below!
+I really love the Gobble Til You Wobble shirt! So cute. All these items would make a great addition to Thanksgiving, though! **[Shop the original treasury here](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyODAwMDA3Mg/thanksgiving-etsy-faves)**, or click on the links to each item below!
 
 1. [Banner Cheer Jr](https://www.etsy.com/listing/214685962/thanksgiving-banners-thankful-banner?ref=tre-2728000072-1)
 2. [Cedar and Sea](https://www.etsy.com/listing/247872481/rustic-pumpkin-fall-decor-thanksgiving?ref=tre-2728000072-2)

@@ -27,19 +27,7 @@ tags:
     name: "tutorial"
 ---
 
-Yay! Halloween is almost here! Since the evening of Halloween I will be sporting a plain manicure to go with my costume (I’m dressing up as
-
-_Blair Waldorf_
-
-and Husband will be
-
-_Chuck Bass_
-
-. <3
-
-_Gossip Girl_
-
-<3 ), I decided to do my Halloween design early this year! Just like last year, I couldn’t decide on just one look and so I painted each of my nails a little differently. They all turned out pretty cute!
+Yay! Halloween is almost here! Since the evening of Halloween I will be sporting a plain manicure to go with my costume (I’m dressing up as _Blair Waldorf_ and Husband will be _Chuck Bass_. <3 _Gossip Girl_ <3 ), I decided to do my Halloween design early this year! Just like last year, I couldn’t decide on just one look and so I painted each of my nails a little differently. They all turned out pretty cute!
 
 My nail art dotting tools, brushes and such are still packed away in a box, probably never to be discovered again (ugh, I hope that isn’t true!), and since I was painting these on the third floor of the house and the toothpicks were all the way in a cabinet on the first floor, I decided I would be lazy and use neither to make cleaner/crisper designs. I just winged it! Some came out perfectly fine with this method, and others definitely would have benefited from the tools. I’ll leave it up to you to decide what to use on yourself!
 
@@ -91,11 +79,7 @@ Since there are quite a few different designs here, I’ll keep the instructions
 
 - When all are dry, finish them with top coat and let dry all the way while you watch more terrible TV. Done!
 
-And here is last year’s design, in case you were curious! It was inspired by a tutorial I saw from
-
-[_IHaveACupcake on YouTube_](https://www.youtube.com/watch?v=AGPQGATVagE "IHaveACupcake on YouTube")
-
-! Check her out!
+And here is last year’s design, in case you were curious! It was inspired by a tutorial I saw from [_IHaveACupcake on YouTube_](https://www.youtube.com/watch?v=AGPQGATVagE "IHaveACupcake on YouTube")! Check her out!
 
 ![Nail Art Design: Halloween Nails by](./img-00051.jpg)
 

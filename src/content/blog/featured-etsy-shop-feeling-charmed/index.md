@@ -29,15 +29,7 @@ tags:
     name: "shopping"
 ---
 
-You know what day it is! It’s featured artist day! Yay! Today you’ll get to know
-
-**Christina**
-
-from
-
-[**Feeling Charmed**](https://www.etsy.com/shop/FeelingCharmed?ref=search_shop_redirect "Feeling Charmed on Etsy")
-
-a bit better, check out some of her unique Earth inspired jewelry and get a fantastic coupon code to get your own piece!
+You know what day it is! It’s featured artist day! Yay! Today you’ll get to know **Christina** from [**Feeling Charmed**](https://www.etsy.com/shop/FeelingCharmed?ref=search_shop_redirect "Feeling Charmed on Etsy") a bit better, check out some of her unique Earth inspired jewelry and get a fantastic coupon code to get your own piece!
 
 ## Tell us a little about yourself…
 
@@ -75,23 +67,9 @@ You can also catch Feeling Charmed on these social media sites!:
 
 [](https://www.etsy.com/shop/FeelingCharmed?page=1 "Feeling Charmed on Etsy")
 
-[**Etsy**](https://www.etsy.com/shop/FeelingCharmed?page=1 "Feeling Charmed on Etsy")
+[**Etsy**](https://www.etsy.com/shop/FeelingCharmed?page=1 "Feeling Charmed on Etsy") **♥︎** [**Instagram**](http://instagram.com/feeling_charmed# "Feeling Charmed on Instagram") **♥︎** [**Pinterest**](http://www.pinterest.com/fcbracelets/ "Feeling Charmed on Pinterest") **♥︎** [**Facebook**](https://www.facebook.com/pages/FeelingCharmed/709509352444866 "Feeling Charmed on Facebook")
 
-**♥︎**[**Instagram**](http://instagram.com/feeling_charmed# "Feeling Charmed on Instagram")****♥︎****[**Pinterest**](http://www.pinterest.com/fcbracelets/ "Feeling Charmed on Pinterest")****♥︎****[**Facebook**](https://www.facebook.com/pages/FeelingCharmed/709509352444866 "Feeling Charmed on Facebook")
-
-Love what you see at Feeling Charmed? You are in luck! Christina is offering a
-
-_20% discount_
-
-with a minimum purchase of $25.00 to YOU!. The coupon is good till
-
-_8/31/14_
-
-, just use code
-
-**20PERCENTOFF**
-
-at checkout!
+Love what you see at Feeling Charmed? You are in luck! Christina is offering a _20% discount_ with a minimum purchase of $25.00 to YOU!. The coupon is good till _8/31/14_, just use code **20PERCENTOFF** at checkout!
 
 Thanks for being featured, Christina! Your stuff is just fabulous!
 

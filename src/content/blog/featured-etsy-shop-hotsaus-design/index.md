@@ -21,15 +21,7 @@ tags:
     name: "shopping"
 ---
 
-Today’s Wednesday featured artist is a fellow Pennsylvanian, Ron from
-
-[HotSaus Design on Etsy](https://www.etsy.com/shop/HotSausDesign "HotSaus Design")
-
-. The shop specializes in fine art photography and has some really beautiful pieces alongside some totally creative ones (like the amazing
-
-[fireworks](https://www.etsy.com/listing/172083254/andy-warhol-bridge-fireworks-at-night?ref=shop_home_feat_4 "Andy Warhol Bridge Fireworks HotSaus Design on Etsy")
-
-one above!) Check out my favorite photographs from his shop below!
+Today’s Wednesday featured artist is a fellow Pennsylvanian, Ron from [HotSaus Design on Etsy](https://www.etsy.com/shop/HotSausDesign "HotSaus Design"). The shop specializes in fine art photography and has some really beautiful pieces alongside some totally creative ones (like the amazing [fireworks](https://www.etsy.com/listing/172083254/andy-warhol-bridge-fireworks-at-night?ref=shop_home_feat_4 "Andy Warhol Bridge Fireworks HotSaus Design on Etsy") one above!) Check out my favorite photographs from his shop below!
 
 ## Tell us a little about yourself…
 
@@ -63,20 +55,12 @@ _Just do it, with Etsy the barrier to entry is so low that anyone can open a sho
 
 Want to see more HotSaus Designs? Here are other ways to follow!
 
-Facebook:
+Facebook: [Facebook.com/HotSausDesign](http://Facebook.com/HotSausDesign)
 
-[Facebook.com/HotSausDesign](http://Facebook.com/HotSausDesign)
+Tumblr: [HotSausDesign.tumblr.com](http://HotSausDesign.tumblr.com)
 
-Tumblr:
+Pinterest: [pinterest.com/hotsausdesign](http://pinterest.com/hotsausdesign)
 
-[HotSausDesign.tumblr.com](http://HotSausDesign.tumblr.com)
-
-Pinterest:
-
-[pinterest.com/hotsausdesign](http://pinterest.com/hotsausdesign)
-
-Twitter:
-
-[twitter.com/HotSausDesign](http://twitter.com/HotSausDesign)
+Twitter: [twitter.com/HotSausDesign](http://twitter.com/HotSausDesign)
 
 [![Featured Etsy Shop: HotSaus Design](./il-570xn-584409871-t6ss.jpg)](https://www.etsy.com/listing/172324310/nature-photography-angel-oak-charleston?ref=shop_home_active_6)

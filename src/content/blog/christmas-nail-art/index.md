@@ -37,8 +37,6 @@ tags:
 
 Nail Art Design: Christmas!
 
-**\&#xA;**
-
 Yippee! It’s officially Christmas week! It definitely snuck up on me WAY too quickly. While all my gifts are done and wrapped, I still don’t feel like it’s Christmas yet. Hopefully it hits me in the next couple days, or else I will miss it! To try to get in the Christmas spirit, I whipped up a super cute (and easy!) nail art design that will make my holidays bright!
 
 ## Materials:
@@ -63,41 +61,17 @@ Yippee! It’s officially Christmas week! It definitely snuck up on me WAY too q
 
 - When dry, do a second coat. Let dry completely before proceeding to next step.
 
-* Do one to two coats of your Christmas glitter nail polish, depending your brand and how much you want on your nails. My polish is called
-
-  _“Fra-Gee-Lay”_
-
-  (love the “Christmas Story” reference!) from the brand
-
-  _Funky Fingers_
-
-  . It only required one really good coat on each nail to accomplish this look. Some glitter polishes are thinner, though, and may require more. Let dry completely.
+* Do one to two coats of your Christmas glitter nail polish, depending your brand and how much you want on your nails. My polish is called _“Fra-Gee-Lay”_ (love the “Christmas Story” reference!) from the brand _Funky Fingers_. It only required one really good coat on each nail to accomplish this look. Some glitter polishes are thinner, though, and may require more. Let dry completely.
 
 * If you want to call it a day and leave all your nails glittery and nix the Christmas tree, just add a top coat here and you’re done! If you want to have one accent nail tree, read on!
 
 ![Christmas Nail Art Design for #ManicureMonday by](./christmas-nails-3.png)
 
-- Using a sparkly green polish (like my
-
-  _Julep_
-
-  shade in
-
-  _“Tammi”_
-
-  ) to make the tree. Starting at the top of the tree, make a small sweeping motion on each side to make the top tier of the tree. Do the same a little larger for the middle tier. Do the same even larger for the last tier, and fill it in where needed. Make sure the last tier reaches the tip of your nail. Do to each finger that you want adorned with a tree. Let dry completely.
+- Using a sparkly green polish (like my _Julep_ shade in _“Tammi”_) to make the tree. Starting at the top of the tree, make a small sweeping motion on each side to make the top tier of the tree. Do the same a little larger for the middle tier. Do the same even larger for the last tier, and fill it in where needed. Make sure the last tier reaches the tip of your nail. Do to each finger that you want adorned with a tree. Let dry completely.
 
 ![Christmas Nail Art Design for #ManicureMonday by](./christmas-nails-4.png)
 
-- When dry, use your dotting tool or a toothpick and your gold nail polish (my
-
-  _Color Foil_
-
-  from
-
-  _Sally Hansen_
-
-  is super shiny!) to dot little ornaments on the tree in a diagonal fashion, like pictured above. Let dry.
+- When dry, use your dotting tool or a toothpick and your gold nail polish (my _Color Foil_ from _Sally Hansen_ is super shiny!) to dot little ornaments on the tree in a diagonal fashion, like pictured above. Let dry.
 
 - Now is the time to do your top coat! Usually, you’d do it at the very end of your manicure, but when the little rhinestones are coated in top coat, even though it helps them stay on longer, it really takes away their sparkle. Since I’m using one to be my Christmas tree star, I wanted the sparkle there! If you do too, coat each of your nails in clear top coat now and let it dry completely.
 

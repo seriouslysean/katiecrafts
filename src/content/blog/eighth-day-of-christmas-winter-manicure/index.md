@@ -25,35 +25,7 @@ tags:
 
 _♫ On the eighth day of Christmas, Katie Crafts gave to me- a Manicure Monday design that’s wintery! ♫_
 
-Wow, a full week of our
-
-**12 Days of Christmas**
-
-has already gone by! So far we’ve enjoyed a
-
-**[recipe](/blog/fourth-day-of-christmas-key-lime-frosted-cupcake-recipe/ "Fourth Day of Christmas: Key Lime Frosted Cupcake Recipe")**
-
-, some festive
-
-**[origami](/blog/fifth-day-of-christmas-easy-origami-christmas-tree-diy/ "Fifth Day of Christmas: Easy Origami Christmas Tree DIY")**
-
-, an easy
-
-**[sewing project](/blog/third-day-of-christmas-diy-mini-makeup-bag/ "Third Day of Christmas: DIY Mini Makeup Bag")**
-
-, and not
-
-**[one](/blog/first-day-of-christmas-gift-tag-giveaway/ "First Day of Christmas: Gift Tag Giveaway")**
-
-, but
-
-**[two](/blog/seventh-day-of-christmas-big-giveaway/ "Seventh Day of Christmas: Big Giveaway!")**
-
-giveaways! All while listening to some
-
-**[holiday tunes](/blog/sixth-day-of-christmas-holiday-playlist/ "Sixth Day of Christmas: Holiday Playlist")**
-
-! Now it’s time to turn to a beauty post and do a fun little nail art design for Manicure Monday!
+Wow, a full week of our **12 Days of Christmas** has already gone by! So far we’ve enjoyed a **[recipe](/blog/fourth-day-of-christmas-key-lime-frosted-cupcake-recipe/ "Fourth Day of Christmas: Key Lime Frosted Cupcake Recipe")**, some festive **[origami](/blog/fifth-day-of-christmas-easy-origami-christmas-tree-diy/ "Fifth Day of Christmas: Easy Origami Christmas Tree DIY")**, an easy **[sewing project](/blog/third-day-of-christmas-diy-mini-makeup-bag/ "Third Day of Christmas: DIY Mini Makeup Bag")**, and not **[one](/blog/first-day-of-christmas-gift-tag-giveaway/ "First Day of Christmas: Gift Tag Giveaway")**, but **[two](/blog/seventh-day-of-christmas-big-giveaway/ "Seventh Day of Christmas: Big Giveaway!")** giveaways! All while listening to some **[holiday tunes](/blog/sixth-day-of-christmas-holiday-playlist/ "Sixth Day of Christmas: Holiday Playlist")**! Now it’s time to turn to a beauty post and do a fun little nail art design for Manicure Monday!
 
 ## Materials:
 

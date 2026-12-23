@@ -25,11 +25,7 @@ tags:
 
 Whether you are a crochet or knit beginner or a yarn aficionado, it’s always fun to learn new things about the most important supply in your stash. One of the best kinds of yarns to use (in my opinion) is wool, so here are some stats and facts about where wool around the world comes from, as well as some tips on the different types!
 
-This very helpful infographic about wool comes to us courtesy of Tom Melby, owner and director of animal shearing equipment company
-
-**[Clippers Ireland](http://www.clippersireland.ie/sheep-clipper/)**
-
-. Thank you so much for sharing!
+This very helpful infographic about wool comes to us courtesy of Tom Melby, owner and director of animal shearing equipment company **[Clippers Ireland](http://www.clippersireland.ie/sheep-clipper/)**. Thank you so much for sharing!
 
 I’m currently working on two additions to my crocheted amigurumi fruit bowl: a smiley orange and a happy pear. Stay tuned for both those patterns!
 

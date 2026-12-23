@@ -27,11 +27,7 @@ New York Comic Con 2014 Recap
 
 Last Friday, October 9th, I headed to Manhattan for New York Comic Con at the Javits Center! The Husband and I go every year, though we usually hit it up on a Saturday. Last year was insanely horrifically packed, so we were pretty lucky to get Friday tickets this year instead. It was still difficult to navigate the crowds at times, but all-in-all I think a better experience. We saw as much as we could, took pics when we remembered to (which wasn’t as often as we should have!), and ate and bought a lot of stuff! Husband came home with 8 new comics and an adorable print that we’ll hang in our kitchen, and I came home with a couple comics, stickers, a magnet from one of my favorite vendors that I buy from every year, an NYCC shirt, a couple totes and some cute pins- not to mention a plethora of random free stuff!
 
-As always, AMC’s
-
-_The Walking Dead_
-
-was a highlight of the weekend.
+As always, AMC’s _The Walking Dead_ was a highlight of the weekend.
 
 There were SO many great vendors on the Show Floor that I wanted to buy pretty much every silly shirt and every adorable stuffed guy that I saw. See that Super Mario Galaxy star above? I am determined to create a pattern to make him myself!
 
@@ -61,11 +57,7 @@ Of COURSE I had to get a t-shirt and tote bag, because those are my favorite thi
 
 ![New York Comic Con 2014 Recap! by](./img-5949.jpg)
 
-How adorable is the above print from modHero? It’s going to be perfect in our green kitchen. Husband also bought a similar print from the same artist, swapping out a cute snail for a sleepy owl! It was a birthday gift for his sister, along with another awesome Where The Wild Things Are inspired print from
-
-[Katie Cook](http://katiecandraw.typepad.com/ "Katie Cook")
-
-(another of my fave vendors to visit each year!) Isn’t it adorable?
+How adorable is the above print from modHero? It’s going to be perfect in our green kitchen. Husband also bought a similar print from the same artist, swapping out a cute snail for a sleepy owl! It was a birthday gift for his sister, along with another awesome Where The Wild Things Are inspired print from [Katie Cook](http://katiecandraw.typepad.com/ "Katie Cook") (another of my fave vendors to visit each year!) Isn’t it adorable?
 
 ![New York Comic Con 2014 Recap! by](./kcook-wtwta-4web.jpg)
 
@@ -87,11 +79,7 @@ The little girl in this photo was totally obsessed, crawling all over him and la
 
 ![New York Comic Con 2014 Recap! by](./img-5959.jpg)
 
-Here’s my magnet from Red Rocket Farm! Check out his
-
-[Facebook page](https://www.facebook.com/redrocketfarm "Red Rocket Farm on Facebook")
-
-, too! You are going to love Jason’s work too, I promise.
+Here’s my magnet from Red Rocket Farm! Check out his [Facebook page](https://www.facebook.com/redrocketfarm "Red Rocket Farm on Facebook"), too! You are going to love Jason’s work too, I promise.
 
 ![New York Comic Con 2014 Recap! by](./img-5930.jpg)
 

@@ -43,9 +43,7 @@ All weekend I felt blue. But not, sad-blue. Blue-skies-blue! It was a gorgeous w
 
 ## Instructions:
 
-- I started with clean, buffed, shaped dry nails.
-
-  _(Apparently TOO dry, since my skin looks like death in these photos. Time for some mega lotioning!)_
+- I started with clean, buffed, shaped dry nails. _(Apparently TOO dry, since my skin looks like death in these photos. Time for some mega lotioning!)_
 
 - Apply one coat of clear base coat to your nails. Let dry.
 
@@ -59,11 +57,7 @@ All weekend I felt blue. But not, sad-blue. Blue-skies-blue! It was a gorgeous w
 
 ![Nail Art: Feelin' Blue by](./nails-blue-skies-4.png)
 
-- When the second coat is dry, it’s time for glitter! Start at the base of your finger nail and drag the blue glitter polish up towards the tip! Do it a couple times on each nail EXCEPT your thumbs, concentrating the glitter at the base, so it looks like it’s bursting out from there. I used one of the old Muppets colors from OPI, called
-
-  [Gone Gonzo](http://amzn.to/1kjL8q7 "Gone Gonzo by OPI")
-
-  !
+- When the second coat is dry, it’s time for glitter! Start at the base of your finger nail and drag the blue glitter polish up towards the tip! Do it a couple times on each nail EXCEPT your thumbs, concentrating the glitter at the base, so it looks like it’s bursting out from there. I used one of the old Muppets colors from OPI, called [Gone Gonzo](http://amzn.to/1kjL8q7 "Gone Gonzo by OPI")!
 
 ![Nail Art: Feelin' Blue by](./nails-blue-skies-5.png)
 

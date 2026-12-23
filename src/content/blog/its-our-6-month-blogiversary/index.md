@@ -27,32 +27,4 @@ tags:
     name: "shopping"
 ---
 
-Hurray!! Today is
-
-_**Katie Crafts’ 6 month anniversary!**_
-
-While it’s true
-
-[**Katie Crafts’ Etsy store**](https://www.etsy.com/shop/katiecrafts "Katie Crafts on Etsy")
-
-has been around quite some time, today marks the half-year celebration of the blog’s birth. Wow- half a year! I really can’t believe it. It’s been such a fun ride so far and I thank all you Katie Crafts readers who make blogging daily worthwhile. In just the last 6 months we have gone from two (me & the Husband!) to thousands of followers, and have
-
-_posted over 250 blogs!_
-
-No wonder my arthritis is acting up. Far too much typing for one girl! In honor of our 6 month blogiversary, enjoy
-
-_30% off anything_
-
-from
-
-_[Katie Crafts on Etsy](https://www.etsy.com/shop/katiecrafts "Katie Crafts on Etsy")_
-
-from now until
-
-_August 31st!_
-
-Just use coupon code
-
-**YAY6MONTHS**
-
-at checkout. A little thank you from me to you! And cheers to the next six months!!
+Hurray!! Today is _**Katie Crafts’ 6 month anniversary!**_ While it’s true [**Katie Crafts’ Etsy store**](https://www.etsy.com/shop/katiecrafts "Katie Crafts on Etsy") has been around quite some time, today marks the half-year celebration of the blog’s birth. Wow- half a year! I really can’t believe it. It’s been such a fun ride so far and I thank all you Katie Crafts readers who make blogging daily worthwhile. In just the last 6 months we have gone from two (me & the Husband!) to thousands of followers, and have _posted over 250 blogs!_ No wonder my arthritis is acting up. Far too much typing for one girl! In honor of our 6 month blogiversary, enjoy _30% off anything_ from _[Katie Crafts on Etsy](https://www.etsy.com/shop/katiecrafts "Katie Crafts on Etsy")_ from now until _August 31st!_ Just use coupon code **YAY6MONTHS** at checkout. A little thank you from me to you! And cheers to the next six months!!

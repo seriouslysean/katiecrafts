@@ -25,11 +25,7 @@ I’ll be sure to explain more about yarn bombing as well as post pics of the fi
 
 In the meantime….
 
-Last month, I shared some posts on a blog hop called “What Are You Doing?” that
-
-[La Vie en May](http://www.lavieenmay.com/)
-
-was participating in- and I won a guest co-hosting spot for the month of September! Yay! For the rest of the month, you’ll get a chance to check out some new great posts and even enter to win a future guest spot just by visiting my blog and posting your own links on this fun hop hosted by Content in the Meantime. Enter by clicking the link at the bottom of the page!
+Last month, I shared some posts on a blog hop called “What Are You Doing?” that [La Vie en May](http://www.lavieenmay.com/) was participating in- and I won a guest co-hosting spot for the month of September! Yay! For the rest of the month, you’ll get a chance to check out some new great posts and even enter to win a future guest spot just by visiting my blog and posting your own links on this fun hop hosted by Content in the Meantime. Enter by clicking the link at the bottom of the page!
 
 ### Welcome to this week’s blog hop!
 
@@ -37,9 +33,7 @@ This blog hop runs from Monday 12:00 PM through Friday 11:59 PM EST.
 
 ### Your hosts:
 
-Sara from
-
-[Content in the Meantime](http://contentemeant.blogspot.com/)[Kassandra from](http://contentemeant.blogspot.com/)[Coffee and Their Kisses](http://coffeeandtheirkisses.com/)
+Sara from [Content in the Meantime](http://contentemeant.blogspot.com/)[Kassandra from](http://contentemeant.blogspot.com/) [Coffee and Their Kisses](http://coffeeandtheirkisses.com/)
 
 [\
 ![](./picsfacebookcover.jpg)\
@@ -49,15 +43,11 @@ Sara from
 
 ![Displaying katie-mabel.jpg](./katie-mabel.jpg)
 
-Katie from
+Katie from [Katie Crafts](/)\
+[Pinterest](https://www.pinterest.com/imkatiecrafts/) [Twitter](https://twitter.com/imkatiecrafts) [G+](https://plus.google.com/+Katiecrafts215/posts) [Instagram](https://instagram.com/imkatiecrafts/) [Bloglovin](https://www.bloglovin.com/blogs/katie-crafts-crafting-sewing-recipes-more-11771265) [Facebook](https://www.facebook.com/imkatiecrafts)!
 
-[Katie Crafts](/)\
-[Pinterest](https://www.pinterest.com/imkatiecrafts/)[Twitter](https://twitter.com/imkatiecrafts)[G+](https://plus.google.com/+Katiecrafts215/posts)[Instagram](https://instagram.com/imkatiecrafts/)[Bloglovin](https://www.bloglovin.com/blogs/katie-crafts-crafting-sewing-recipes-more-11771265)[Facebook](https://www.facebook.com/imkatiecrafts)!
-
-Joan from
-
-[Starting Over…Again](http://www.jrrmblog.com/)\
-[Pinterest](https://www.pinterest.com/jmerrell81/)[Twitter](https://twitter.com/jrrmblog)[G+](https://plus.google.com/+JoanMerrell/posts)[Instagram](https://instagram.com/jmerrell81)[Bloglovin](https://www.bloglovin.com/blogs/starting-over-again-13770881)[Facebook](https://www.facebook.com/jrrmblog)
+Joan from [Starting Over…Again](http://www.jrrmblog.com/)\
+[Pinterest](https://www.pinterest.com/jmerrell81/)[Twitter](https://twitter.com/jrrmblog) [G+](https://plus.google.com/+JoanMerrell/posts) [Instagram](https://instagram.com/jmerrell81) [Bloglovin](https://www.bloglovin.com/blogs/starting-over-again-13770881) [Facebook](https://www.facebook.com/jrrmblog)
 
 ### Featured posts of the week:
 
@@ -65,9 +55,7 @@ Posted below is the featured blog post of the week. I love to find unique blogs 
 
 [![Is It Too Comfortable In Here?](./pillow.jpg)](http://www.mediumsizedfamily.com/is-it-too-comfortable-in-here/)
 
-[Jamie from Medium Sized Family](http://www.mediumsizedfamily.com/is-it-too-comfortable-in-here/)
-
-shared a great post on challenging yourself on the changes you make in your life. She made a really good point on justifying a food purchase, and I don’t really want to say anything else on it because I want you to read it yourself! It just really challenged me to change the way I think about restrictions. Thanks for sharing, Jamie! Congratulations to the featured blogs!
+[Jamie from Medium Sized Family](http://www.mediumsizedfamily.com/is-it-too-comfortable-in-here/) shared a great post on challenging yourself on the changes you make in your life. She made a really good point on justifying a food purchase, and I don’t really want to say anything else on it because I want you to read it yourself! It just really challenged me to change the way I think about restrictions. Thanks for sharing, Jamie! Congratulations to the featured blogs!
 
 ![](./cmfeatured150.png)
 
@@ -77,43 +65,27 @@ Don’t forget to check out the other blogs from last week!
 
 ### What have I been doing?
 
-- Sara’s Post:
+- Sara’s Post: [Content in the Meantime – Crochet Style Ideas: Free People](http://contentemeant.blogspot.com/2015/08/crochet-style-ideas-free-people.html)
 
-  [Content in the Meantime – Crochet Style Ideas: Free People](http://contentemeant.blogspot.com/2015/08/crochet-style-ideas-free-people.html)
+- Joan’s Post: [Starting Over Again – 5 Steps to a Successful Grocery Budget](http://www.jrrmblog.com/debt-2/5-steps-to-a-successful-grocery-budget/)
 
-- Joan’s Post:
-
-  [Starting Over Again – 5 Steps to a Successful Grocery Budget](http://www.jrrmblog.com/debt-2/5-steps-to-a-successful-grocery-budget/)
-
-- Katie’s Post:
-
-  [Katie Crafts – Fashion Inspiration: 3 Labor Day Looks](/blog/fashion-inspiration-3-labor-day-looks/)
+- Katie’s Post: [Katie Crafts – Fashion Inspiration: 3 Labor Day Looks](/blog/fashion-inspiration-3-labor-day-looks/)
 
 [a Rafflecopter giveaway](http://www.rafflecopter.com/rafl/display/9948790e10/)
 
 ### Now it’s your turn! What have you been doing this week?
 
-- **Please post the link to a specific blog entry, not just the blog.**
+- **Please post the link to a specific blog entry, not just the blog.** I look at every link posted,and I comment in every entry. If you don’t post a specific entry I can’t comment!
 
-  I look at every link posted,and I comment in every entry. If you don’t post a specific entry I can’t comment!
-
-- **Adding your email address will add you to my blog hop email list.**
-
-  I will only send you an email once a week informing you of the blog hop. If you don’t want to be emailed, just
-
-  [let me know](mailto:silverluna316@gmail.com)
-
-  .
+- **Adding your email address will add you to my blog hop email list.** I will only send you an email once a week informing you of the blog hop. If you don’t want to be emailed, just [let me know](mailto:silverluna316@gmail.com).
 
 - **If your blog is featured on this blog hop, I will be using the picture you posted on the linky.**
 
-- **All blog posts will also be pinned on my[What Are You Doing? Pinterest board](http://pinterest.com/saracraft/what-are-you-doing-blog-hop-entries/), so others can see the awesome things you are doing!**
+- **All blog posts will also be pinned on my [What Are You Doing? Pinterest board](http://pinterest.com/saracraft/what-are-you-doing-blog-hop-entries/), so others can see the awesome things you are doing!**
 
 - **Family friendly posts, please!**
 
-- **\*NEW\* I also added a LIKE feature to the list, so make sure you check out the other blogs and like your favorite!**
-
-  Help me choose the featured blogs for the week! You only get one choice for a favorite though, but if you have other favorites, let me know in the comments!
+- **\*NEW\* I also added a LIKE feature to the list, so make sure you check out the other blogs and like your favorite!** Help me choose the featured blogs for the week! You only get one choice for a favorite though, but if you have other favorites, let me know in the comments!
 
 [Follow Sara @ Content in the Meantime’s board What Are You Doing? Blog Hop Entries on Pinterest.](http://www.pinterest.com/saracraft/what-are-you-doing-blog-hop-entries/)
 
@@ -141,6 +113,4 @@ We recommend moving this block and the preceding CSS link to the HEAD of your HT
 
 **Powered by Linky Tools**
 
-[Click here](http://www.linkytools.com/wordpress_list.aspx?id=260335\&type=thumbnail)
-
-to enter your link and view this Linky Tools list.
+[Click here](http://www.linkytools.com/wordpress_list.aspx?id=260335\&type=thumbnail) to enter your link and view this Linky Tools list.

@@ -41,11 +41,7 @@ HAPPY EASTER!!!! To set a nice and light tone for the day, I’m making this a s
 
 Seriously. I can’t stand how cute this is. I think I need a tiger cub now. RIGHT NOW!
 
-A gallery of photos from
-
-[Across The Sea](http://cross-the-sea.tumblr.com "Across The Sea")
-
-, because one bunny in a teacup just isn’t enough this Easter.
+A gallery of photos from [Across The Sea](http://cross-the-sea.tumblr.com "Across The Sea"), because one bunny in a teacup just isn’t enough this Easter.
 
 ![Sunday Fun(ny)day: Issue 10 by](./tumblr-m5p47rqggj1qk5x10o1-1280.jpg)
 

@@ -29,21 +29,9 @@ tags:
 
 _?On the tenth day of Christmas, Katie Crafts gave to me…?_
 
-Not one, not two, but THREE amazing gift guides for you to shop! All three of these boards that are chock full of Christmas gift ideas are courtesy of
+Not one, not two, but THREE amazing gift guides for you to shop! All three of these boards that are chock full of Christmas gift ideas are courtesy of _[Anna from Gentle Decisions](https://www.etsy.com/shop/GentleDecisions)_. Aren’t they lovely!? Check out each of the treasuries below and shop your little Christmas hearts out!
 
-_[Anna from Gentle Decisions](https://www.etsy.com/shop/GentleDecisions)_
-
-. Aren’t they lovely!? Check out each of the treasuries below and shop your little Christmas hearts out!
-
-Before you get to shopping,
-
-[check out Anna’s shop](https://www.etsy.com/shop/GentleDecisions)
-
-! It’s filled with beautiful hand crafted floral accessories that you will totally love. Also feel free to check out the original treasuries
-
-**[here,](https://www.etsy.com/treasury/MTc4MjI0MDZ8MjcyODA1Nzk1MA/christmas-gift-ideas)[here](https://www.etsy.com/treasury/MTc4MjI0MDZ8MjcyODA1NzkyNA/christmas-gift-ideas)[and here!](https://www.etsy.com/treasury/MTc4MjI0MDZ8MjcyNTQ5NTQ3Mw/christmas-gift-ideas)**
-
-Now, on to shopping!! Enjoy!
+Before you get to shopping, [check out Anna’s shop](https://www.etsy.com/shop/GentleDecisions)! It’s filled with beautiful hand crafted floral accessories that you will totally love. Also feel free to check out the original treasuries **[here,](https://www.etsy.com/treasury/MTc4MjI0MDZ8MjcyODA1Nzk1MA/christmas-gift-ideas) [here](https://www.etsy.com/treasury/MTc4MjI0MDZ8MjcyODA1NzkyNA/christmas-gift-ideas) [and here!](https://www.etsy.com/treasury/MTc4MjI0MDZ8MjcyNTQ5NTQ3Mw/christmas-gift-ideas)** Now, on to shopping!! Enjoy!
 
 1. [Richwood Creations](https://www.etsy.com/listing/168254101/joy-to-the-world-modern-christmas?ref=tre-2728057950-1)
 2. [Cathy Telle](https://www.etsy.com/listing/207365023/coffee-shade-matt-silk-wedding-gown-with?ref=tre-2728057950-2)

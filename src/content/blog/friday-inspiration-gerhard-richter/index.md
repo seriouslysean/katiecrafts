@@ -32,15 +32,9 @@ tags:
 
 ## **“Art is the highest form of hope.” \~Gerhard Richter**
 
-\[source:
+\[source: Text for catalogue of documenta 7, Kassel, 1982]
 
-Text for catalogue of documenta 7, Kassel, 1982]
-
-My favoritest artist of all time is
-
-**[Gerhard Richter](http://www.gerhard-richter.com/ "Gerhard Richter")**
-
-. When I started my college education, I knew I wanted to paint and draw but I was more drawn to landscapes, people and animals- anything realistic- and knew nothing of abstract, non-linear or contemporary artists. I could appreciate the few I knew about, but certainly wasn’t passionate about them. That is, until, Gerhard Richter.
+My favoritest artist of all time is **[Gerhard Richter](http://www.gerhard-richter.com/ "Gerhard Richter")**. When I started my college education, I knew I wanted to paint and draw but I was more drawn to landscapes, people and animals- anything realistic- and knew nothing of abstract, non-linear or contemporary artists. I could appreciate the few I knew about, but certainly wasn’t passionate about them. That is, until, Gerhard Richter.
 
 Over the last five decades, German artist Richter has been a prominent and important artist in many medias and genres (not just abstracts!) He’s done mass amounts of amazing paintings and drawings, worked with oils, watercolors and many other mediums, and even produced several collections of overpainted photograph works (which are so great!!)
 
@@ -50,9 +44,7 @@ I don’t want this to seem any more than a book report like it already has- I j
 
 [![Friday Inspiration: Gerhard Ritcher](./5279.jpg)](http://www.gerhard-richter.com)
 
-Colour Fields, 1974;
-
-**6 Arrangements of 1260 Colours (Yellow-Red-Blue)**
+Colour Fields, 1974; **6 Arrangements of 1260 Colours (Yellow-Red-Blue)**
 
 [![Friday Inspiration: Gerhard Ritcher](./7663.jpg)](http://www.gerhard-richter.com)
 
@@ -76,18 +68,10 @@ Abstraktes Bild/Abstract Painting, 1992; 200 cm x 160 cm; Catalogue Raisonné: 7
 
 Abstraktes Bild/Abstract Painting, 1999; 50 cm x 72 cm; Catalogue Raisonné: 858-3; Oil on Alu Dibond
 
-At top of page:
+At top of page: **G.A.4 (21.1.84), 1984; 15 cm x 21 cm; Coloured ink, watercolour, graphite and crayon on paper**
 
-**G.A.4 (21.1.84), 1984; 15 cm x 21 cm; Coloured ink, watercolour, graphite and crayon on paper\&#xA;**
+(It’s at the top of the page because not only is it my favorite watercolor work of his, but it’s one of the pieces I was fortunate enough to see on display at the [MoMa](http://www.moma.org "MoMa") years ago!)
 
-(It’s at the top of the page because not only is it my favorite watercolor work of his, but it’s one of the pieces I was fortunate enough to see on display at the
-
-[MoMa](http://www.moma.org "MoMa")
-
-years ago!)
-
-All photos are attributed to
-
-[Gerhard-Richter.com](http://www.gerhard-richter.com "Gerhard Richter")
+All photos are attributed to [Gerhard-Richter.com](http://www.gerhard-richter.com "Gerhard Richter")
 
 I hope you enjoyed my small sampling of Gerhard Richter’s many works, and especially hope you find yourself inspired for the weekend to come! I may just have to break out my easel tomorrow afternoon and start something new… Happy Friday!

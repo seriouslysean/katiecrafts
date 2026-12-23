@@ -63,20 +63,6 @@ The directions to make these are so simple, you just need to look above at the p
 
 - Make a million more because it took no time at all to make the first one!
 
-Use these in all kinds of crafts! Put them on your
-
-[**Valentine’s Day card**](/blog/valentines-cards/ "Valentine’s Cards")
-
-for added decoration! Pile them on top of each other for super fluffy flowers! Add
-
-[s**habby chic rosettes**](/blog/diy-shabby-chic-rosettes/ "DIY Shabby Chic Rosettes")
-
-on top and make a….
-
-_whoa, now\._
-
-Let’s not get ahead of ourselves. That’s in next week’s tutorial.
-
-_But here’s a little sneak peek!_
+Use these in all kinds of crafts! Put them on your [**Valentine’s Day card**](/blog/valentines-cards/ "Valentine’s Cards") for added decoration! Pile them on top of each other for super fluffy flowers! Add [s**habby chic rosettes**](/blog/diy-shabby-chic-rosettes/ "DIY Shabby Chic Rosettes") on top and make a…. _whoa, now\._ Let’s not get ahead of ourselves. That’s in next week’s tutorial. _But here’s a little sneak peek!_
 
 What will you use these cute little pom pom flowers for?

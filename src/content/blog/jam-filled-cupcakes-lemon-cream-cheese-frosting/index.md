@@ -47,11 +47,7 @@ Recipe: Jam Filled Cupcakes with Lemon Cream Cheese Frosting
 
 Today is a double whammy! It’s not only Memorial Day, but it’s my Dad’s birthday too! In honor of such, I’m disclosing my favoritestestest go-to cupcake recipe- you are so lucky! Get ready to bake (and drool!)
 
-This recipe is my
-
-_**favorite**_
-
-for a few reasons. First of all, it is really easy while looking deceptively fancy! Instead of your typical Plain Jane cupcakes, these have that citrus bite in the frosting and a surprise jam filling in the middle. Every time I make them, people comment on my cupcaking skills and how it must have taken me so long to do. In all honesty, these are my fastest cupcakes to make!
+This recipe is my _**favorite**_ for a few reasons. First of all, it is really easy while looking deceptively fancy! Instead of your typical Plain Jane cupcakes, these have that citrus bite in the frosting and a surprise jam filling in the middle. Every time I make them, people comment on my cupcaking skills and how it must have taken me so long to do. In all honesty, these are my fastest cupcakes to make!
 
 Secondly, the cupcakes themselves are a great canvas. This is true of pretty much all cupcakes, but the possibilities are endless when you think of the different fruit and jam combos that you can use, making them completely different cupcake flavors!
 
@@ -105,11 +101,7 @@ Cake:
 
 - Preheat oven to 350º, and line your mini cupcake tin with cupcake papers.
 
-* Sift flour, baking powder and salt (
-
-  _NOT_
-
-  the sugar!) in a bowl and set aside.
+* Sift flour, baking powder and salt (_NOT_ the sugar!) in a bowl and set aside.
 
 - In a large bowl, cream together sugar and butter with an electric mixer until light and fluffy.
 
@@ -117,19 +109,13 @@ Cake:
 
 - Add your flour mixture SLOWLY, alternating with milk (half a cup of flour, quarter cup of milk, etc.), beating well after each addition, until all is mixed smoothly. Fold in sprinkles using a spoon.
 
-* Fill mini cupcake liners
-
-  **halfway only.**
+* Fill mini cupcake liners **halfway only.**
 
 - Put about a half of a teaspoon of your jam/jelly/preserves on top of the batter you’ve already scooped into your cupcake liners. There is no science to measuring this- just eyeball it! If you put TOO MUCH, it will sink to the bottom of your batter and stay there rather than bake in the middle of the cupcake. It makes it a bit messier- but is still really tasty.
 
 * Bake for about 11-12 minutes, and using a toothpick, check to see their consistency. If they are no longer runny inside, and just starting to turn a smidge golden, they’re done!
 
-- Let cupcakes cool
-
-  **completely**
-
-  while you make the frosting! (If they aren’t cool, the frosting will melt on contact!)
+- Let cupcakes cool **completely** while you make the frosting! (If they aren’t cool, the frosting will melt on contact!)
 
 Frosting:
 

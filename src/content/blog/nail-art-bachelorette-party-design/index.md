@@ -29,11 +29,7 @@ tags:
     name: "pink"
 ---
 
-I mentioned
-
-[last weekend](/blog/sunday-funday-issue-6/ "Sunday Funday: Issue 6")
-
-that I was in Atlantic City for my friend’s bachelorette party! I also said that I did a fun nail design that was pretty perfect for the occasion, and that I’d share it this week! Well, here we are! Hope you like it as much as I do.
+I mentioned [last weekend](/blog/sunday-funday-issue-6/ "Sunday Funday: Issue 6") that I was in Atlantic City for my friend’s bachelorette party! I also said that I did a fun nail design that was pretty perfect for the occasion, and that I’d share it this week! Well, here we are! Hope you like it as much as I do.
 
 ## Materials:
 
@@ -53,29 +49,13 @@ that I was in Atlantic City for my friend’s bachelorette party! I also said th
 
 ![Bachelorette Party Nail Art Design by](./bach-nails-5.jpg)
 
-- When the clear is dry, paint your ring fingers with one coat of the pink solid-sparkly nail polish. I used
+- When the clear is dry, paint your ring fingers with one coat of the pink solid-sparkly nail polish. I used [Sally Hansen Insta-Dri in Pink Fast](http://amzn.to/1mmJPGQ "Sally Hansen Pink Fast"). When it’s dry, do a second coat.
 
-  [Sally Hansen Insta-Dri in Pink Fast](http://amzn.to/1mmJPGQ "Sally Hansen Pink Fast")
-
-  . When it’s dry, do a second coat.
-
-- Next up, do one coat of a nice glossy black polish. My favorite is
-
-  [Maybelline Color Show in Onyx Rush](http://amzn.to/1dIzSUb "Maybelline Color Show in Onyx Rush")
-
-  . After the first coat is
-
-  **totally dry**
-
-  , do a second. Let that one dry too!
+- Next up, do one coat of a nice glossy black polish. My favorite is [Maybelline Color Show in Onyx Rush](http://amzn.to/1dIzSUb "Maybelline Color Show in Onyx Rush"). After the first coat is **totally dry**, do a second. Let that one dry too!
 
 ![Bachelorette Party Nail Art Design by](./bach-nails-1.png)
 
-- Let all coats
-
-  **totally 100% dry!**
-
-  Now it’s time for glitter! Do one coat of pink clear-glitter over the pink nail.
+- Let all coats **totally 100% dry!** Now it’s time for glitter! Do one coat of pink clear-glitter over the pink nail.
 
 ![Bachelorette Party Nail Art Design by](./bach-nails-2.png)
 

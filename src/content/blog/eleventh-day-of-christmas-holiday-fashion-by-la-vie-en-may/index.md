@@ -29,11 +29,7 @@ tags:
 
 _♫ On the eleventh day of Christmas, Katie Crafts gave to me- holiday fashion & makeup inspiration by La Vie en May! ♫_
 
-> Hi everyone! Today’s 12 Days of Christmas post is by guest fashion and beauty blogger, May of
->
-> [La Vie en May](http://www.lavieenmay.com/ "La Vie en May")
->
-> ! Check out her blog when you’re done reading her holiday picks below!
+> Hi everyone! Today’s 12 Days of Christmas post is by guest fashion and beauty blogger, May of [La Vie en May](http://www.lavieenmay.com/ "La Vie en May")! Check out her blog when you’re done reading her holiday picks below!
 
 Holidays are coming up, do you know what you’re going to wear? Before you start scrambling and pulling your hair out, check out these 4 head-to-toe looks I curated for this holiday season! Whether you prefer pants or dresses, extravagant or simplistic, there’s something for everyone. Alright, let’s start…
 

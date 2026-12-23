@@ -85,11 +85,7 @@ This nail art design is super fast and easy, making it great for the Spring or a
 
 Such a cute design! But look at those horribly dry cuticles!
 
-I used the
-
-**[e.l.f. Nourishing Cuticle Pen](http://amzn.to/1OW7fQ9)**
-
-to help fix my crying cuticles, and it worked so great! It goes on like an oil, but is non-greasy and dries very quickly. Use it a few days in a row to heal dry sad cuticles!
+I used the **[e.l.f. Nourishing Cuticle Pen](http://amzn.to/1OW7fQ9)** to help fix my crying cuticles, and it worked so great! It goes on like an oil, but is non-greasy and dries very quickly. Use it a few days in a row to heal dry sad cuticles!
 
 ![Quick Spring Nail Art + Giveaway!](./img-1388.jpg)
 
@@ -101,14 +97,8 @@ The formula in the felt-tip pen contains Vitamins E, A C, Pro-Vitamin B5 and Alo
 
 All right, on to the giveaway!
 
-If you’d like a chance to win your own
-
-_e.l.f. Nourishing Cuticle Pen_
-
-, enter my giveaway below!
+If you’d like a chance to win your own _e.l.f. Nourishing Cuticle Pen_, enter my giveaway below!
 
 _Entry is open to US & Canada residents only. Must be 18 or older to enter. All entries will be verified so if you did not follow instructions or are a bot, you will be disqualified. Raffle ends Friday, May 15th at 11:59PM._
 
-**_\&#xA;_**\
-\
 [a Rafflecopter giveaway](http://www.rafflecopter.com/rafl/display/64ecfabc26/)

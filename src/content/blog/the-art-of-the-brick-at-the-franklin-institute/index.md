@@ -21,21 +21,9 @@ tags:
     name: "philadelphia"
 ---
 
-Yesterday, I shared a glimpse of what I saw at
+Yesterday, I shared a glimpse of what I saw at **[The Art of the Brick](https://www.fi.edu/exhibit/art-of-the-brick)** exhibit at The Franklin Institute here in Philly. Today I will share the rest of the photos I took of the amazing displays!
 
-**[The Art of the Brick](https://www.fi.edu/exhibit/art-of-the-brick)**
-
-exhibit at The Franklin Institute here in Philly. Today I will share the rest of the photos I took of the amazing displays!
-
-As I mentioned in yesterday’s post featuring
-
-_[The Great Wave](/blog/wordless-wednesday-the-great-wave-in-lego/)_
-
-, contemporary artist
-
-[Nathan Sawaya](http://www.brickartist.com/)
-
-is responsible for all the wonderful works of art seen here, using all LEGO bricks! Almost all of them (the “paintings” included) are three dimensional, with bricks coming out at you. It’s really something to marvel at in person, but hopefully you’ll see a little bit of what I saw from my photos!
+As I mentioned in yesterday’s post featuring _[The Great Wave](/blog/wordless-wednesday-the-great-wave-in-lego/)_, contemporary artist [Nathan Sawaya](http://www.brickartist.com/) is responsible for all the wonderful works of art seen here, using all LEGO bricks! Almost all of them (the “paintings” included) are three dimensional, with bricks coming out at you. It’s really something to marvel at in person, but hopefully you’ll see a little bit of what I saw from my photos!
 
 You will probably recognize many of the famous works of art, but there are also original concept pieces by Nathan too. If you are still planning on checking out the exhibit, don’t worry- I haven’t spoiled it for you! These photos are only about half of what is there and the experience in person is so much different! For now, let’s take a walk through the photos.
 

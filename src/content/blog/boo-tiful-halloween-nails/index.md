@@ -67,11 +67,7 @@ I was originally going to make this design as all little ghosts, but decided to 
 
 ![Boo-tiful Halloween Nail Art Tutorial by](./img-4030.jpg)
 
-- When
-
-  _completely_
-
-  dry, go over the white ghost nails once again to make sure it’s opaque. Let dry.
+- When _completely_ dry, go over the white ghost nails once again to make sure it’s opaque. Let dry.
 
 ![Boo-tiful Halloween Nail Art Tutorial by](./img-4031.jpg)
 
@@ -101,6 +97,4 @@ That’s better!
 
 ![Boo-tiful Halloween Nail Art Tutorial by](./img-4042.jpg)
 
-That’s all you need to do to get some totally boo-tiful halloween nails! If you try out the look, be sure to show me a pic in the comments below! And don’t forget about my
-
-[old Halloween nail art tutorial!](/blog/nail-art-design-halloween-manicure/)
+That’s all you need to do to get some totally boo-tiful halloween nails! If you try out the look, be sure to show me a pic in the comments below! And don’t forget about my [old Halloween nail art tutorial!](/blog/nail-art-design-halloween-manicure/)

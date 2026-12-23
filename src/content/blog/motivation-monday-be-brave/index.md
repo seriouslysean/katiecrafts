@@ -23,15 +23,7 @@ tags:
     name: "quote"
 ---
 
-Last year, I did a Featured Etsy Shop post for
-
-[Fickle Fox Design](https://www.etsy.com/shop/FickleFoxDesigns)
-
-(formerly
-
-[Kyle Looby Jewelry](/blog/featured-etsy-shop-kyle-looby-jewelry/)
-
-). She gave away a beautiful “Be Brave” bracelet in the post, and sent me one as a thank you as well (along with a customized Katie Crafts one!) I wear Be Brave every day with my bangles, as a daily reminder.
+Last year, I did a Featured Etsy Shop post for [Fickle Fox Design](https://www.etsy.com/shop/FickleFoxDesigns) (formerly [Kyle Looby Jewelry](/blog/featured-etsy-shop-kyle-looby-jewelry/)). She gave away a beautiful “Be Brave” bracelet in the post, and sent me one as a thank you as well (along with a customized Katie Crafts one!) I wear Be Brave every day with my bangles, as a daily reminder.
 
 So cute, right?!?!
 

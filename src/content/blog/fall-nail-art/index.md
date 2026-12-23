@@ -27,11 +27,7 @@ tags:
 
 We went to a Fall festival over the weekend and it really got me in the spirit of the season! As if I really needed any more help… 😉 Husband just bought me a six pack of fun Fall colored nail polishes by Kleancolor Nail Lacquer so I decided to try them all out and design a little fall nail art!
 
-The colors included in the pack from
-
-_[Kleancolor Nail Lacquer](http://amzn.to/1Vzywv8)_
-
-are garnet red, dark brown, americano, copper, gold bright and pearl silver. I used all but the silver in this tutorial.
+The colors included in the pack from _[Kleancolor Nail Lacquer](http://amzn.to/1Vzywv8)_ are garnet red, dark brown, americano, copper, gold bright and pearl silver. I used all but the silver in this tutorial.
 
 ## Materials:
 
@@ -83,10 +79,6 @@ Here are Husband and I at the Fall Festival! Aren’t we cute?
 
 ![Midtown Fall Festival Philadelphia](./img-2354.jpg)
 
-Later this week I’ll be heading to Manhattan for New York Comic Con! That means upcoming posts will involve whatever nail art I pick for the event and of course a fun recap of it as well. Be sure to follow
-
-[my Instagram page](https://instagram.com/imkatiecrafts/)
-
-for lots of pics from NYCC!
+Later this week I’ll be heading to Manhattan for New York Comic Con! That means upcoming posts will involve whatever nail art I pick for the event and of course a fun recap of it as well. Be sure to follow [my Instagram page](https://instagram.com/imkatiecrafts/) for lots of pics from NYCC!
 
 What kind of nail art do you like to wear in the Fall?

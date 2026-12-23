@@ -39,15 +39,7 @@ I love watching videos on YouTube and several years ago I came across these vide
 
 ## What I’m Reading: “Crossed” by Ally Condle
 
-My sister mentioned the book
-
-**[“Matched”](/blog/sunday-funday-issue-16/ "Sunday Funday: Issue 16")**
-
-in
-
-**Issue 16**
-
-that she borrowed from me. I know she has been waiting patiently for me to read the next book in the series and this is that book. I am about halfway through it and the author doesn’t disappoint in both plot lines and character development. I strongly suggest you guys check out this series.
+My sister mentioned the book **[“Matched”](/blog/sunday-funday-issue-16/ "Sunday Funday: Issue 16")** in **Issue 16** that she borrowed from me. I know she has been waiting patiently for me to read the next book in the series and this is that book. I am about halfway through it and the author doesn’t disappoint in both plot lines and character development. I strongly suggest you guys check out this series.
 
 ## Place I Love: Gap Outlet
 
@@ -63,11 +55,7 @@ While out walking to the post office with my sister we passed by a place that wa
 
 ## Project That Inspires: Jumbo Clip Bookmarks
 
-I found this fun idea for bookmarks on
-
-[Altered to Perfection](http://alteredtoperfection.blogspot.com/2009/01/jumbo-clip-bookmarks.html "Altered to Perfection")
-
-and I really like the way they look. I love to read and I have a bad habit of losing the place I was reading if it’s a paperback book. I have some bookmarks but the paper ones tend to break or get lost very easily. I live in a different state then my sister so when I visit I take the train to see her, but it’s a long train ride. In order to pass the time I usually bring books, but at the last second I can’t find a bookmark of mine so I grab a piece of post it. However, with this idea, not only will I be able to make a quick bookmark but I won’t knock it out and lose my place in the story. 🙂
+I found this fun idea for bookmarks on [Altered to Perfection](http://alteredtoperfection.blogspot.com/2009/01/jumbo-clip-bookmarks.html "Altered to Perfection") and I really like the way they look. I love to read and I have a bad habit of losing the place I was reading if it’s a paperback book. I have some bookmarks but the paper ones tend to break or get lost very easily. I live in a different state then my sister so when I visit I take the train to see her, but it’s a long train ride. In order to pass the time I usually bring books, but at the last second I can’t find a bookmark of mine so I grab a piece of post it. However, with this idea, not only will I be able to make a quick bookmark but I won’t knock it out and lose my place in the story. 🙂
 
 [![P1290234](./p1290234.jpg)](http://alteredtoperfection.blogspot.com/2009/01/jumbo-clip-bookmarks.html)
 

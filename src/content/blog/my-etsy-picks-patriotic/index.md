@@ -29,15 +29,7 @@ tags:
 
 Next weekend is the Fourth of July! It’s one of my favorite days because we host an annual picnic on the banks of the river (7 years going strong!) and we sit, and eat, and drink, and hang out with friends until the fireworks go off over the Art Museum. It’s always an awesome day! These are some wonderful Etsy items that help bring out the patriotic side of me!
 
-I may already have my outfit picked out for July 4th-
-
-_navy shorts, red and blue star tank top, and even a red, white and blue knotted headband I made just for the day_
-
-– but that won’t stop me from shopping for more patriotic items! Check out all the shops below, and the
-
-**[original treasury right here](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNzYwNjgwNg/my-patriotic-picks)**
-
-!
+I may already have my outfit picked out for July 4th- _navy shorts, red and blue star tank top, and even a red, white and blue knotted headband I made just for the day_– but that won’t stop me from shopping for more patriotic items! Check out all the shops below, and the **[original treasury right here](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNzYwNjgwNg/my-patriotic-picks)**!
 
 1. [That Crafty Auntie Em](https://www.etsy.com/listing/230203758/fourth-of-july-decoration-fourth-banner?ref=tre-2727606806-1)
 2. [Creations By Ellyn](https://www.etsy.com/listing/194304925/american-flag-headband-dolly-bow-4th-of?ref=tre-2727606806-2)

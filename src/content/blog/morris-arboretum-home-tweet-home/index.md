@@ -33,11 +33,7 @@ tags:
     name: "wedding"
 ---
 
-Last Saturday, the Husband and I went to the
-
-[Morris Arboretum](http://morrisarboretum.com/ "Morris Arboretum")
-
-here in Philadelphia to celebrate our 6 month anniversary! It’s where we got married back in October, so we thought it would be a perfect place to go. It was also a completely gorgeous day, so it was definitely a great choice! When we got there, they happened to be celebrating Arbor Day with a “Home Tweet Home” Exhibit of designer birdhouses amongst the grounds! We grabbed a map and spent the next few hours on a birdhouse scavenger hunt!
+Last Saturday, the Husband and I went to the [Morris Arboretum](http://morrisarboretum.com/ "Morris Arboretum") here in Philadelphia to celebrate our 6 month anniversary! It’s where we got married back in October, so we thought it would be a perfect place to go. It was also a completely gorgeous day, so it was definitely a great choice! When we got there, they happened to be celebrating Arbor Day with a “Home Tweet Home” Exhibit of designer birdhouses amongst the grounds! We grabbed a map and spent the next few hours on a birdhouse scavenger hunt!
 
 There were 29 birdhouses in all, hidden all over the Arboretum. We had a blast seeking them all out and taking pics for the blog, and we photographed a ton of other landscapes along the way! Here are a few galleries of what we came across on our day out!
 
@@ -215,11 +211,7 @@ Sitting on our bench!
 
 So lonely without us.
 
-Throwback! How awesome is this photo of us on our bench on our wedding day!? Our
-
-[photographer](http://www.erikaletitia.com/ "Erika Letitia Photography")
-
-was the bestttttt!
+Throwback! How awesome is this photo of us on our bench on our wedding day!? Our [photographer](http://www.erikaletitia.com/ "Erika Letitia Photography") was the bestttttt!
 
 ![Morris Arboretum: Home Tweet Home](./0227-el24907.jpg)
 

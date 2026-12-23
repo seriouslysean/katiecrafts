@@ -35,21 +35,9 @@ tags:
     name: "valentine's day"
 ---
 
-Katie and I each shared our picks for Valentine’s Day last year and it was an absolute blast seeing what we each picked. See my
+Katie and I each shared our picks for Valentine’s Day last year and it was an absolute blast seeing what we each picked. See my **[gifts for him](/blog/husbands-etsy-picks-valentines-day-gifts-for-him/)** post and Katie’s **[gifts for her](/blog/my-etsy-picks-valentines-day-gifts-for-her/)** post to check them out. We had so much fun perusing through Etsy that we decided to do it all over again for 2016! I really love seeing how our tastes change over the course of a year.
 
-**[gifts for him](/blog/husbands-etsy-picks-valentines-day-gifts-for-him/)**
-
-post and Katie’s
-
-**[gifts for her](/blog/my-etsy-picks-valentines-day-gifts-for-her/)**
-
-post to check them out. We had so much fun perusing through Etsy that we decided to do it all over again for 2016! I really love seeing how our tastes change over the course of a year.
-
-That said, it seems like my tastes haven’t changed very much after all 🙂 – I still love all things wood, I still want cookies or honey (or anything edible, really) and I absolutely adore any and all blacksmithing things.
-
-**_[If you’d like to shop the original treasury, you can find it right here.](https://www.etsy.com/treasury/MTkxNTU5NTB8MjcyODIxODI1Ng/valentines-day-gifts-for-him-2016)_**
-
-Otherwise, click each shop below to take you to the item I chose! Enjoy!
+That said, it seems like my tastes haven’t changed very much after all 🙂 – I still love all things wood, I still want cookies or honey (or anything edible, really) and I absolutely adore any and all blacksmithing things. **_[If you’d like to shop the original treasury, you can find it right here.](https://www.etsy.com/treasury/MTkxNTU5NTB8MjcyODIxODI1Ng/valentines-day-gifts-for-him-2016)_** Otherwise, click each shop below to take you to the item I chose! Enjoy!
 
 1. [Homestead1227](https://www.etsy.com/listing/248195780/custom-state-sign-1-custom-home-state?ref=tre-2728218256-1 "Homestead1227 - Custom State Sign, 1 - Custom Home State Sign - Wooden State Sign - Wood State Sign - Wood Wall Art - Housewarming Gift - Wedding Gift Idea")
 2. [SweetRoseBakery](https://www.etsy.com/listing/112773145/salted-chocolate-chunk-cookies-chocolate?ref=tre-2728218256-2 "SweetRoseBakery - Salted Chocolate Chunk Cookies, chocolate chip cookies, homemade baked goods")

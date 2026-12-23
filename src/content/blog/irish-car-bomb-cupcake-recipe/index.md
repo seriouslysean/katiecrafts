@@ -81,9 +81,7 @@ Also, the cake itself is very dense- more like a pound cake than a light fluffy 
 
 - 2 1/2 – 3 cups confectioners’ sugar
 
-- 2 -3 shots of Bailey’s Irish Cream
-
-  _(I made my own Bailey’s from scratch to use in this recipe- but that’s a whole different recipe post! You can use regular Bailey’s, and if you don’t want to buy a big bottle just for this recipe, the tiny airplane shots are perfect- just grab a couple of those!)_
+- 2 -3 shots of Bailey’s Irish Cream _(I made my own Bailey’s from scratch to use in this recipe- but that’s a whole different recipe post! You can use regular Bailey’s, and if you don’t want to buy a big bottle just for this recipe, the tiny airplane shots are perfect- just grab a couple of those!)_
 
 - Chocolate chips for decoration (optional)
 
@@ -95,15 +93,7 @@ Also, the cake itself is very dense- more like a pound cake than a light fluffy 
 
 - Gradually (about ½ a cup at a time) beat in the sugar. Put the beater on a slower speed so you don’t spray sugar everywhere! Only add extra sugar if it isn’t thick enough for you yet- it’s quite sweet as it is!
 
-* Pick an adorable frosting tip if you like, and frost the cupcakes! Add chocolate chips for extra adorable-deliciousness. Store in fridge til you’re ready to serve! Pair with coffee ice cream for a delicious treat to honor
-
-  _National Ice Cream Day_
-
-  (which is this
-
-  _Sunday, July 20th_
-
-  !)
+* Pick an adorable frosting tip if you like, and frost the cupcakes! Add chocolate chips for extra adorable-deliciousness. Store in fridge til you’re ready to serve! Pair with coffee ice cream for a delicious treat to honor _National Ice Cream Day_ (which is this _Sunday, July 20th_!)
 
 ![Irish Car Bomb Cupcake Recipe by](./img-3212.jpg)
 

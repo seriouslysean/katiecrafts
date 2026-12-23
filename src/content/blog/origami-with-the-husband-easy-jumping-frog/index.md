@@ -49,15 +49,9 @@ Start with a square piece of origami paper, any pattern will look absolutely gre
 
 ### Step 2
 
-Fold your piece of paper in half and make sure the seam is crisp. Just like last time, this part is really important — it’ll make the paper much easier to fold later on! This is called a
+Fold your piece of paper in half and make sure the seam is crisp. Just like last time, this part is really important — it’ll make the paper much easier to fold later on! This is called a **Mountain Fold**.
 
-**Mountain Fold**
-
-.
-
-_Note: In the_
-
-_[Origami Ninja Star Tutorial](/blog/husband-origami-ninja-star/ "Origami with the Husband: Ninja Star"), we used a book fold. This is different because instead of leaving the folded paper closed (like a book), we’re opening the paper back up again with the new crease._
+_Note: In the [Origami Ninja Star Tutorial](/blog/husband-origami-ninja-star/ "Origami with the Husband: Ninja Star"), we used a book fold. This is different because instead of leaving the folded paper closed (like a book), we’re opening the paper back up again with the new crease._
 
 ![Origami with The Husband: Easy Jumping Frog Tutorial](./img-2463.jpg)
 
@@ -69,11 +63,7 @@ Take your piece of paper and fold it diagonally. You can also fold it diagonally
 
 ### Step 4
 
-I KNOW this part looks kind of confusing at first glance. It’s really not that bad though, promise! We’re going to do what is called a
-
-**Double Triangle Fold**
-
-. Make sure your piece of paper is unfolded and then start to fold it in half from the top towards the bottom. Halfway there, stop and bring the sides in, collapsing the top half on to the bottom half. It should look just like two triangles sitting on top of one another.
+I KNOW this part looks kind of confusing at first glance. It’s really not that bad though, promise! We’re going to do what is called a **Double Triangle Fold**. Make sure your piece of paper is unfolded and then start to fold it in half from the top towards the bottom. Halfway there, stop and bring the sides in, collapsing the top half on to the bottom half. It should look just like two triangles sitting on top of one another.
 
 ![Origami with The Husband: Easy Jumping Frog Tutorial](./img-2465.jpg)
 

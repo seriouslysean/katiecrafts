@@ -29,8 +29,6 @@ tags:
 
 Third Day of Christmas: DIY Mini Makeup Bag Tutorial
 
-**\&#xA;**
-
 _♫ On the third day of Christmas, Katie Crafts gave to me- a makeup bag that is so mini! ♫_
 
 On the third day of Christmas, I decided it was time to whip out the sewing machine! This mini makeup bag will fit in any purse and make a great gift for holding your hair accessories, mascara, trinkets and more.
@@ -137,11 +135,7 @@ Four panels, measured and cut in adorable Christmas fabric!
 
 ![Third Day of Christmas: DIY Mini Makeup Bag Tutorial by](./makeup-bag-23.jpg)
 
-- Make boxed corners by pinching each corner into a triangle and sewing across, as you learned in my
-
-  [Tote Bag Tutorial](/blog/reversible-tote-bag-tutorial/ "Reversible Tote Bag Tutorial")
-
-  .
+- Make boxed corners by pinching each corner into a triangle and sewing across, as you learned in my [Tote Bag Tutorial](/blog/reversible-tote-bag-tutorial/ "Reversible Tote Bag Tutorial").
 
 - Trim excess if desired.
 
@@ -163,6 +157,4 @@ This little bag works up super quickly and is really cute! I’ll be making one 
 
 ![Third Day of Christmas: DIY Mini Makeup Bag Tutorial by](./makeup-bag-finished.jpg)
 
-Hope you enjoyed my mini makeup bag tutorial on this third day of Christmas on Katie Crafts! Don’t forget about our first day of Christmas giveaway!
-
-[**_Click here to enter!!_**](/blog/first-day-of-christmas-gift-tag-giveaway/ "First Day of Christmas: Gift Tag Giveaway")
+Hope you enjoyed my mini makeup bag tutorial on this third day of Christmas on Katie Crafts! Don’t forget about our first day of Christmas giveaway! [**_Click here to enter!!_**](/blog/first-day-of-christmas-gift-tag-giveaway/ "First Day of Christmas: Gift Tag Giveaway")

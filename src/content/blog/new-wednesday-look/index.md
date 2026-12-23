@@ -31,10 +31,6 @@ We (fingers crossed!) close on the house this Friday! Our official move date is 
 
 My very awesome blogging friends have fun things that they do on Wednesdays, whether it be a “Wordless Wednesday” where no words are needed because an amazing photo says it all, or a “Words For Wednesday” where a great quote is found (like above!) I’ll be taking a page from their books for my Wednesday posts for the next month or so til I’m ready to host giveaways and Etsy features again! I’ll switch up each Wednesday according to what photo or quote I find that I really want to share that week. This week, since this house stuff has me mega stressed, I thought I’d share my favorite quote about not stressing, from one of my fave plays: Avenue Q!
 
-Like the image and want to print it for your wall or fridge? You can
-
-_**download it right here**_
-
-(will print as 8×10)!
+Like the image and want to print it for your wall or fridge? You can _**download it right here**_ (will print as 8×10)!
 
 What things do you do to remove the stress from your life? Have a favorite “don’t stress!” quote you want to share?

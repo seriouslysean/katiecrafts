@@ -27,15 +27,7 @@ tags:
     name: "us tax center"
 ---
 
-Tax season is
-
-_almost_
-
-over. The dreaded-by-many Tax Day is usually April 15th, but this year will be April 18th- so you procrastinators out there have a little extra time! As an Etsy seller myself, I know how confusing selling online can be when it comes time to file taxes. Any little bit of advice can help, so I was thankful to see this infographic from the
-
-[US Tax Center](https://www.irs.com/)
-
-!
+Tax season is _almost_ over. The dreaded-by-many Tax Day is usually April 15th, but this year will be April 18th- so you procrastinators out there have a little extra time! As an Etsy seller myself, I know how confusing selling online can be when it comes time to file taxes. Any little bit of advice can help, so I was thankful to see this infographic from the [US Tax Center](https://www.irs.com/)!
 
 Selling online may seem daunting, but it’s much easier than you may think! Besides, having a whole new platform for potential clients to see your awesome handmade items can’t be a bad thing, right!?
 

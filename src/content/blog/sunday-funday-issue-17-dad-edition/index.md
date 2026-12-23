@@ -29,11 +29,7 @@ tags:
 
 Happy Father’s Day, to all you Dads out there! We honor you today with all-things-fatherly as a recurring theme in our normal categories. Hope your day is as great as you are!
 
-It was much easier to make the
-
-[Sunday Funday: Mom Edition](/blog/sunday-funday-issue-13-mom-edition/ "Sunday Funday: Issue 13, Mom Edition")
-
-post, let me tell you! My mom always loved everything I loved, so seeing things from her perspective was very easy to do. My DAD, however, likes to hunt, go crabbing, cook, tend to his garden and watch terrible reality TV shows about repossessing cars and fishing. That’s about it. I still managed to find things to fit into my weekly categories that remind me of him, though! Enjoy!
+It was much easier to make the [Sunday Funday: Mom Edition](/blog/sunday-funday-issue-13-mom-edition/ "Sunday Funday: Issue 13, Mom Edition") post, let me tell you! My mom always loved everything I loved, so seeing things from her perspective was very easy to do. My DAD, however, likes to hunt, go crabbing, cook, tend to his garden and watch terrible reality TV shows about repossessing cars and fishing. That’s about it. I still managed to find things to fit into my weekly categories that remind me of him, though! Enjoy!
 
 ## Makes Me Laugh: Dad Jokes
 
@@ -41,11 +37,7 @@ My grandfather used to say this all the time, and my Dad still does. I pretty mu
 
 ## What I’m Reading: Father’s Day Sayings
 
-I found a website called
-
-[Funny Father’s Day Quotes](http://funnyfathersdayquotes.com/2014/funny-fathers-day-poem-from-son-daughter-top-famous-poems-songs-2014.html "Funny Father's Day Quotes")
-
-(yeah, it actually exists) that had these 10 most popular Father’s Day sayings! They are pretty good!
+I found a website called [Funny Father’s Day Quotes](http://funnyfathersdayquotes.com/2014/funny-fathers-day-poem-from-son-daughter-top-famous-poems-songs-2014.html "Funny Father's Day Quotes") (yeah, it actually exists) that had these 10 most popular Father’s Day sayings! They are pretty good!
 
 [![Sunday Funday: Issue 17, Dad Edition](./funny-fathers-day-poem-from-son-daughter-top-famous-poems-songs-2014.jpg)](http://funnyfathersdayquotes.com/2014/funny-fathers-day-poem-from-son-daughter-top-famous-poems-songs-2014.html)
 
@@ -63,11 +55,7 @@ One thing I miss desperately about the suburbs is cooking everything on the gril
 
 ## Project That Inspires: Weed Killing Potion
 
-Since Dad’s garden is well under way, I’m going to try out this easy formula from
-
-[Creek Line House](http://creeklinehouse.com/2013/06/magical-natural-weed-killing-potion.html#_a5y_p=619996 "Creek Line House Weed Killer")
-
-for making him some homemade (natural!) weed killer! I hope it works!
+Since Dad’s garden is well under way, I’m going to try out this easy formula from [Creek Line House](http://creeklinehouse.com/2013/06/magical-natural-weed-killing-potion.html#_a5y_p=619996 "Creek Line House Weed Killer") for making him some homemade (natural!) weed killer! I hope it works!
 
 [![Sunday Funday: Issue 17, Dad Edition](./screen-shot-2014-06-14-at-5-20-49-pm.png)](http://creeklinehouse.com/2013/06/magical-natural-weed-killing-potion.html#_a5y_p=619996)
 

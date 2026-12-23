@@ -25,15 +25,7 @@ tags:
     name: "maxime"
 ---
 
-Today’s featured Etsy shop artist, Maxime, is a very special one! Here are three reasons to love Maxime: 1- Her really fun blog,
-
-[“Sparkling & Sweet,”](http://kirameku412.blogspot.ca/ "Sparkling and Sweet")
-
-is one of my sponsors (see her ad right there on the right sidebar?); 2- She has a super cute Etsy shop,
-
-[Kirameku](https://www.etsy.com/shop/kirameku "Kirameku on Etsy")
-
-, filled with beautiful handmade jewelry; 3- TODAY IS HER BIRTHDAY!!! We thought what better way to celebrate than to have our featured shop post be a day early? Happy birthday, my dear!!
+Today’s featured Etsy shop artist, Maxime, is a very special one! Here are three reasons to love Maxime: 1- Her really fun blog, [“Sparkling & Sweet,”](http://kirameku412.blogspot.ca/ "Sparkling and Sweet") is one of my sponsors (see her ad right there on the right sidebar?); 2- She has a super cute Etsy shop, [Kirameku](https://www.etsy.com/shop/kirameku "Kirameku on Etsy"), filled with beautiful handmade jewelry; 3- TODAY IS HER BIRTHDAY!!! We thought what better way to celebrate than to have our featured shop post be a day early? Happy birthday, my dear!!
 
 ## Tell us a little about yourself…
 
@@ -67,32 +59,6 @@ _Whenever I wanted jewelry, I could never find a piece that suited my taste and 
 
 _Start with a plan! As many Etsy sellers I’ve started my Etsy shop with the idea of sharing my craft, but without having a budget plan, or a marketing plan etc. Get informed! There are so much more resources online then when I started 5 years ago, you’ll find plenty of articles with an aspect you haven’t thought about. Draw the basic lines of your project before you start, that will make it so you can start your business with a bang and keep it going! 😉_
 
-If you want to follow Maxime and see what new and beautiful things she creates (I’m obsessed with her berry rings!), you can find her on
+If you want to follow Maxime and see what new and beautiful things she creates (I’m obsessed with her berry rings!), you can find her on [Etsy](https://www.etsy.com/shop/Kirameku "Kirameku on Etsy"), [Facebook](https://www.facebook.com/kirameku412 "Kirameku on Facebook"), [Pinterest](http://www.pinterest.com/kirameku412/ "Kirameku on Pinterest") and her blog, [Sparkling & Sweet](http://kirameku412.blogspot.com/ "Sparkling and Sweet").
 
-[Etsy](https://www.etsy.com/shop/Kirameku "Kirameku on Etsy")
-
-,
-
-[Facebook](https://www.facebook.com/kirameku412 "Kirameku on Facebook")
-
-,
-
-[Pinterest](http://www.pinterest.com/kirameku412/ "Kirameku on Pinterest")
-
-and her blog,
-
-[Sparkling & Sweet](http://kirameku412.blogspot.com/ "Sparkling and Sweet")
-
-.
-
-Maxime is celebrating her birthday with Katie Crafts readers by offering you an exclusive
-
-**20% off**
-
-coupon! You can use coupon code
-
-**FAIR2013**
-
-at checkout in her shop!
-
-_Happy birthday again, Maxime!!_
+Maxime is celebrating her birthday with Katie Crafts readers by offering you an exclusive **20% off** coupon! You can use coupon code **FAIR2013** at checkout in her shop! _Happy birthday again, Maxime!!_

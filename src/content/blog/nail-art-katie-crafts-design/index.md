@@ -45,15 +45,7 @@ If you’re reading this, I’m still in New Orleans! I come back tonight, thoug
 
 - Toothpick or dotting tool
 
-I used
-
-[Essie’s After School Boy Blazer](http://amzn.to/1jQWr9O "Essie After School Boy Blazer")
-
-for the blue polish, and
-
-[Essie’s Sand Tropez](http://amzn.to/1l1jRax "Essie Sand Tropez")
-
-for the pink.
+I used [Essie’s After School Boy Blazer](http://amzn.to/1jQWr9O "Essie After School Boy Blazer") for the blue polish, and [Essie’s Sand Tropez](http://amzn.to/1l1jRax "Essie Sand Tropez") for the pink.
 
 ## Instructions:
 

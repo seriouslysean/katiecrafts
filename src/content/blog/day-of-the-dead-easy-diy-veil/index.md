@@ -53,10 +53,6 @@ The materials for this were just $10 total and it took under 5 minutes to make. 
 
 Follow the photos below to make this very simple veil. If you need more help, let me know in the comments! Feel free to PIN the below image and share it with your friends!
 
-Be sure to
-
-**[follow me on Instagram](https://instagram.com/imkatiecrafts/)**
-
-to see pics of my full outfit/veil/makeup look on Halloween!!
+Be sure to **[follow me on Instagram](https://instagram.com/imkatiecrafts/)** to see pics of my full outfit/veil/makeup look on Halloween!!
 
 Happy Halloweeeeeen!

@@ -47,17 +47,11 @@ I have three different brushes, so I cleaned all of them and wrote up the differ
 
 - This is where a different brush means a different cleaning method! Here is each brush and what I did for this next step:
 
-1. **Round brush with soft bristles**
+1. **Round brush with soft bristles**: Use the end of your rat tail comb to dig through all the rows of bristles and get out as much (now softened) additional hair there is left. Use your fingers to pull out any extra that the comb missed. Use a little extra shampoo to help with any build up on the brush.
 
-   : Use the end of your rat tail comb to dig through all the rows of bristles and get out as much (now softened) additional hair there is left. Use your fingers to pull out any extra that the comb missed. Use a little extra shampoo to help with any build up on the brush.
+2. **Round brush with hard bristles**: Use the comb part of your rat tail to actually COMB out the remaining hair from your brush. Sounds silly, but it totally works! Use your fingers to pull out any extra that the comb missed. Use a little extra shampoo to help with any build up on the brush.
 
-2. **Round brush with hard bristles**
-
-   : Use the comb part of your rat tail to actually COMB out the remaining hair from your brush. Sounds silly, but it totally works! Use your fingers to pull out any extra that the comb missed. Use a little extra shampoo to help with any build up on the brush.
-
-3. **Paddle brush**
-
-   : You can try using the end of the rat tail comb to get out the hair, but since the bristles on the paddle brush are so far apart, you are better off just using your fingertips from the get go to remove the extra hair! Use a little extra shampoo to help with any build up on the brush.
+3. **Paddle brush**: You can try using the end of the rat tail comb to get out the hair, but since the bristles on the paddle brush are so far apart, you are better off just using your fingertips from the get go to remove the extra hair! Use a little extra shampoo to help with any build up on the brush.
 
 - Now that the little bit of extra shampoo has had a chance to work on the build up, use your fingertips or even a toothbrush (just, don’t go putting it back in your mouth- okay?) to scrub off any residue that your hairspray may have left behind.
 

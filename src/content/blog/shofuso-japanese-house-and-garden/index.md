@@ -23,15 +23,7 @@ tags:
     name: "tea house"
 ---
 
-In case you missed it, this past Friday, May 8th, was National Public Gardens Day!
-
-_(And this whole week is[Love Your Park Week](http://loveyourpark.org/)in Philly!)_
-
-Husband and I celebrated by going to a hidden Philly gem we’d been wanting to visit forever, but never got the chance to til now:
-
-[Shofuso Japanese House and Garden](http://www.japanesehouse.org/)
-
-. It was gorgeous!
+In case you missed it, this past Friday, May 8th, was National Public Gardens Day! _(And this whole week is [Love Your Park Week](http://loveyourpark.org/) in Philly!)_ Husband and I celebrated by going to a hidden Philly gem we’d been wanting to visit forever, but never got the chance to til now: [Shofuso Japanese House and Garden](http://www.japanesehouse.org/). It was gorgeous!
 
 Gardens are kind of my thing. Some people like visiting the beautiful mountains. Others prefer burying their toes in the sand on a sunny beach. I like gardens. I like visiting as many different gardens, arboretums and the like as possible- which is why we got married in one! I find them so pretty and so relaxing. They are my happy place. It’s a shame it took me this long to visit Shofuso, because it’s such a treasure! I will definitely be going back!
 

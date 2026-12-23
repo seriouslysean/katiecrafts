@@ -73,11 +73,7 @@ Fourth of July is coming up quickly! If you are looking for a cute little hostes
 
 ![4th of July Mason Jar Candles DIY](./img-4067.jpg)
 
-- Using
-
-  [Mod Podge Paper Gloss](http://amzn.to/UZNrqj "Mod Podge Paper Gloss")
-
-  (a waterbased sealer/glue/finish) and your paintbrush, spread a thin layer of glue to the back of the star, select where you want it to be on your jar, and place it down. Don’t worry about getting glue on the jar- you will intentionally do this in the next step anyway!
+- Using [Mod Podge Paper Gloss](http://amzn.to/UZNrqj "Mod Podge Paper Gloss") (a waterbased sealer/glue/finish) and your paintbrush, spread a thin layer of glue to the back of the star, select where you want it to be on your jar, and place it down. Don’t worry about getting glue on the jar- you will intentionally do this in the next step anyway!
 
 ![4th of July Mason Jar Candles DIY](./img-4069.jpg)
 

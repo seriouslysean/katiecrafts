@@ -31,11 +31,7 @@ tags:
     name: "wedding"
 ---
 
-Today’s featured artist is Janice from
-
-[Pedoozle](https://www.etsy.com/shop/Pedoozle "Pedoozle")
-
-! She specializes in beautiful wedding favors and the like- and is super talented at it! Her shop is filled with wonderful options for a couple to use on their big day, a mom-to-be to have at her baby shower, and more! Check out our interview below, and enter to win a set of eight 4×6 inch hand stamped satin bags.
+Today’s featured artist is Janice from [Pedoozle](https://www.etsy.com/shop/Pedoozle "Pedoozle")! She specializes in beautiful wedding favors and the like- and is super talented at it! Her shop is filled with wonderful options for a couple to use on their big day, a mom-to-be to have at her baby shower, and more! Check out our interview below, and enter to win a set of eight 4×6 inch hand stamped satin bags.
 
 ##
 
@@ -77,34 +73,14 @@ _Think outside the box. One of the things that put me on the map locally was doi
 
 Check out all of Janice’s social media accounts to see what else she is up to!
 
-Etsy:
+Etsy: [https://www.etsy.com/shop/Pedoozle](https://www.etsy.com/shop/Pedoozle "Pedoozle on Etsy")
 
-[https://www.etsy.com/shop/Pedoozle](https://www.etsy.com/shop/Pedoozle "Pedoozle on Etsy")
+Pinterest: [www.pinterest.com/Pedoozle/](http://www.pinterest.com/Pedoozle/)
 
-Pinterest:
+Twitter: [twitter.com/Pedoozle](http://twitter.com/Pedoozle)
 
-[www.pinterest.com/Pedoozle/](http://www.pinterest.com/Pedoozle/)
+Blog: [jaybeachambers.blogspot.com/](http://jaybeachambers.blogspot.com/)
 
-Twitter:
-
-[twitter.com/Pedoozle](http://twitter.com/Pedoozle)
-
-Blog:
-
-[jaybeachambers.blogspot.com/](http://jaybeachambers.blogspot.com/)
-
-Now is your chance to win something awesome! One lucky Katie Crafts reader will win a
-
-_sampler bag set of eight 4×6 hand stamped satin bags_
-
-! Perfect for all occasions! This raffle is open to US and Canada only; must be 18 or older to enter; giveaway ends at
-
-**11:59PM ET**
-
-on
-
-**May 30th**
-
-! If your entry cannot be verified, or you are a bot, it will be disqualified. Please read terms and conditions for other important information! Good luck!
+Now is your chance to win something awesome! One lucky Katie Crafts reader will win a _sampler bag set of eight 4×6 hand stamped satin bags_! Perfect for all occasions! This raffle is open to US and Canada only; must be 18 or older to enter; giveaway ends at **11:59PM ET** on **May 30th**! If your entry cannot be verified, or you are a bot, it will be disqualified. Please read terms and conditions for other important information! Good luck!
 
 [a Rafflecopter giveaway](http://www.rafflecopter.com/rafl/display/64ecfa9/)

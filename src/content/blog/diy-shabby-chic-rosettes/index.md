@@ -37,11 +37,7 @@ tags:
 
 Project: DIY Shabby Chic Rosettes
 
-I really like making these little fabric rosettes because they are simple, don’t require my sewing machine, and are great to use in a number of projects!
-
-_(Bonus: they are this month’s fabric scrap basket project!)_
-
-Today, I’m going to show you how to make the flowers themselves, and give you one idea for using them. Next week, I’ll show you another project I used them in that turned out great!
+I really like making these little fabric rosettes because they are simple, don’t require my sewing machine, and are great to use in a number of projects! _(Bonus: they are this month’s fabric scrap basket project!)_ Today, I’m going to show you how to make the flowers themselves, and give you one idea for using them. Next week, I’ll show you another project I used them in that turned out great!
 
 ## Materials:
 

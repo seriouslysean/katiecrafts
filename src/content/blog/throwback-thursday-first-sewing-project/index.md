@@ -27,8 +27,4 @@ When I was young, my Grams (who only knows a few hand stitches and that’s it f
 
 Long story short, I just found them the other day in one of her boxes and was super excited for Thursday to come so I could share them! What better Throwback Thursday find than my first sewing project?! What was your first project? Do you still have it somewhere in your home?
 
-P.S. Many thanks to Marsha at
-
-[Jeanpatch by MK](http://jeanpatch.blogspot.com/2014/03/what-is-etsy-treasury-by-jeanpatch.html "Jeanpatch by MK")
-
-for the shout! Sending some love back your way! Check out Jeanpatch if you have a chance, readers!
+P.S. Many thanks to Marsha at [Jeanpatch by MK](http://jeanpatch.blogspot.com/2014/03/what-is-etsy-treasury-by-jeanpatch.html "Jeanpatch by MK") for the shout! Sending some love back your way! Check out Jeanpatch if you have a chance, readers!

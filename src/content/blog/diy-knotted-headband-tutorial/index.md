@@ -35,15 +35,7 @@ tags:
 
 Project: DIY Knotted Headband
 
-I LOVE this headband! I have made several different colors of it already out of the
-
-[t-shirt yarn](/blog/how-to-make-t-shirt-yarn/ "How To Make T-Shirt Yarn")
-
-that you already know I have a small obsession with (thumbs up for upcycling!) For awhile, I was just tying the ends to a hair tie, like I did in the no-sew version of
-
-[my braided headband](/blog/no-sew-braided-headband/ "No Sew Braided Headband")
-
-, but I recently bought some fold-over elastic and decided to add it in to the mix. I’m liking the way it came out!
+I LOVE this headband! I have made several different colors of it already out of the [t-shirt yarn](/blog/how-to-make-t-shirt-yarn/ "How To Make T-Shirt Yarn") that you already know I have a small obsession with (thumbs up for upcycling!) For awhile, I was just tying the ends to a hair tie, like I did in the no-sew version of [my braided headband](/blog/no-sew-braided-headband/ "No Sew Braided Headband"), but I recently bought some fold-over elastic and decided to add it in to the mix. I’m liking the way it came out!
 
 ## Materials:
 
@@ -63,47 +55,23 @@ that you already know I have a small obsession with (thumbs up for upcycling!) F
 
 * Place together two strips each. We’ll refer to the first set as “String Set 1” or “First String Set” and the second set as “U Set.”
 
-* With First string set, make a ribbon shape, with a loop on top. Make sure the bottom tails are
-
-  **exactly**
-
-  the way as pictured below.
+* With First string set, make a ribbon shape, with a loop on top. Make sure the bottom tails are **exactly** the way as pictured below.
 
 ![DIY Knotted Headband Tutorial by](./diy-knotted-headband-2.jpg)
 
-- Next, take your second set of strings and make a
-
-  **“U”**
-
-  shape on
-
-  **top**
-
-  of the first set of strings.
+- Next, take your second set of strings and make a **“U”** shape on **top** of the first set of strings.
 
 ![DIY Knotted Headband Tutorial by](./diy-knotted-headband-3.jpg)
 
-- Put the bottom left tail of the First set of strings
+- Put the bottom left tail of the First set of strings **over** the “U”
 
-  **over**
-
-  the “U”
-
-- Put top left of the “U”
-
-  **underneath**
-
-  the loop of the First set.
+- Put top left of the “U” **underneath** the loop of the First set.
 
 ![DIY Knotted Headband Tutorial by](./diy-knotted-headband-4.jpg)
 
 ![DIY Knotted Headband Tutorial by](./diy-knotted-headband-5.jpg)
 
-- Using the top right tail of the “U” set, you’re going to weave
-
-  **over, under, and over**
-
-  the loops. See below!
+- Using the top right tail of the “U” set, you’re going to weave **over, under, and over** the loops. See below!
 
 ![DIY Knotted Headband Tutorial by](./diy-knotted-headband-6.jpg)
 

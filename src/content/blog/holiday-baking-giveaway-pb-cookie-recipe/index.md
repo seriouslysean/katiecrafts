@@ -89,9 +89,7 @@ First, let’s bake! I haven’t made these cookies for the season yet, so I don
 
 One of the best parts of this recipe is that it’s SO quick! You can whip up a giant batch of these, cool and pack them up in a cute cookie tin in just about an hour. What a great tasty gift to bring someone this season!
 
-- **_Pro Tip:_**
-
-  Sometimes I will roll the peanut butter dough into small logs instead of balls. Once they’ve baked and cooled completely, I will melt down Andes Candies in a double boiler and dip half of them in, leaving them on wax paper to dry. Mint Chocolate Peanut Butter Cookies?! Best. Ever.
+- **_Pro Tip:_** Sometimes I will roll the peanut butter dough into small logs instead of balls. Once they’ve baked and cooled completely, I will melt down Andes Candies in a double boiler and dip half of them in, leaving them on wax paper to dry. Mint Chocolate Peanut Butter Cookies?! Best. Ever.
 
 ![Holiday Baking Giveaway + Bonus Peanut Butter Cookie Recipe by](./baking-giveaway-5.jpg)
 
@@ -113,22 +111,8 @@ Enter the giveaway below to win this Wilton Holiday Baking Giveaway!
 
 Raffle open to US residents only. Must be 18 or older to enter. No bots or fake accounts. All entries are verified. Please read Rafflecopter terms and conditions.
 
-Giveaway ends at 11:59 PM ET on 12/12/15! Don’t forget to check out the other giveaways this week! They are:
-
-**[e.l.f. haul giveaway](/blog/elf-haul-giveaway/),[pearl earrings giveaway](/blog/pearl-earrings-giveaway-with-natalia-khon/),[crocheted baby hat](/blog/crocheted-baby-hat-giveaway/)**
-
-and
-
-**[cupcake brooch](/blog/cupcake-brooch-giveaway-with-me-mama-creations/)**
-
-! This is the last giveaway for the blog for the 12 Days of Christmas, but follow me on
-
-**[Instagram](https://www.instagram.com/imkatiecrafts/)**
-
-for a random raffle next week!
+Giveaway ends at 11:59 PM ET on 12/12/15! Don’t forget to check out the other giveaways this week! They are: **[e.l.f. haul giveaway](/blog/elf-haul-giveaway/), [pearl earrings giveaway](/blog/pearl-earrings-giveaway-with-natalia-khon/), [crocheted baby hat](/blog/crocheted-baby-hat-giveaway/)** and **[cupcake brooch](/blog/cupcake-brooch-giveaway-with-me-mama-creations/)**! This is the last giveaway for the blog for the 12 Days of Christmas, but follow me on **[Instagram](https://www.instagram.com/imkatiecrafts/)** for a random raffle next week!
 
 [a Rafflecopter giveaway](http://www.rafflecopter.com/rafl/display/64ecfabc32/)
 
-> _Christmas border_
->
-> _[Designed by Freepik](http://www.freepik.com/free-vector/hand-drawn-christmas-borders_825050.htm)_
+> _Christmas border [Designed by Freepik](http://www.freepik.com/free-vector/hand-drawn-christmas-borders_825050.htm)_

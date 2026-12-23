@@ -41,32 +41,18 @@ photo courtesy of foodallergyeats.com
 
 ## Cherry Pie in a Jar
 
-The first idea comes from
-
-[_Food Allergy Eats_](http://www.foodallergyeats.com/2013/11/pie-in-a-mason-jar/ "Food Allergy Eats Cherry Pie in a Jar recipe")
-
-and is easily my favorite, though I’d definitely be swapping out cherry (which is much easier and probably prettier) for my Gram’s famous apple (which is more time consuming but oh so delicious – and sorry, it’s a secret family recipe!). That way, I can give a little piece of home to each person we visit for the holiday without the hassle of making half a dozen pies in advance, freezing them, having them defrost on the train ride home and then leak apple cinnamon drizzle all over my legs and boots, leaving me horribly sticky for three hours. Yes, yes that happened. I can’t wait to give this one a try!
+The first idea comes from [_Food Allergy Eats_](http://www.foodallergyeats.com/2013/11/pie-in-a-mason-jar/ "Food Allergy Eats Cherry Pie in a Jar recipe") and is easily my favorite, though I’d definitely be swapping out cherry (which is much easier and probably prettier) for my Gram’s famous apple (which is more time consuming but oh so delicious – and sorry, it’s a secret family recipe!). That way, I can give a little piece of home to each person we visit for the holiday without the hassle of making half a dozen pies in advance, freezing them, having them defrost on the train ride home and then leak apple cinnamon drizzle all over my legs and boots, leaving me horribly sticky for three hours. Yes, yes that happened. I can’t wait to give this one a try!
 
 photo courtesy of brit.co
 
 ## No-Bake Salted Caramel Cheesecake in a Jar
 
-This one sounds so decadent! Plus the fact that every year I spend an entire day (seriously, at least 13 hours is devoted) to making my apple cider salted caramels, this no-bake version that includes cheesecake and is in a jar sounds amazing! I’d probably make them apple cider salted caramel cheesecakes though, just to follow my theme.
-
-[_Brit+Co_](http://www.brit.co/salted-caramel-cheesecake/ "Brit + Co salted caramel cheesecake")
-
-got it right when they tried out this project!
+This one sounds so decadent! Plus the fact that every year I spend an entire day (seriously, at least 13 hours is devoted) to making my apple cider salted caramels, this no-bake version that includes cheesecake and is in a jar sounds amazing! I’d probably make them apple cider salted caramel cheesecakes though, just to follow my theme. [_Brit+Co_](http://www.brit.co/salted-caramel-cheesecake/ "Brit + Co salted caramel cheesecake") got it right when they tried out this project!
 
 photo courtesy of intimateweddings.com
 
 ## Banana Bread in a Jar
 
-This idea may not be as beautiful as the last two, but it’s the Husband’s favorite! I
-
-_swear_
-
-he purposely doesn’t eat his bananas in time so that they begin to go brown and I am forced to make him banana bread. He loves it so much! I also have a fantastic recipe for this, and this one isn’t as secret! I’ll share the recipe with you sometime next week. In the meantime, check out this wonderful favor idea from
-
-[_Intimate Weddings_](http://www.intimateweddings.com/blog/banana-bread-in-a-jar-diy-favors/ "Intimate Weddings banana bread in a jar")_!_
+This idea may not be as beautiful as the last two, but it’s the Husband’s favorite! I _swear_ he purposely doesn’t eat his bananas in time so that they begin to go brown and I am forced to make him banana bread. He loves it so much! I also have a fantastic recipe for this, and this one isn’t as secret! I’ll share the recipe with you sometime next week. In the meantime, check out this wonderful favor idea from [_Intimate Weddings_](http://www.intimateweddings.com/blog/banana-bread-in-a-jar-diy-favors/ "Intimate Weddings banana bread in a jar")_!_
 
 Which idea do you like the best? What other desserts in jars can I make?

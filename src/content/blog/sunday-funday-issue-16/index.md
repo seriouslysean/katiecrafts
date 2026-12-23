@@ -35,21 +35,13 @@ I have nothing else to say about this guy. He’s the best. End of story.
 
 ## What I’m Reading: Matched by Ally Condie
 
-I bought my sister several books for her birthday,
-
-[**Matched by Ally Condie**](http://www.matched-book.com/book-matched.html "Matched by Ally Condie")
-
-being one of them. She read it in a day (typical) and passed it along to me. I liked it waaay more than I thought I would! It was really great. I’ll impatiently wait until she gets the rest of the series so I can borrow those too!
+I bought my sister several books for her birthday, [**Matched by Ally Condie**](http://www.matched-book.com/book-matched.html "Matched by Ally Condie") being one of them. She read it in a day (typical) and passed it along to me. I liked it waaay more than I thought I would! It was really great. I’ll impatiently wait until she gets the rest of the series so I can borrow those too!
 
 ![](./image2.jpg)
 
 ## Place I Love: Paper Source
 
-I know I gave you an overload of
-
-[donut themed items from Paper Source](/blog/happy-donut-day/ "Happy Donut Day!")
-
-the other day, so it made sense to use it as my place I love this week! There are very few art stores in my area of the city, and were zero crafting stores until Paper Source opened. I’m very glad it did, though my wallet probably isn’t. Things in the store are quite pricey, but also super adorable! It’s especially great when I have a specific project in mind and can’t wait for the materials for it to be delivered- I can just walk the three blocks to Paper Source and get what I need. I love it!
+I know I gave you an overload of [donut themed items from Paper Source](/blog/happy-donut-day/ "Happy Donut Day!") the other day, so it made sense to use it as my place I love this week! There are very few art stores in my area of the city, and were zero crafting stores until Paper Source opened. I’m very glad it did, though my wallet probably isn’t. Things in the store are quite pricey, but also super adorable! It’s especially great when I have a specific project in mind and can’t wait for the materials for it to be delivered- I can just walk the three blocks to Paper Source and get what I need. I love it!
 
 ![Sunday Funday: Issue 16](./img-3755.jpg)
 
@@ -61,11 +53,7 @@ This recipe looks insanely easy! I have GOT to try them out! I know Husband will
 
 ## Project That Inspires: How To Wear A Head Scarf
 
-Okay, so this isn’t a project, really. Still, I love all the different ways
-
-[Frayed Jewelry](http://frayedjewelry.com/five-ways-to-rock-your-hair-scarf/ "5 Ways To Way A Head Scarf on Frayed Jewelry")
-
-suggests how to wear a head scarf, especially since I have a few that I still don’t know how to wear! I will definitely try all five ways and see if any of them look good on me.
+Okay, so this isn’t a project, really. Still, I love all the different ways [Frayed Jewelry](http://frayedjewelry.com/five-ways-to-rock-your-hair-scarf/ "5 Ways To Way A Head Scarf on Frayed Jewelry") suggests how to wear a head scarf, especially since I have a few that I still don’t know how to wear! I will definitely try all five ways and see if any of them look good on me.
 
 ![Sunday Funday: Issue 16](./wpid-photo-20140607223950.jpg)
 

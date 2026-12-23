@@ -37,15 +37,11 @@ tags:
 
 > _?On the seventh day of Christmas, Katie Crafts gave to me…?_
 >
-> _A super cute Santa nail art tutorial! Today’s guest post is written by May from_
->
-> _[La Vie en May](http://www.lavieenmay.com/). She is sharing a DIY on how to score the cutest Santa nails this side of the North Pole! Check it out below!_
+> _A super cute Santa nail art tutorial! Today’s guest post is written by May from [La Vie en May](http://www.lavieenmay.com/). She is sharing a DIY on how to score the cutest Santa nails this side of the North Pole! Check it out below!_
 
 I don’t know about you, but all the holiday decorations and the Christmas music is really getting me in the holiday spirit! I was so inspired this weekend that I created these santa nails to show my personal cheer. I want to spread the cheer and share this fun tutorial with you. If you’re a nail art noob, don’t be scared! It just takes time and really really good tools (that you can get off of Amazon for cheap) to create very beautiful nail art.
 
-**Here’s what you’ll need**
-
-:
+**Here’s what you’ll need**:
 
 Red glitter nail polish (shown: Toggle to the Top by Essie)
 
@@ -117,34 +113,8 @@ Then, peel the tape off and throw away. Now we’re going to add the buttons ont
 
 ![](./20151128-120815.jpg)
 
-You’re done with the hard part! Just apply a top coat on your nails and voila, you have gorgeous Santa nails for the holiday! I hope you guys enjoyed the tutorial today. I have many, many more
-
-**[nail art tutorials](http://www.lavieenmay.com/search/?q=nail+art)**
-
-on my blog, be sure to check it out.
+You’re done with the hard part! Just apply a top coat on your nails and voila, you have gorgeous Santa nails for the holiday! I hope you guys enjoyed the tutorial today. I have many, many more **[nail art tutorials](http://www.lavieenmay.com/search/?q=nail+art)** on my blog, be sure to check it out.
 
 ![](./signature-new.png)
 
-Follow me:
-
-[Bloglovin](http://www.bloglovin.com/blogs/la-vie-en-may-3321102)
-
-‘|
-
-[G+](https://plus.google.com/+LavieenmayBlogspot/posts)
-
-|
-
-[Twitter](http://www.twitter.com/lavieenmay)
-
-|
-
-[Instagram](http://www.instagram.com/lavieenmay)
-
-|
-
-[Pinterest](http://www.pinterest.com/lavieenmay)
-
-|
-
-[Facebook](http://www.facebook.com/lavieenmay)
+Follow me: [Bloglovin](http://www.bloglovin.com/blogs/la-vie-en-may-3321102)‘| [G+](https://plus.google.com/+LavieenmayBlogspot/posts) | [Twitter](http://www.twitter.com/lavieenmay) | [Instagram](http://www.instagram.com/lavieenmay) | [Pinterest](http://www.pinterest.com/lavieenmay) | [Facebook](http://www.facebook.com/lavieenmay)

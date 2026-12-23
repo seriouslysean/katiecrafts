@@ -33,17 +33,11 @@ tags:
 
 _?On the second day of Christmas, Katie Crafts gave to me…?_
 
-Freshwater Pearl Earrings from
-
-**[Natalia’s Jewellry](http://www.etsy.com/ca/shop/nataliasjewellery)**
-
-! Natalia Khon is one of my favorite handmade artisans on Etsy! Her jewelry is absolutely stunning and I’m thrilled she’s sponsoring another giveaway on Katie Crafts! Check out her interview below, spy some of her other works and enter to win today!
+Freshwater Pearl Earrings from **[Natalia’s Jewellry](http://www.etsy.com/ca/shop/nataliasjewellery)**! Natalia Khon is one of my favorite handmade artisans on Etsy! Her jewelry is absolutely stunning and I’m thrilled she’s sponsoring another giveaway on Katie Crafts! Check out her interview below, spy some of her other works and enter to win today!
 
 What is your name, your shop’s name and where are you located?
 
-_My name is Natalia Khon, My shop is called_
-
-_[Natalia’s Jewellery](http://www.etsy.com/ca/shop/nataliasjewellery), it is located in Vancouver, Canada._
+_My name is Natalia Khon, My shop is called [Natalia’s Jewellery](http://www.etsy.com/ca/shop/nataliasjewellery), it is located in Vancouver, Canada._
 
 photo from Natalia Khon
 
@@ -73,12 +67,6 @@ Thanks for sharing those wonderful answers Natalia! Now, on to the giveaway! One
 
 Raffle open Worldwide! Must be 18 or older to enter. No bots or fake accounts. All entries are verified. Please read Rafflecopter terms and conditions.
 
-Giveaway ends at 11:59 PM ET on 12/12/15! Good luck! And don’t forget to enter for
-
-[yesterday’s giveaway](/blog/elf-haul-giveaway/)
-
-… and come back tomorrow for
-
-_another giveaway!_
+Giveaway ends at 11:59 PM ET on 12/12/15! Good luck! And don’t forget to enter for [yesterday’s giveaway](/blog/elf-haul-giveaway/)… and come back tomorrow for _another giveaway!_
 
 [a Rafflecopter giveaway](http://www.rafflecopter.com/rafl/display/64ecfabc29/)

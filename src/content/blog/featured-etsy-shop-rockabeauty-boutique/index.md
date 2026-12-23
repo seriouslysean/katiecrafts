@@ -33,15 +33,7 @@ tags:
     name: "TJ"
 ---
 
-We aren’t quite done celebrating Memorial Day yet, so we are continuing with the most adorable red, white and blue (and pink, and more!) bows, headbands and accessories you ever did see! They come from
-
-_TJ_
-
-at
-
-_[RockaBeauty Boutique on Etsy](https://www.etsy.com/shop/RockaBeautyBoutique "RockaBeauty Boutique")_
-
-, who is our featured artist of the week! Learn about her below, and check out the great coupon code she has ready for Katie Crafts readers!
+We aren’t quite done celebrating Memorial Day yet, so we are continuing with the most adorable red, white and blue (and pink, and more!) bows, headbands and accessories you ever did see! They come from _TJ_ at _[RockaBeauty Boutique on Etsy](https://www.etsy.com/shop/RockaBeautyBoutique "RockaBeauty Boutique")_, who is our featured artist of the week! Learn about her below, and check out the great coupon code she has ready for Katie Crafts readers!
 
 ##
 
@@ -86,44 +78,18 @@ _If you are looking to start a shop on Etsy I have a few big tips…_
 
 Follow all RockaBeauty Mama’s social media accounts to get the scoop on products and more!
 
-Blog:
+Blog: [rockabeautyboutique.com](http://rockabeautyboutique.com)
 
-[rockabeautyboutique.com](http://rockabeautyboutique.com)
+Facebook: [www.facebook.com/RockaBeautyBoutique](https://www.facebook.com/RockaBeautyBoutique)
 
-Facebook:
+Pinterest: [www.pinterest.com/RockaBeautyMama/](http://www.pinterest.com/RockaBeautyMama/)
 
-[www.facebook.com/RockaBeautyBoutique](https://www.facebook.com/RockaBeautyBoutique)
+Twitter: [twitter.com/RockaBeautyMama](https://twitter.com/RockaBeautyMama)
 
-Pinterest:
-
-[www.pinterest.com/RockaBeautyMama/](http://www.pinterest.com/RockaBeautyMama/)
-
-Twitter:
-
-[twitter.com/RockaBeautyMama](https://twitter.com/RockaBeautyMama)
-
-Instagram:
-
-[instagram.com/rockabeautyboutique](http://instagram.com/rockabeautyboutique)
+Instagram: [instagram.com/rockabeautyboutique](http://instagram.com/rockabeautyboutique)
 
 [![Featured Etsy Shop: RockaBeauty Boutique](./icm-fullxfull-41085038-7sxd2o8fhu8soc0kw4ks.jpg)](http://rockabeautyboutique.com/2014/05/23/button-earring-giveaway/)
 
-TJ is currently holding a giveaway on her blog for some super cute button earrings! It only goes til tomorrow, so you better
-
-[hurry up and enter](http://rockabeautyboutique.com/2014/05/23/button-earring-giveaway/ "RockaBeauty Boutique Button Earring Giveaway")
-
-! She has also created a
-
-_20% off coupon_
-
-JUST for Katie Crafts readers. Just use coupon code
-
-**KATIECRAFTS20**
-
-at checkout! It expires
-
-_June 30th 2014 at 11:59 PM EST_
-
-.
+TJ is currently holding a giveaway on her blog for some super cute button earrings! It only goes til tomorrow, so you better [hurry up and enter](http://rockabeautyboutique.com/2014/05/23/button-earring-giveaway/ "RockaBeauty Boutique Button Earring Giveaway")! She has also created a _20% off coupon_ JUST for Katie Crafts readers. Just use coupon code **KATIECRAFTS20** at checkout! It expires _June 30th 2014 at 11:59 PM EST_.
 
 What is your favorite RockaBeauty Boutique accessory? Tell us in the comments!

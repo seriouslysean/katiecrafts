@@ -25,11 +25,7 @@ tags:
     name: "wordless wednesday"
 ---
 
-We harvested our first little red tomato of the season! After the
-
-[very hungry caterpillar](/blog/wordless-wednesday-hungry-visitor/)
-
-ate a large portion of our tomato plant last week, we were unsure anything was going to survive on it, but this little cherry tomato proved us wrong.
+We harvested our first little red tomato of the season! After the [very hungry caterpillar](/blog/wordless-wednesday-hungry-visitor/) ate a large portion of our tomato plant last week, we were unsure anything was going to survive on it, but this little cherry tomato proved us wrong.
 
 We picked him, brought him inside to let him finish ripening, and then Husband ate him in one fell swoop. He didn’t stand a chance.
 

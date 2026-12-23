@@ -31,11 +31,7 @@ Recipe: Maple Walnut Pecan Chicken
 
 I love a good baked chicken recipe- especially one that only takes 30 minutes to make! My friend (hey Hoffff!) made it for me a few years ago and I loved it. The following week I made it for my husband and he loved it. Then I made it for my Dad and Sister a few weeks after that and they loved it. Then my Dad made it for my Aunt and well- you can see where this is going. It’s obviously a winner in our family- and hopefully it will be in yours too!
 
-First, let me give credit where credit is due. This recipe is totally taken from
-
-[Betty Crocker](http://www.bettycrocker.com/recipes/maple-pecan-chicken/23f051a3-6c27-4df1-832f-d2551a2b3f94 "Maple Pecan Chicken - Betty Crocker")
-
-, and then adjusted to my liking! I encourage you to visit their original recipe so you can spot the differences. In my tips at the bottom of the page, I’ll explain my choices for changing some of the recipe components. Don’t be deceived- just because this recipe is baked, doesn’t mean it’s healthy! It still combines maple syrup and mayo!
+First, let me give credit where credit is due. This recipe is totally taken from [Betty Crocker](http://www.bettycrocker.com/recipes/maple-pecan-chicken/23f051a3-6c27-4df1-832f-d2551a2b3f94 "Maple Pecan Chicken - Betty Crocker"), and then adjusted to my liking! I encourage you to visit their original recipe so you can spot the differences. In my tips at the bottom of the page, I’ll explain my choices for changing some of the recipe components. Don’t be deceived- just because this recipe is baked, doesn’t mean it’s healthy! It still combines maple syrup and mayo!
 
 Prep Time: 10-15 minutes
 
@@ -115,19 +111,7 @@ Pair with your fave starch (we went with mashed potatoes) and veggie (we went wi
 
 ![Maple Pecan Walnut Chicken Recipe by](./img-2380.jpg)
 
-> »
->
-> **Warning!**
->
-> Your Husband
->
-> **will**
->
-> try to eat
->
-> **all**
->
-> of the chicken in one sitting. You must stop him for his own good!«
+> »**Warning!** Your Husband **will** try to eat **all** of the chicken in one sitting. You must stop him for his own good!«
 
 ## Tips:
 
@@ -135,8 +119,6 @@ Pair with your fave starch (we went with mashed potatoes) and veggie (we went wi
 
 - The original recipe is all pecans, no walnuts. Husband loves walnuts, and while I typically don’t, I’m a sucker for walnut-encrusted chicken. It was an obvious choice to include them. Feel free to swap them out and go all pecans if you like!
 
-- Also in the original recipe, the amount of nuts and breadcrumbs is the same. This didn’t work for me- it always came out soggy. By increasing the amount of panko, it ensured the chicken came out crunchy.
-
-  _BONUS: I don’t have to spray the tops of the chicken with cooking spray to get them to crunch up like the original recipe recommends, since they already get plenty crunchy from the added breadcrumbs! If you want them a more golden hue, you may still include this step._
+- Also in the original recipe, the amount of nuts and breadcrumbs is the same. This didn’t work for me- it always came out soggy. By increasing the amount of panko, it ensured the chicken came out crunchy. _BONUS: I don’t have to spray the tops of the chicken with cooking spray to get them to crunch up like the original recipe recommends, since they already get plenty crunchy from the added breadcrumbs! If you want them a more golden hue, you may still include this step._
 
 If you try this dish and make any new changes to it, let me know how it turns out! I’d love to hear what you think and what twists you put on it!

@@ -27,11 +27,7 @@ tags:
     name: "what I'm working on"
 ---
 
-I have been so busy lately! Last week we spent a weekend in Washington D.C. (photos of that trip coming later this week!), then this week we ran around town doing errands and planted all our plants in front and back of our house. In between, I’ve been occupying my time (and hands) with a new crochet project!
-
-**[This Vintage Ripple Blocks Afghan pattern from Angela Marie](http://www.ravelry.com/patterns/library/vintage-rippling-blocks)**
-
-on Ravelry is just too cute.
+I have been so busy lately! Last week we spent a weekend in Washington D.C. (photos of that trip coming later this week!), then this week we ran around town doing errands and planted all our plants in front and back of our house. In between, I’ve been occupying my time (and hands) with a new crochet project! **[This Vintage Ripple Blocks Afghan pattern from Angela Marie](http://www.ravelry.com/patterns/library/vintage-rippling-blocks)** on Ravelry is just too cute.
 
 I am using a slight variation to make the chevrons deeper and wider, but the pattern otherwise is perfect. It is SUPER easy so I can zone out watching TV while doing this simultaneously, which is my favorite kind of pattern. 🙂
 

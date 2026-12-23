@@ -23,15 +23,7 @@ tags:
 
 Handmade Swap: Summer
 
-August is right around the corner! I’m not quite sure where the Summer ran off to, since I feel like it was May only yesterday, but it’s time for another
-
-**Handmade Swap**
-
-! Our last theme of
-
-[**Spring**](/blog/recap-first-handmade-swap/ "Recap: First Handmade Swap")
-
-was so fun, that I figured we’d go ahead with the seasonal motif, and continue on with a theme of Summer this round!
+August is right around the corner! I’m not quite sure where the Summer ran off to, since I feel like it was May only yesterday, but it’s time for another **Handmade Swap**! Our last theme of [**Spring**](/blog/recap-first-handmade-swap/ "Recap: First Handmade Swap") was so fun, that I figured we’d go ahead with the seasonal motif, and continue on with a theme of Summer this round!
 
 When I think of Summer, I think of ice cream cones, BBQs, and picnics; sunglasses and smiles; any and everything related to the ocean/sea; and sunny happy colors all over! I can’t wait to get this swap started! If you are interested in participating, and sending/receiving a cute care package too, check out the rules below!
 
@@ -45,11 +37,7 @@ When I think of Summer, I think of ice cream cones, BBQs, and picnics; sunglasse
 
 - If you yourself don’t have a crafty bone in your body but you still want to participate, you totally can! Just include in your package a small handmade product you purchased as your “something handmade.” Be sure it’s something handmade though- no big brand products that are obviously commercially manufactured!
 
-- Each little package should contain at
-
-  **least**
-
-  the following (+ any additional goodies you so choose to include!):
+- Each little package should contain at **least** the following (+ any additional goodies you so choose to include!):
 
   1. Something related to the theme.
 
@@ -59,18 +47,6 @@ When I think of Summer, I think of ice cream cones, BBQs, and picnics; sunglasse
 
 As long as the above three things are in each package and you agree to the possibility of paying international shipping fees, you are good to sign up! \*Be sure you also have the time to participate! If you sign up and then cannot get your package out in time, it means someone doesn’t get a gift and will be sad!\*
 
-Please click the button below by next
-
-**Friday, August 8th**
-
-to sign up for this swap! After you receive my email with your swap buddy, you’ll have until
-
-**Friday, August 22nd**
-
-to make up and ship your package! If all goes well, everyone should receive their packages before
-
-**August**
-
-is over! I’ll also be doing a post about the package I made and the one I received on my blog as a follow up. If you’d like me to include photos of yours too, please snap a few and send them my way! I’d love to show them off!
+Please click the button below by next **Friday, August 8th** to sign up for this swap! After you receive my email with your swap buddy, you’ll have until **Friday, August 22nd** to make up and ship your package! If all goes well, everyone should receive their packages before **August** is over! I’ll also be doing a post about the package I made and the one I received on my blog as a follow up. If you’d like me to include photos of yours too, please snap a few and send them my way! I’d love to show them off!
 
 Hope to see your names on the swap list! I’ll be making something special for whomever I draw!

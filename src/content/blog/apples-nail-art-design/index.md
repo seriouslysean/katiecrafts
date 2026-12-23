@@ -33,21 +33,13 @@ tags:
     name: "tutorial"
 ---
 
-This is a throwback design that I made last year! I just found the photos of it again and can’t wait to do this design again soon- it’s pretty perfect for
-
-[back to school](/blog/my-etsy-picks-back-school-guide/ "My Etsy Picks: Back to School Guide")
-
-, don’t you think? I even happened to be drinking a Shock Top Honeycrisp Apple Wheat beer the day I painted them- which was a total coincidence but awesome for a photo! This nail art design was SUPER easy, so you can rock it too! Just follow the steps below!
+This is a throwback design that I made last year! I just found the photos of it again and can’t wait to do this design again soon- it’s pretty perfect for [back to school](/blog/my-etsy-picks-back-school-guide/ "My Etsy Picks: Back to School Guide"), don’t you think? I even happened to be drinking a Shock Top Honeycrisp Apple Wheat beer the day I painted them- which was a total coincidence but awesome for a photo! This nail art design was SUPER easy, so you can rock it too! Just follow the steps below!
 
 ## Materials:
 
 - Sparkly “clear” (or similar transparent but glitter filled) polish
 
-- Red nail polish (I used my fave red:
-
-  [Sally Hansen Insta-Dri in Rapid Red](http://amzn.to/1v4zQxW "Sally Hansen Rapid Red")
-
-  )
+- Red nail polish (I used my fave red: [Sally Hansen Insta-Dri in Rapid Red](http://amzn.to/1v4zQxW "Sally Hansen Rapid Red"))
 
 - Black nail polish
 

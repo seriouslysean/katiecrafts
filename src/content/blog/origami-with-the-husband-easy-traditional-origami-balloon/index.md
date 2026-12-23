@@ -57,15 +57,9 @@ Fold the paper in half (like a book!) and make sure the crease is tight.
 
 ### Step 4
 
-This part is a little tricky. We’re making what’s called a
+This part is a little tricky. We’re making what’s called a **Balloon Base**. On the paper, take the top right corner and start to fold it down to the bottom left. When you are halfway there, push the middle of the right side down (forming a triangle on the bottom right) and then fold the top right corner down on to the bottom right corner instead. You’ll end up with a triangle folded in on itself. Do the same thing to the top left corner.
 
-**Balloon Base**
-
-. On the paper, take the top right corner and start to fold it down to the bottom left. When you are halfway there, push the middle of the right side down (forming a triangle on the bottom right) and then fold the top right corner down on to the bottom right corner instead. You’ll end up with a triangle folded in on itself. Do the same thing to the top left corner.
-
-Alternate Method:
-
-If you get stuck, you can do this a different way; take the folded paper and make sure it’s face down. Take the middle of the right hand side and the middle of the left hand side and collapse them towards each other. As you’re doing that, the four corners should touch forming the triangle shape we’re looking for.
+Alternate Method: If you get stuck, you can do this a different way; take the folded paper and make sure it’s face down. Take the middle of the right hand side and the middle of the left hand side and collapse them towards each other. As you’re doing that, the four corners should touch forming the triangle shape we’re looking for.
 
 ![Origami Easy Traditional Balloon Tutorial](./origami-easy-balloon-05.jpg)
 

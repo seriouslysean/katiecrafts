@@ -33,21 +33,11 @@ tags:
     name: "shopping"
 ---
 
-> _\*Here comes Peter Cottontail, hoppin’ down the bunny trail, hippity hoppin’ Easter’s on its way!\*_
->
-> -Anyone else remember this song/movie?
+> _\*Here comes Peter Cottontail, hoppin’ down the bunny trail, hippity hoppin’ Easter’s on its way!\*_ -Anyone else remember this song/movie?
 
 Let’s celebrate the upcoming holiday with some really adorable handmade Easter themed items found on Etsy! There were SO many to choose from, but these were my favorites.
 
-Pop on over to the
-
-[**original treasury right here**](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNDgyNTc1Mw/here-comes-peter-cottontail "Here Comes Peter Cottontail Etsy Treasury by Katie Crafts")
-
-and give it a heart if you love it too! When you’re all done checking out the amazing shops below, feel free to stay and watch
-
-_“Here Comes Peter Cottontail,”_
-
-the 1971 Easter TV special that I loved as a kid (but that looking back is a little creepy). The full movie is below! Enjoy!
+Pop on over to the [**original treasury right here**](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNDgyNTc1Mw/here-comes-peter-cottontail "Here Comes Peter Cottontail Etsy Treasury by Katie Crafts") and give it a heart if you love it too! When you’re all done checking out the amazing shops below, feel free to stay and watch _“Here Comes Peter Cottontail,”_ the 1971 Easter TV special that I loved as a kid (but that looking back is a little creepy). The full movie is below! Enjoy!
 
 1. **[Bondurant Mountain Art](https://www.etsy.com/listing/123465488/needle-felted-easter-bunny-with-1-carrot?ref=tre-2724825753-1 "Bondurant Mountain Art on Etsy")**
 2. **[Tricky Pony Arts](https://www.etsy.com/listing/183108573/easter-eggs-set-of-2-ceramic-hand?ref=tre-2724825753-2 "Tricky Pony Arts on Etsy")**

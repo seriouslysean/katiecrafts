@@ -25,9 +25,7 @@ tags:
 
 Father’s Day is just around the corner! If you’re still stuck on what to get your Dad this Sunday, I have a fabulous assortment of suggestions ready to go! Check out all my Father’s Day gift ideas above and be sure to shop them below. There is something for everyone!
 
-Aren’t these items so perfect for the papa in your life? I really love the Cat Dad shirt! I’m already making something similar for the Husband to wear on Sunday since we have no human children yet. 🙂 Click on each link to go to directly to the item listed, or
-
-**[pop over to the original treasury on Etsy right here.](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyODUwMTYwMA/fathers-day-gift-ideas-2016)**
+Aren’t these items so perfect for the papa in your life? I really love the Cat Dad shirt! I’m already making something similar for the Husband to wear on Sunday since we have no human children yet. 🙂 Click on each link to go to directly to the item listed, or **[pop over to the original treasury on Etsy right here.](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyODUwMTYwMA/fathers-day-gift-ideas-2016)**
 
 1. **[Sweet Art Sugar Cookies](https://www.etsy.com/listing/235742463/fathers-day-sugar-cookies-dadtiebaw?ref=tre-2728501600-1)**
 2. **[Paper Plane](https://www.etsy.com/listing/277134126/funny-mug-emergency-dad-jokes-fathers?ref=tre-2728501600-2)**

@@ -46,38 +46,20 @@ I made everyone a personalized mug for Christmas one year, filling them with hot
 
 ## Instructions:
 
-- Pre-heat your oven to
+- Pre-heat your oven to **350º Fahrenheit.**
 
-  **350º Fahrenheit.**
-
-- While your oven is heating up, use your
-
-  [**Sharpie markers**](http://amzn.to/1fs7rty "Sharpie Markers on Amazon")
-
-  to decorate the mug! You can write “Happy Birthday, Sean!” on it, or “Happy Easter, Kelly!” Whatever your heart desires. Nix wording all together and do a pretty intricate design if that’s what you’re in to. I love brown and blue together and I super love polka dots, so that’s what I went with. 🙂
+- While your oven is heating up, use your [**Sharpie markers**](http://amzn.to/1fs7rty "Sharpie Markers on Amazon") to decorate the mug! You can write “Happy Birthday, Sean!” on it, or “Happy Easter, Kelly!” Whatever your heart desires. Nix wording all together and do a pretty intricate design if that’s what you’re in to. I love brown and blue together and I super love polka dots, so that’s what I went with. 🙂
 
 ![DIY Sharpie Mug by](./img-1364.jpg)
 
-- When finished, put the mug on a cookie sheet and place in oven for
-
-  **30 minutes**
-
-  to “cure” it.
+- When finished, put the mug on a cookie sheet and place in oven for **30 minutes** to “cure” it.
 
 ![DIY Sharpie Mug by](./img-1365.jpg)
 
-- After the half hour of baking, carefully remove the hot cookie sheet and let it cool
-
-  **completely**
-
-  .
+- After the half hour of baking, carefully remove the hot cookie sheet and let it cool **completely**.
 
 - Once it’s cooled, it’s ready for use.
 
-- Make sure to tell the receiver of this awesome gift that it’s hand wash
-
-  **ONLY**
-
-  (dishwasher may take off the design), and not to use anything crazy like a steel wool pad that will surely scrub off the marker. Otherwise, your design will hold up pretty well!
+- Make sure to tell the receiver of this awesome gift that it’s hand wash **ONLY** (dishwasher may take off the design), and not to use anything crazy like a steel wool pad that will surely scrub off the marker. Otherwise, your design will hold up pretty well!
 
 I know you guys will come up with fun designs for this easy project! Share them if you like!

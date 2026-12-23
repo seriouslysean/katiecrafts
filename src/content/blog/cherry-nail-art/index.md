@@ -27,17 +27,7 @@ tags:
     name: "sally hansen miracle gel"
 ---
 
-[Cherry pie filling](/blog/cherry-pie-filling/)
-
-,
-
-[cherry tarts](/blog/5-minute-cherry-tarts/)
-
-, an
-
-[amigurumi cherry pattern](/blog/amigurumi-cherries-pattern/)
-
-– it’s time for one last cherry post! I used my Sally Hansen Miracle Gel (no UV light needed!) and made a cute look perfect for the Summer.
+[Cherry pie filling](/blog/cherry-pie-filling/), [cherry tarts](/blog/5-minute-cherry-tarts/), an [amigurumi cherry pattern](/blog/amigurumi-cherries-pattern/)– it’s time for one last cherry post! I used my Sally Hansen Miracle Gel (no UV light needed!) and made a cute look perfect for the Summer.
 
 I loooove the Miracle Gel polishes! They still chip like regular polish, but they last a little longer and they make my nails feel much stronger. I just really love the feel of them. I’m waiting for a good coupon or sale to grab a few more colors! You don’t have to use the gels to get this cherry nail art look, however. You can use a regular light blue polish and clear top coat if that’s what you have on hand!
 
@@ -79,14 +69,6 @@ I loooove the Miracle Gel polishes! They still chip like regular polish, but the
 
 Happy Cherry gives this design a thumbs up!
 
-Cherries not your thing? Don’t forget about my
-
-[apple nail art design](/blog/apples-nail-art-design/)
-
-and
-
-[watermelon nail art design](/blog/watermelon-nail-art-design/)
-
-! Any would be cute for a Summery look!
+Cherries not your thing? Don’t forget about my [apple nail art design](/blog/apples-nail-art-design/) and [watermelon nail art design](/blog/watermelon-nail-art-design/)! Any would be cute for a Summery look!
 
 What other fruits should I paint on my nails?

@@ -29,11 +29,7 @@ tags:
     name: "tutorial"
 ---
 
-A couple weeks ago, I began a giveaway for a
-
-[cuticle pen](/blog/quick-spring-nail-art-giveaway/)
-
-(congrats again on winning, May!) and asked readers to tell me what looks they wanted to see in the future. I had a few people mention geometric and simple designs. I thought it would be a perfect time to try out a negative space modern look using nail tape, and give away a few rolls of it too!
+A couple weeks ago, I began a giveaway for a [cuticle pen](/blog/quick-spring-nail-art-giveaway/) (congrats again on winning, May!) and asked readers to tell me what looks they wanted to see in the future. I had a few people mention geometric and simple designs. I thought it would be a perfect time to try out a negative space modern look using nail tape, and give away a few rolls of it too!
 
 First, let’s tackle the nail art! I wanted something warm and summery, so I picked three complimentary shades of pink. I think they’re really great together!
 
@@ -89,15 +85,7 @@ Enjoy your negative space nail art, and have fun coming up with really cool desi
 
 ![Negative Space Nail Art Tutorial \*AND\* Nail Tape Giveaway!](./img-1636.jpg)
 
-Okay, now on to the giveaway!
-
-**THREE**
-
-readers will each win
-
-**ONE roll of nail art tape**
-
-, the color of their choosing (after you win I will give you the list of colors I have and let you pick! As you can see from above, there is a shimmering rainbow of choices!) This is a great giveaway to share with friends!
+Okay, now on to the giveaway! **THREE** readers will each win **ONE roll of nail art tape**, the color of their choosing (after you win I will give you the list of colors I have and let you pick! As you can see from above, there is a shimmering rainbow of choices!) This is a great giveaway to share with friends!
 
 Raffle is open to anyone 18 or older, in the US and Canada. Ends at 11:59 PM ET on May 31st! Please read terms and conditions. Good luck! And I hope you enjoyed this Negative Space Nail Art Tutorial + Giveaway!
 

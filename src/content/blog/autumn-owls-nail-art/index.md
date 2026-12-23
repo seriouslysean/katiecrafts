@@ -55,15 +55,7 @@ Before you close this page thinking these owls are going to take too much time/b
 
 - Dotting tool
 
-\*I don’t know
-
-[if you recall](/blog/fall-nail-art/)
-
-, but these all came in the same Klearcolor Nail Lacquer pack from
-
-[Amazon](http://amzn.to/1Vzywv8)
-
-!
+\*I don’t know [if you recall](/blog/fall-nail-art/), but these all came in the same Klearcolor Nail Lacquer pack from [Amazon](http://amzn.to/1Vzywv8)!
 
 ## Instructions:
 

@@ -79,18 +79,14 @@ Frosting:
 
 \*Regular limes will do in a pinch!
 
-**Instructions:\&#xA;**
+**Instructions:**
 -----------------------
 
 Cake:
 
 - Preheat oven to 350º, and line your cupcake tin with cupcake papers.
 
-* Sift flour, baking powder and salt (
-
-  _NOT_
-
-  the sugar!) into a bowl and set aside.
+* Sift flour, baking powder and salt (_NOT_ the sugar!) into a bowl and set aside.
 
 - In another large bowl, cream together sugar and butter with an electric mixer until light and fluffy.
 
@@ -98,29 +94,15 @@ Cake:
 
 - Add your flour mixture SLOWLY, alternating with milk (half a cup of flour, quarter cup of milk, etc.), beating well after each addition, until all is mixed smoothly. Fold in red and green sprinkles using a spoon.
 
-* Fill cupcake liners about 3/4 of the way each with batter
+* Fill cupcake liners about 3/4 of the way each with batter.
 
-  **.**
+- Bake for approx. 11-12 minutes, using a toothpick to check their consistency. Bake longer if they are still runny/until they _just_ begin to turn golden on top.
 
-- Bake for approx. 11-12 minutes, using a toothpick to check their consistency. Bake longer if they are still runny/until they
-
-  _just_
-
-  begin to turn golden on top.
-
-* Let cupcakes cool
-
-  **completely**
-
-  while you make the frosting! (If they aren’t cool, the frosting will melt everywhere!)
+* Let cupcakes cool **completely** while you make the frosting! (If they aren’t cool, the frosting will melt everywhere!)
 
 Frosting:
 
-- In large bowl, beat together butter and cream cheese with an electric mixer. Add vanilla, lime zest and lime juice. Mix. Beat in confectioner’s sugar
-
-  _one cup at a time_
-
-  until you reach the consistency you prefer. The thinner it is, the quicker it will melt. The thicker it is the more peaks it will have and the less likely it will be to melt- but also the sweeter it will be. It does mean more sugar, after all!
+- In large bowl, beat together butter and cream cheese with an electric mixer. Add vanilla, lime zest and lime juice. Mix. Beat in confectioner’s sugar _one cup at a time_ until you reach the consistency you prefer. The thinner it is, the quicker it will melt. The thicker it is the more peaks it will have and the less likely it will be to melt- but also the sweeter it will be. It does mean more sugar, after all!
 
 * When you’re satisfied with the frosting, you can add your dye. Add just a little at a time to make sure it’s the color you want it, stirring well each time!
 

@@ -27,23 +27,11 @@ tags:
     name: "recipe"
 ---
 
-I’ve made little
-
-[_coconut nest cupcakes_](/blog/easter-recipe-birds-nest-cupcakes/ "Easter Recipe: Bird’s Nest Cupcakes")
-
-for Easter before, as well as
-
-[_chocolate covered Peeps_](/blog/chocolate-covered-easter-peeps/ "Chocolate Covered Easter Peeps")
-
-, but this year I wanted to kind of combine the two! I found a super easy recipe for no-bake chocolate Chex Mix Popped nests on Betty Crocker and I knew I had to give it a try.
+I’ve made little [_coconut nest cupcakes_](/blog/easter-recipe-birds-nest-cupcakes/ "Easter Recipe: Bird’s Nest Cupcakes") for Easter before, as well as [_chocolate covered Peeps_](/blog/chocolate-covered-easter-peeps/ "Chocolate Covered Easter Peeps"), but this year I wanted to kind of combine the two! I found a super easy recipe for no-bake chocolate Chex Mix Popped nests on Betty Crocker and I knew I had to give it a try.
 
 The best part of this recipe is that it can be made in advance. I made them yesterday and as long as they stay in the fridge, they’ll be just perfect on Easter Sunday. The one I photographed wasn’t the best looking of the bunch by far, but I didn’t want to disturb any of the ones I’d actually be serving on Sunday. They are chocolate, after all, and melt when you touch them! They were kind of messy to make, but that makes them fun- and a good treat for kids to help make, too! Plus, they are DELICIOUS!
 
-Here is the
-
-[_original recipe from Betty Crocker,_](http://www.bettycrocker.com/recipes/no-bake-chocolate-chex-mix-popped-nests/132a1476-d25f-4c67-a96e-efb1f67e68a3 "No-Bake Chocolate Chex Mix Popped Nests on Betty Crocker")
-
-but I slightly changed the ingredient portions and way I made them, so I’ve included my own ingredients/instructions below. Enjoy!
+Here is the [_original recipe from Betty Crocker,_](http://www.bettycrocker.com/recipes/no-bake-chocolate-chex-mix-popped-nests/132a1476-d25f-4c67-a96e-efb1f67e68a3 "No-Bake Chocolate Chex Mix Popped Nests on Betty Crocker") but I slightly changed the ingredient portions and way I made them, so I’ve included my own ingredients/instructions below. Enjoy!
 
 _Prep: 20 minutes; Set: 1 hour; Serves: 15_
 

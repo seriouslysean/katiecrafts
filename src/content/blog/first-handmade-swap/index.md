@@ -37,11 +37,7 @@ Here are the rules I came up with so far, but since it’s the first handmade sw
 
 - If you yourself don’t have a crafty bone in your body but you still want to participate, you totally can! Just include in your package a small handmade product you purchased as your “something handmade.” Be sure it’s something handmade though- no big brand products that are obviously commercially manufactured!
 
-- Each little package should contain at
-
-  **least**
-
-  the following (+ any additional goodies you so choose to include!):
+- Each little package should contain at **least** the following (+ any additional goodies you so choose to include!):
 
   1. Something related to the theme.
 
@@ -51,20 +47,8 @@ Here are the rules I came up with so far, but since it’s the first handmade sw
 
 As long as the above three things are in each package and you agree to the possibility of paying international shipping fees, you are good to sign up!
 
-The theme of the very first handmade swap is
+The theme of the very first handmade swap is **Spring**! Find or make something with a flower on it, a cute little bird or butterfly, or something that makes you think of Spring!
 
-**Spring**
-
-! Find or make something with a flower on it, a cute little bird or butterfly, or something that makes you think of Spring!
-
-Please click the button below by next
-
-**Thursday, April 17th**
-
-to sign up for this swap! After you receive my email with your swap buddy, you’ll have until
-
-**Thursday, May 1st**
-
-to make up and ship your package! If all goes well, I’ll try to do these little swaps more! I’ll also be doing a post about the package I made and the one I received on my blog as a follow up. If you’d like me to include photos of yours too, please snap a few and send them my way! I’d love to show them off!
+Please click the button below by next **Thursday, April 17th** to sign up for this swap! After you receive my email with your swap buddy, you’ll have until **Thursday, May 1st** to make up and ship your package! If all goes well, I’ll try to do these little swaps more! I’ll also be doing a post about the package I made and the one I received on my blog as a follow up. If you’d like me to include photos of yours too, please snap a few and send them my way! I’d love to show them off!
 
 Don’t forget to share this idea with your friends- the more the merrier! Hope to hear from you, loverlies!

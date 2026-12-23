@@ -21,19 +21,7 @@ tags:
     name: "thanksgiving"
 ---
 
-Thanksgiving is just a week away! I’ve given you a few great ideas for themed nail art (did you like the
-
-**[leaves](/blog/fall-nail-art/)**
-
-or the
-
-**[owls](/blog/autumn-owls-nail-art/)**
-
-better?) and I’ve handed you a pretty great
-
-**[Thanksgiving shopping list](/blog/my-etsy-picks-thanksgiving-faves/)**
-
-, too! Since Turkey Day is just one week away, I figured I’d share my Fashion Inspiration for the holiday as well.
+Thanksgiving is just a week away! I’ve given you a few great ideas for themed nail art (did you like the **[leaves](/blog/fall-nail-art/)** or the **[owls](/blog/autumn-owls-nail-art/)** better?) and I’ve handed you a pretty great **[Thanksgiving shopping list](/blog/my-etsy-picks-thanksgiving-faves/)**, too! Since Turkey Day is just one week away, I figured I’d share my Fashion Inspiration for the holiday as well.
 
 The boots are ones I bought for myself for my birthday last week, so I can attest to their total comfort! Now I just need to buy everything else on this list and my outfit will be complete! 😉 Shop all of these looks below and have a Happy Thanksgiving!
 

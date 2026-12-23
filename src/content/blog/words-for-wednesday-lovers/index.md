@@ -23,30 +23,10 @@ tags:
     name: "words for wednesday"
 ---
 
-I’ve been binge watching
+I’ve been binge watching **30 Rock** on Netflix (…again) and have been giggling at all Liz Lemon’s ridiculous sayings. That’s why I decided to make today’s Words For Wednesday a quote from the show!
 
-**30 Rock**
+> “_Lovers_. Oh… that word bums me out.
+>
+> Unless it’s between the words _meat_ and _pizza_.” \~Liz Lemon
 
-on Netflix (…again) and have been giggling at all Liz Lemon’s ridiculous sayings. That’s why I decided to make today’s Words For Wednesday a quote from the show!
-
-> “
->
-> _Lovers_
->
->. Oh… that word bums me out.
->
-> Unless it’s between the words
->
-> _meat_
->
-> and
->
-> _pizza_
->
->.” \~Liz Lemon
-
-Sometimes, you just need a silly quote in your life, right? If you’re a
-
-**30 Rock**
-
-lover too, leave your favorite quote from the show below! Happy Wednesday. 🙂
+Sometimes, you just need a silly quote in your life, right? If you’re a **30 Rock** lover too, leave your favorite quote from the show below! Happy Wednesday. 🙂

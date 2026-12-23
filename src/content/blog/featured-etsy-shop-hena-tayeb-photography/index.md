@@ -29,11 +29,7 @@ tags:
     name: "photography"
 ---
 
-Our featured Etsy artist today is Hena from
-
-[**Hena Tayeb Photography**](https://www.etsy.com/shop/HenaTayebPhotography "Hena Tayeb Photography on Etsy")
-
-! It’s also our first shop post that features fine art photography, so I’m really excited to share it! Hena’s architectural and travel photographs are breathtaking, so enjoy this post, Hena’s work, and the generous coupon she has ready for you readers!
+Our featured Etsy artist today is Hena from [**Hena Tayeb Photography**](https://www.etsy.com/shop/HenaTayebPhotography "Hena Tayeb Photography on Etsy")! It’s also our first shop post that features fine art photography, so I’m really excited to share it! Hena’s architectural and travel photographs are breathtaking, so enjoy this post, Hena’s work, and the generous coupon she has ready for you readers!
 
 ## Tell us a little about yourself…
 
@@ -69,26 +65,12 @@ _Be patient, success doesn’t come over night. Take great photographs. Social M
 
 Want to learn more about Hena? Check out all her social media links below!
 
-Etsy:
+Etsy: [www.etsy.com/shop/HenaTayebPhotography](https://www.etsy.com/shop/HenaTayebPhotography "Hena Tayeb Photography on Etsy")\
+**Website:** [www.henatayebphotography.com](http://www.henatayebphotography.com)\
+**Blog:** [www.henatayeb.blogspot.com](http://www.henatayeb.blogspot.com)\
+**Facebook:** [www.facebook.com/henatayebphotography](http://www.facebook.com/henatayebphotography)\
+**Twitter:** [www.twitter.com/henatayeb](http://www.twitter.com/henatayeb)
 
-[www.etsy.com/shop/HenaTayebPhotography](https://www.etsy.com/shop/HenaTayebPhotography "Hena Tayeb Photography on Etsy")\
-**Website:**[www.henatayebphotography.com](http://www.henatayebphotography.com)\
-**Blog:**[www.henatayeb.blogspot.com](http://www.henatayeb.blogspot.com)\
-**Facebook:**[www.facebook.com/henatayebphotography](http://www.facebook.com/henatayebphotography)\
-**Twitter:**[www.twitter.com/henatayeb](http://www.twitter.com/henatayeb)
-
-Hena is providing Katie Crafts readers a generous exclusive coupon for
-
-**FREE shipping**
-
-in her
-
-[Etsy shop](https://www.etsy.com/shop/HenaTayebPhotography "Hena Tayeb Photography on Etsy")
-
-! Use code
-
-**KCfreeship**
-
-at check out!
+Hena is providing Katie Crafts readers a generous exclusive coupon for **FREE shipping** in her [Etsy shop](https://www.etsy.com/shop/HenaTayebPhotography "Hena Tayeb Photography on Etsy")! Use code **KCfreeship** at check out!
 
 [![Featured Etsy Shop: Hena Tayeb Photography](./il-570xn-427947563-sgh8.jpg)](https://www.etsy.com/listing/95026136/photograph-colorful-summer-carnival?ref=shop_home_active_17)

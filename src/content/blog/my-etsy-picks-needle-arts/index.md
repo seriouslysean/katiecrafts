@@ -32,11 +32,7 @@ tags:
 
 I heart needle art! Whether it’s crochet or knit, cross stitch or embroidery, I love it. Especially lately! Something about the end of summer/beginning of fall puts me in a super crochet-y mood. I guess it’s when I usually start making everyone’s Christmas presents, scarves, etc. I wish I knew how to do all the needle arts, but alas- I cannot! So I must look elsewhere for inspiration. Off to Etsy for the perfect gift guide!
 
-These shops all have beautiful handmade needlework’d projects or patterns for you to create your own! Be sure to check them each out and give this
-
-[_treasury a heart right here_](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNjcwMzU4Mg/i-heart-needle-art "I Heart Needle Art treasury on Etsy")
-
-! See something in the above photo that you NEED? Find the shop below!
+These shops all have beautiful handmade needlework’d projects or patterns for you to create your own! Be sure to check them each out and give this [_treasury a heart right here_](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNjcwMzU4Mg/i-heart-needle-art "I Heart Needle Art treasury on Etsy")! See something in the above photo that you NEED? Find the shop below!
 
 1. [Acts of Craftiness](https://www.etsy.com/listing/92001229/tetris-heart-i-love-you-cross-stitch?ref=tre-2726703582-1 "Acts of Craftiness on Etsy")
 2. [Kerri Ambrosino](https://www.etsy.com/listing/157432014/kerri-ambrosino-art-needlepoint-mexican?ref=tre-2726703582-2 "Kerri Ambrosino on Etsy")

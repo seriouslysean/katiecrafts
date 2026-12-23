@@ -39,11 +39,7 @@ tags:
     name: "valentine's day"
 ---
 
-Happy Tuesday, readers! Today we will continue the Valentine’s theme with a fabulous tutorial by Lia from
-
-**[Me and Mama Creations](https://www.etsy.com/shop/MeandMamaCreations)**
-
-! She made this super adorable Valentine’s Day rosette ring and was gracious enough to share her craft with us. After you learn how to make this ring, you can grab a coupon to her Etsy shop!
+Happy Tuesday, readers! Today we will continue the Valentine’s theme with a fabulous tutorial by Lia from **[Me and Mama Creations](https://www.etsy.com/shop/MeandMamaCreations)**! She made this super adorable Valentine’s Day rosette ring and was gracious enough to share her craft with us. After you learn how to make this ring, you can grab a coupon to her Etsy shop!
 
 ![Valentine's Day Rosette Ring Tutorial by Me and Mama Creations](./centerpiece4.jpg)
 
@@ -133,6 +129,4 @@ Enjoy Valentine’s Day and have an absolutely fabulous Valentine’s night out!
 
 ![Valentine's Day Rosette Ring Tutorial by Me and Mama Creations](./finalring.jpg)
 
-> _\*\*You can find more Valentine’s Day gift ideas from_
->
-> _**[Me and Mama Creations right here](https://www.etsy.com/shop/MeandMamaCreations?section_id=16542653\&ref=shopsection_leftnav_6)!**&#x46;or a limited time, ANY order from her shop gets a 10% discount using the coupon code**DISC10**. Offer expires at the end of January, so hurry! And don’t forget to check ou&#x74;**[Lia’s Facebook page](https://www.facebook.com/meandmamacreations/)**&#x61;nd give her a like!_
+> _\*\*You can find more Valentine’s Day gift ideas from **[Me and Mama Creations right here](https://www.etsy.com/shop/MeandMamaCreations?section_id=16542653\&ref=shopsection_leftnav_6)!** For a limited time, ANY order from her shop gets a 10% discount using the coupon code **DISC10**. Offer expires at the end of January, so hurry! And don’t forget to check out **[Lia’s Facebook page](https://www.facebook.com/meandmamacreations/)** and give her a like!_

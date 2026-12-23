@@ -33,21 +33,7 @@ tags:
     name: "raffle"
 ---
 
-**\&#xA;**
-
-We’re halfway through week two of National Crochet Month! Today’s Featured Etsy shop is
-
-[**Hatt Street**](https://www.etsy.com/shop/hattstreet "Hatt Street on Etsy")
-
-! The owner, Kendra, makes adorable baby hats, props, sandals and more (and her oh-so-cute son models them!) In addition to learning more about this awesome featured shop, Kendra is doing a
-
-**GIVEAWAY****right here**
-
-for a
-
-**CUSTOM**
-
-hat!
+We’re halfway through week two of National Crochet Month! Today’s Featured Etsy shop is [**Hatt Street**](https://www.etsy.com/shop/hattstreet "Hatt Street on Etsy")! The owner, Kendra, makes adorable baby hats, props, sandals and more (and her oh-so-cute son models them!) In addition to learning more about this awesome featured shop, Kendra is doing a **GIVEAWAY** **right here** for a **CUSTOM** hat!
 
 ## Tell us a little about yourself…
 
@@ -87,19 +73,7 @@ Kendra is celebrating National Crochet Month with us by offering Katie Crafts re
 
 ![Infant Minion Hat by Hatt Street on Katie Crafts](./il-570xn-564005551-hxz5.jpg)
 
-\*Note: You can enter to win until
-
-**Monday, March 17th at 11:59PM EST**
-
-. Winner will be announced on Katie Crafts blog (as well as emailed) on Tuesday, March 18th. Winners have 48 hours to contact me so we can get you the prize! If no winner comes forward, I’ll select another. Make sure you
-
-**LIKE**
-
-both
-
-[Katie Crafts](https://www.facebook.com/imkatiecrafts "Katie Crafts on Facebook")**AND**[Hatt Street](https://www.facebook.com/Hatt.Street "Hatt Street on Facebook")
-
-on Facebook before you enter! Click the ‘check mark’ after you’ve completed each entry, or it won’t be counted!
+\*Note: You can enter to win until **Monday, March 17th at 11:59PM EST**. Winner will be announced on Katie Crafts blog (as well as emailed) on Tuesday, March 18th. Winners have 48 hours to contact me so we can get you the prize! If no winner comes forward, I’ll select another. Make sure you **LIKE** both [Katie Crafts](https://www.facebook.com/imkatiecrafts "Katie Crafts on Facebook") **AND** [Hatt Street](https://www.facebook.com/Hatt.Street "Hatt Street on Facebook") on Facebook before you enter! Click the ‘check mark’ after you’ve completed each entry, or it won’t be counted!
 
 Please read Terms & Conditions for more details!
 
@@ -107,16 +81,4 @@ Please read Terms & Conditions for more details!
 
 
 
-If you’d like to buy one of Hatt Street’s wonderful crocheted items, they are offering
-
-**FREE SHIPPING**
-
-during the month of March! Use code
-
-**FREEship**
-
-at checkout! And don’t forget to like
-
-[**Hatt Street on Facebook**](https://www.facebook.com/Hatt.Street "Hatt Street on Facebook")
-
-for more updates from one of the cutest shops around!
+If you’d like to buy one of Hatt Street’s wonderful crocheted items, they are offering **FREE SHIPPING** during the month of March! Use code **FREEship** at checkout! And don’t forget to like [**Hatt Street on Facebook**](https://www.facebook.com/Hatt.Street "Hatt Street on Facebook") for more updates from one of the cutest shops around!

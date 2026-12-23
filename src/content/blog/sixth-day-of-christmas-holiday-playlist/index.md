@@ -27,8 +27,6 @@ tags:
     name: "spotify"
 ---
 
-**\&#xA;**
-
 _♫ On the sixth day of Christmas, Katie Crafts gave to me- some indie Christmas songs to si-ing! ♫_
 
 Ah, Christmas music. On the drive home from Thanksgiving every year, we turn our car radio to the 24 hour Christmas music station. I love all the classics and sing along with all of them, but a few that I love I don’t get to hear on the radio- the punk and indie band ones! Most are covers, some aren’t, but all are great. I put together a little playlist of a few of my favorites so you can have fun too.

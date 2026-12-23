@@ -38,23 +38,9 @@ tags:
 
 Project: Yo-Yo Flowers
 
-Today’s project is a very versatile one! You can make yo-yo flowers out of
+Today’s project is a very versatile one! You can make yo-yo flowers out of **any** type of fabric, in **any** size, and use them for **any** project you can dream up! They are the perfect embellishment and a really great beginner project for a new crafter.
 
-**any**
-
-type of fabric, in
-
-**any**
-
-size, and use them for
-
-**any**
-
-project you can dream up! They are the perfect embellishment and a really great beginner project for a new crafter.
-
-‘Yo-yo flower’
-
-is a funny name, but it makes total sense. After you hand-stitch around the entire circle of fabric, you pull the thread (just as you’d pull a yo-yo’s string) to gather it together into a little round flower (resembling a toy yo-yo.) Easy and cute.
+‘Yo-yo flower’ is a funny name, but it makes total sense. After you hand-stitch around the entire circle of fabric, you pull the thread (just as you’d pull a yo-yo’s string) to gather it together into a little round flower (resembling a toy yo-yo.) Easy and cute.
 
 ## Materials (For One Flower):
 
@@ -122,11 +108,7 @@ is a funny name, but it makes total sense. After you hand-stitch around the enti
 
 - Flatten out and place the smaller yo-yo on top of the larger one, gathered donut-hole sides facing up.
 
-- Find a button that you love that covers the hole and stitch it securely on, through
-
-  **ALL**
-
-  layers of fabric.
+- Find a button that you love that covers the hole and stitch it securely on, through **ALL** layers of fabric.
 
 - Voilà! You’ve made a simple and adorable fabric yo-yo! Now you can use these little yo-yo flowers in tons of projects! I’ve used them for a decoration on baby headbands for my niece!
 
@@ -150,11 +132,7 @@ is a funny name, but it makes total sense. After you hand-stitch around the enti
 
 * Besides flowers for a headband, you can use these yo-yo flowers for many projects! Some examples include: scrapbooking embellishments, brooches/pins/jewelry, decoration for clothing, wedding project enhancements, or stitch them together to make a banner or even a belt!
 
-- These flowers are wonderful for new crafters as well as children! There are
-
-  [plastic needles](http://amzn.to/1htMIY8 "Plastic Needles on Amazon")
-
-  you can buy kids if you are worried about sharp metal needles, but they don’t move easily through all fabrics. Be sure to check that before purchasing!
+- These flowers are wonderful for new crafters as well as children! There are [plastic needles](http://amzn.to/1htMIY8 "Plastic Needles on Amazon") you can buy kids if you are worried about sharp metal needles, but they don’t move easily through all fabrics. Be sure to check that before purchasing!
 
 ![Yo-Yo Flowers by](./img-1098.jpg)
 

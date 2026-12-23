@@ -30,29 +30,11 @@ tags:
 
 Project: Valentine’s Cards
 
-**\&#xA;**
-
-I received some fun
-
-[doily border punches](http://amzn.to/1dtwHsS "Doily Border Punches")
-
-from my mother-in-law this past Christmas to add to my always growing scrapbooking collection. I’ve been excited to use them and figured some DIY Valentine’s cards would be the perfect way to break them in!
+I received some fun [doily border punches](http://amzn.to/1dtwHsS "Doily Border Punches") from my mother-in-law this past Christmas to add to my always growing scrapbooking collection. I’ve been excited to use them and figured some DIY Valentine’s cards would be the perfect way to break them in!
 
 It’s pretty easy to pull together the supplies needed to make these cards. If you don’t have fancy hole punches, you can just use scissors and pretty paper to make yours. It’s all about creativity, so use your imagination!
 
-It’s also the
-
-**PERFECT**
-
-time to dig through your
-
-**scrap basket!**
-
-What’s a scrap basket you ask? Well, I’ll tell you. At the end of each project, I end up with a
-
-**LOT**
-
-of stray pieces of fabric. I dare not throw them away- not when I can store them all in my scrap basket for a rainy day. Cutting out little hearts and such for card embellishments is just what these scraps are meant for!
+It’s also the **PERFECT** time to dig through your **scrap basket!** What’s a scrap basket you ask? Well, I’ll tell you. At the end of each project, I end up with a **LOT** of stray pieces of fabric. I dare not throw them away- not when I can store them all in my scrap basket for a rainy day. Cutting out little hearts and such for card embellishments is just what these scraps are meant for!
 
 Materials:
 
@@ -76,11 +58,7 @@ Instructions:
 
 ![papers and scraps](./screen-shot-2014-02-05-at-9-31-30-pm.png "DIY Valentine's Cards by Katie Crafts; ")
 
-Pick out some pretty patterned paper and whatever fabric scraps you think you’ll want to use for this project. You can always go digging again later if you are inspired and want to add more! I really love to buy booklets of various patterned papers for my scrapbooking kits, like the
-
-[**Indie Bloom**](http://amzn.to/1ixGJ0W "Indie Bloom Paper")
-
-one above. Lots of options and all are pretty!
+Pick out some pretty patterned paper and whatever fabric scraps you think you’ll want to use for this project. You can always go digging again later if you are inspired and want to add more! I really love to buy booklets of various patterned papers for my scrapbooking kits, like the [**Indie Bloom**](http://amzn.to/1ixGJ0W "Indie Bloom Paper") one above. Lots of options and all are pretty!
 
 ![cardstock](./screen-shot-2014-02-05-at-8-20-25-pm.png "DIY Valentine's Cards by Katie Crafts; ")
 
@@ -108,15 +86,7 @@ Pick out whichever paper you like as your accent for under the doily cut out, an
 
 Front side/Back side
 
-Using a bit of glue (not too much or it will make the paper soggy!), glue the
-
-**inside top**
-
-of the card to the
-
-**pretty side**
-
-of the paper. Let your first card dry while you make a second! When everything is dry, glue your fabric embellishments to the cards for decoration.
+Using a bit of glue (not too much or it will make the paper soggy!), glue the **inside top** of the card to the **pretty side** of the paper. Let your first card dry while you make a second! When everything is dry, glue your fabric embellishments to the cards for decoration.
 
 ![glue](./screen-shot-2014-02-05-at-8-24-57-pm1.png "DIY Valentine's Cards by Katie Crafts; ")
 

@@ -38,17 +38,11 @@ tags:
     name: "soup"
 ---
 
-Recipe:
+Recipe: **Slow-Cooker Beer and Cheese Chowder (with Potatoes and Ham)**
 
-**Slow-Cooker Beer and Cheese Chowder (with Potatoes and Ham)**
+Prep Time: 1 hour
 
-Prep Time:
-
-1 hour
-
-Cooking Time:
-
-6-8 hours (on low)
+Cooking Time: 6-8 hours (on low)
 
 The Husband and I are big soup/stew/chowder lovers. If we could eat soup (with some really good crusty bread) for every meal we absolutely would- especially when it’s this cold outside. Besides, who doesn’t love an easy ‘set it and forget it’ crock pot meal? That being said, I have dozens of recipes bookmarked for later use when we’re ready to try a new soup out.
 
@@ -108,15 +102,7 @@ Ooooh, the glaaaaze!
 
 ![pot 2](./img-0451.jpg "Slow-Cooker Beer and Cheese Chowder by Katie Crafts; ")
 
-- Set your slow-cooker to
-
-  **LOW**
-
-  and put it on for
-
-  **6-8 hours.**
-
-  I found 6 hours to be plenty of time for the potatoes to soften up. Go about your daily business!
+- Set your slow-cooker to **LOW** and put it on for **6-8 hours.** I found 6 hours to be plenty of time for the potatoes to soften up. Go about your daily business!
 
 - When it’s done, use a potato masher or the like to mash up the veggies, making it thicker.
 
@@ -132,10 +118,4 @@ Tips:
 
 Rating:
 
-3.5
-
-out of
-
-**5**
-
-stars! I initially used too much broth making it thinner than I would have liked (hence the suggestion to halve the amount of broth up in the ingredients section). The flavor was very good, but missing something. I think next time I’ll add butter to the crock pot as well. If you make this recipe and figure out what it’s lacking, please share! I’d love to give it another go!
+3.5 out of **5** stars! I initially used too much broth making it thinner than I would have liked (hence the suggestion to halve the amount of broth up in the ingredients section). The flavor was very good, but missing something. I think next time I’ll add butter to the crock pot as well. If you make this recipe and figure out what it’s lacking, please share! I’d love to give it another go!

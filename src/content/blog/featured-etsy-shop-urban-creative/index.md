@@ -29,19 +29,7 @@ tags:
     name: "urban creative"
 ---
 
-Today’s featured Etsy shop is one I found when I did my
-
-[_Etsy Picks: Back To School Guide post_](/blog/my-etsy-picks-back-school-guide/ "My Etsy Picks: Back to School Guide")
-
-!
-
-[**Kendra of Urban Creative**](https://www.etsy.com/shop/UrbanCreative "Urban Creative on Etsy")
-
-makes awesome laundry bags, but also amazing Christmas stockings, wine totes, art and more! Learn more about her below and find out how you can enter to
-
-_win 3 Extra Large Jumbo Stockings_
-
-, personalized just for you!
+Today’s featured Etsy shop is one I found when I did my [_Etsy Picks: Back To School Guide post_](/blog/my-etsy-picks-back-school-guide/ "My Etsy Picks: Back to School Guide")! [**Kendra of Urban Creative**](https://www.etsy.com/shop/UrbanCreative "Urban Creative on Etsy") makes awesome laundry bags, but also amazing Christmas stockings, wine totes, art and more! Learn more about her below and find out how you can enter to _win 3 Extra Large Jumbo Stockings_, personalized just for you!
 
 ## What do you love about your craft?
 
@@ -73,30 +61,14 @@ _The main point that I can extend to others thinking about delving in a creative
 
 You can catch Kendra on these different sites!
 
-[Etsy](https://www.etsy.com/shop/UrbanCreative "Urban Creative on Etsy")
+[Etsy](https://www.etsy.com/shop/UrbanCreative "Urban Creative on Etsy") ♥︎ **[Pinterest](http://www.pinterest.com/urbancolor/ "Urban Color on Pinterest")**♥︎**[Facebook](https://www.facebook.com/urbancolor "Urban Color on Facebook")**
 
-♥︎
-
-**[Pinterest](http://www.pinterest.com/urbancolor/ "Urban Color on Pinterest")**♥︎**[Facebook](https://www.facebook.com/urbancolor "Urban Color on Facebook")**
-
-Now for info on the giveaway! One lucky winner will get
-
-_3 Extra Large Jumbo Stockings_
-
-, customized and personalized by winner. Each stocking is about 10 inches across and about 24 inches long – very roomy for lots of goodies from Santa. Winner can pick from 48 different fabric patterns and add a cute feather boa topper or fabric cuff. Personalized with names.
+Now for info on the giveaway! One lucky winner will get _3 Extra Large Jumbo Stockings_, customized and personalized by winner. Each stocking is about 10 inches across and about 24 inches long – very roomy for lots of goodies from Santa. Winner can pick from 48 different fabric patterns and add a cute feather boa topper or fabric cuff. Personalized with names.
 
 Raffle is open to anyone 18 or older, worldwide! Ends 11:59PM ET on 8/20/14. Please be a real human being with a real social media account, and not a bot set up for only entering giveaways! I will sadly need to disqualify you if that is the case! Be sure to read other terms and conditions, too. Good luck!
 
 [a Rafflecopter giveaway](http://www.rafflecopter.com/rafl/display/64ecfabc21/)
 
-Need a stocking now? Everyone can take advantage of the
-
-**KatiesCraft**
-
-coupon code and receive
-
-**30% off**
-
-of any item in Urban Creative’s shop! This coupon code is good for one month only and good for one purchase per customer.
+Need a stocking now? Everyone can take advantage of the **KatiesCraft** coupon code and receive **30% off** of any item in Urban Creative’s shop! This coupon code is good for one month only and good for one purchase per customer.
 
 I can’t wait to receive my giant Christmas stocking for my front door from Urban Creative- I know it’s going to look great during the holidays! I will be sure to post a pic once I get it, too!

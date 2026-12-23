@@ -25,17 +25,9 @@ tags:
 
 It’s that time of year again! That time when you’re supposed to smother your significant other with all kinds of love an affection! Just don’t tell Katie, she’s liable to scream and run away from me because I’m so hideous. 😉
 
-Since she took care of the
+Since she took care of the [Valentine’s Day gift ideas for her](/blog/my-etsy-picks-valentines-day-gifts-for-her/ "My Etsy Picks: Valentine’s Day Gifts For Her"), I figured I’d put together a treasury of items that I (or other men like me) would love to get on Valentine’s day. Based on the items I’ve picked, it’s highly possible that I’m lumberjack in disguise. Hopefully the man in your life has a beard and likes things made of wood and leather, too.
 
-[Valentine’s Day gift ideas for her](/blog/my-etsy-picks-valentines-day-gifts-for-her/ "My Etsy Picks: Valentine’s Day Gifts For Her")
-
-, I figured I’d put together a treasury of items that I (or other men like me) would love to get on Valentine’s day. Based on the items I’ve picked, it’s highly possible that I’m lumberjack in disguise. Hopefully the man in your life has a beard and likes things made of wood and leather, too.
-
-To check out all the super cool gifts I added,
-
-_[**why not check my treasury out right on Etsy**](https://www.etsy.com/treasury/MTkxNTU5NTB8MjcyNDYzMDM3Nw/valentines-day-gifts-for-him "Valentine's Day Gifts For Her Treasury on Etsy")_
-
-?! Please make sure to comment and favorite it, too!
+To check out all the super cool gifts I added, _[**why not check my treasury out right on Etsy**](https://www.etsy.com/treasury/MTkxNTU5NTB8MjcyNDYzMDM3Nw/valentines-day-gifts-for-him "Valentine's Day Gifts For Her Treasury on Etsy")_?! Please make sure to comment and favorite it, too!
 
 1. [HammerOnSteel](https://www.etsy.com/listing/199110120/keychain-beer-bottle-openers-hand-forged?ref=tre-2724630377-1 "HammerOnSteel on Etsy")
 2. [BeardOil](https://www.etsy.com/listing/130444585/sandalwood-simply-great-beard-oil?ref=tre-2724630377-2 "BeardOil on Etsy")
@@ -54,10 +46,6 @@ _[**why not check my treasury out right on Etsy**](https://www.etsy.com/treasury
 15. [EchoHillForge](https://www.etsy.com/listing/160395664/railroad-spike-knife-30-30?ref=tre-2724630377-15 "EchoHillForge on Etsy")
 16. [BiteOfHeaven](https://www.etsy.com/listing/160618697/delicious-big-homemade-chocolate-chip?ref=tre-2724630377-16 "BiteOfHeaven on Etsy")
 
-ALSO! Don’t forget to get your orders in before it’s too late! Katie has some really awesome
-
-[**Valentine’s Day Etsy items**](/blog/katie-crafts-valentines-picks/ "Katie Crafts Valentine’s Picks")
-
-for sale!
+ALSO! Don’t forget to get your orders in before it’s too late! Katie has some really awesome [**Valentine’s Day Etsy items**](/blog/katie-crafts-valentines-picks/ "Katie Crafts Valentine’s Picks") for sale!
 
 Now that you checked everything out, what do you think the guy in your life will like best? Let Katie and I know in the comments!

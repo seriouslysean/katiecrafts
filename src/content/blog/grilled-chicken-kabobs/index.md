@@ -53,19 +53,13 @@ Cook Time: 15-20 minutes
 
 - 10-12 skewers
 
-\*You’ll need at
-
-_minimum_
-
-1/3 cup of each (less honey if you don’t like it sweet). I doubled this to have extra to brush on during grilling.
+\*You’ll need at _minimum_ 1/3 cup of each (less honey if you don’t like it sweet). I doubled this to have extra to brush on during grilling.
 
 ## Instructions:
 
 Because these skewers were a last minute meal, I did not have time to marinate the chicken. If you are planning ahead, you absolutely should marinate it! Even if it’s only for a few hours in the fridge before you cook, it will make a difference!
 
-- _To make the marinade:_
-
-  In a small bowl, combine honey, soy sauce and olive oil. Whisk together until smooth. Add some freshly ground black pepper to taste and stir in. Set aside.
+- _To make the marinade:_ In a small bowl, combine honey, soy sauce and olive oil. Whisk together until smooth. Add some freshly ground black pepper to taste and stir in. Set aside.
 
 - In a large bowl, add cubed chicken, salt and pepper to taste, and Montreal Chicken Seasoning. Mix until chicken is seasoned. Add HALF the bowl of marinade and stir to coat. Keep both the chicken and reserved marinade bowls covered in the refrigerator until ready to use.
 
@@ -79,11 +73,7 @@ Because these skewers were a last minute meal, I did not have time to marinate t
 
 - Place skewers on grill and brush some of the reserved marinade on. Cook about 15-20 minutes or until chicken is done, turning with tongs a few times. Brush on reserved marinade often.
 
-- Let cool for a few minutes and enjoy your kabobs right off the skewer! Pair with some
-
-  **[Mexican-style grilled corn on the cob](/blog/mexican-style-corn-on-the-cob/)**
-
-  !
+- Let cool for a few minutes and enjoy your kabobs right off the skewer! Pair with some **[Mexican-style grilled corn on the cob](/blog/mexican-style-corn-on-the-cob/)**!
 
 ## Tips:
 

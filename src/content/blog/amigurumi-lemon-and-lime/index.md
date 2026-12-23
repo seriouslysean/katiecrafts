@@ -25,21 +25,9 @@ tags:
     name: "lime"
 ---
 
-My crocheted fruit filled bowl is getting crowded slowly but surely! The bowl is now brimming with
+My crocheted fruit filled bowl is getting crowded slowly but surely! The bowl is now brimming with **[cherries](/blog/amigurumi-cherries-pattern/)**, a pear, an orange, a lemon and a lime! (Next up: a plum and a banana!) Learn how to make the happy little lemon and lime right here!
 
-**[cherries](/blog/amigurumi-cherries-pattern/)**
-
-, a pear, an orange, a lemon and a lime! (Next up: a plum and a banana!) Learn how to make the happy little lemon and lime right here!
-
-Crafter June Gilbank has a wonderful blog called
-
-[Planet June](http://www.planetjune.com/blog/)
-
-where she offers some free crochet patterns, including several amigurumi citrus patterns! I used June’s lemon and lime patterns as the basis for my cute little smiling citrus, with a few tweaks. Please make sure you
-
-[head over to her site to her original patterns](http://www.planetjune.com/blog/free-crochet-patterns/amigurumi-citrus-collection/)
-
-, because they are just wonderful! As I was using a different yarn and hook and wanted the lemon a little larger, I had to make a couple changes to mine, which are listed below.
+Crafter June Gilbank has a wonderful blog called [Planet June](http://www.planetjune.com/blog/) where she offers some free crochet patterns, including several amigurumi citrus patterns! I used June’s lemon and lime patterns as the basis for my cute little smiling citrus, with a few tweaks. Please make sure you [head over to her site to her original patterns](http://www.planetjune.com/blog/free-crochet-patterns/amigurumi-citrus-collection/), because they are just wonderful! As I was using a different yarn and hook and wanted the lemon a little larger, I had to make a couple changes to mine, which are listed below.
 
 ## Lemon
 

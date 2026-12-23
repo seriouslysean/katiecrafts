@@ -33,15 +33,7 @@ tags:
     name: "whole30"
 ---
 
-One of the rules of
-
-[Whole30](/blog/whole-30-approved-egg-muffins/)
-
-is
-
-_no dairy_
-
-. That means I can’t use butter in cooking or to flavor any of my meals- unless I clarify it! You can find clarified butter, also known as ghee, in a few shopping markets, but I prefer to make it myself. It’s very easy and in my personal experience, it comes out better than the store bought kind. With just one ingredient and 10 minutes of your time, you can learn how to make your own ghee too!
+One of the rules of [Whole30](/blog/whole-30-approved-egg-muffins/) is _no dairy_. That means I can’t use butter in cooking or to flavor any of my meals- unless I clarify it! You can find clarified butter, also known as ghee, in a few shopping markets, but I prefer to make it myself. It’s very easy and in my personal experience, it comes out better than the store bought kind. With just one ingredient and 10 minutes of your time, you can learn how to make your own ghee too!
 
 Regular butter has a very low smoke point, so it begins to burn in your pan quite quickly. The part that is actually burning is the milk solids in the butter. If you remove the milk solids, you are left with clarified butter which has a much higher smoke point. It also makes it close to dairy free, for those who are lactose intolerant or can’t eat dairy. It’s commonly used in restaurants for seafood (now you know why your melted butter bowl with your lobster looks a little different!) and in many cuisines. It’s also one of the main ingredients in bulletproof coffee!
 

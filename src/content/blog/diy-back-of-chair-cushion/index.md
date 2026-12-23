@@ -65,11 +65,7 @@ Your materials will of course vary depending on how large of a cushion you are m
 
 - Make sure your elastic is a bit smaller than the length of your fabric. This is to ensure it’s actually pulling the cushion taut on your chair. Too much elastic and the pillow will just fall right off!
 
-- Place elastic
-
-  **inside**
-
-  (between patterned sides of fabric) with a little bit sticking out. Pin that down.
+- Place elastic **inside** (between patterned sides of fabric) with a little bit sticking out. Pin that down.
 
 ![DIY Back of Chair Cushion](./chair-4.png)
 
@@ -101,11 +97,7 @@ Be sure to go over where the elastic is several times to secure it!
 
 ![DIY Back of Chair Cushion](./chair-10.png)
 
-- Time for the stuffing! Use your poly or
-
-  [fiberfill](http://amzn.to/1fljkkc "Morning Glory Fiberfill on Amazon")
-
-  to gently stuff your cushion as much as you like.
+- Time for the stuffing! Use your poly or [fiberfill](http://amzn.to/1fljkkc "Morning Glory Fiberfill on Amazon") to gently stuff your cushion as much as you like.
 
 ![DIY Back of Chair Cushion](./chair-11.png)
 

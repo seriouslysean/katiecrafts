@@ -25,19 +25,7 @@ tags:
     name: "shopping"
 ---
 
-Great News!! Today we are having a
-
-_Very Special Giveaway_
-
-with
-
-[**Chelsea Victoria**](https://www.etsy.com/shop/ChelseaVictoria "Chelsea Victoria on Etsy")
-
-to celebrate her
-
-_Five Year Anniversary on Etsy!_
-
-Chelsea’s photography is crazy gorgeous- so amazing, in fact, that I felt the need to post over a dozen of her photos! She’s been featured on a ton of sites and in stores that you know and love, too! Check out her photography below, and enter to win one 11×14 print (a $50 value) for your own home!
+Great News!! Today we are having a _Very Special Giveaway_ with [**Chelsea Victoria**](https://www.etsy.com/shop/ChelseaVictoria "Chelsea Victoria on Etsy") to celebrate her _Five Year Anniversary on Etsy!_ Chelsea’s photography is crazy gorgeous- so amazing, in fact, that I felt the need to post over a dozen of her photos! She’s been featured on a ton of sites and in stores that you know and love, too! Check out her photography below, and enter to win one 11×14 print (a $50 value) for your own home!
 
 ![Giveaway with Chelsea Victoria](./il-570xn-328229346.jpg)
 
@@ -73,23 +61,7 @@ _Stylemepretty, Elle Magazine, Decor 8, Bath and Body Works, Various book covers
 
 ![Giveaway with Chelsea Victoria](./dsc-3873cropped.jpg)
 
-Can you even handle how beautiful her work is!? Seriously! You should also check out her new blog,
-
-[Knot The Tie](http://jillandchelsea.blogspot.com/ "Knot The Tie")
-
-, too! Okay, on to the giveaway! This raffle is for
-
-_one metallic finish 11×14 print, winner’s choice_
-
-, a $50 value, and is open to
-
-_US and Canada only!_
-
-This giveaway will
-
-**end at 11:59 PM ET on Sunday, August 10th**
-
-. Please be sure to read all terms and conditions below! Good luck!
+Can you even handle how beautiful her work is!? Seriously! You should also check out her new blog, [Knot The Tie](http://jillandchelsea.blogspot.com/ "Knot The Tie"), too! Okay, on to the giveaway! This raffle is for _one metallic finish 11×14 print, winner’s choice_, a $50 value, and is open to _US and Canada only!_ This giveaway will **end at 11:59 PM ET on Sunday, August 10th**. Please be sure to read all terms and conditions below! Good luck!
 
 [a Rafflecopter giveaway](http://www.rafflecopter.com/rafl/display/64ecfabc16/)
 

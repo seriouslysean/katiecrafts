@@ -71,11 +71,7 @@ There are so many different looks you can get out of these colors and decoration
 
 You’ll probably find something even better than I did to do with all this loot! Okay, now for the nail art giveaway!
 
-This raffle ends on
-
-_Friday, July 4th at 11:59PM ET_
-
-. It is open to US and Canada only, residents 18 and older. If your entry cannot be verified (or you are a bot and not a human!!), it will be disqualified. Please read terms and conditions for more information!
+This raffle ends on _Friday, July 4th at 11:59PM ET_. It is open to US and Canada only, residents 18 and older. If your entry cannot be verified (or you are a bot and not a human!!), it will be disqualified. Please read terms and conditions for more information!
 
 [a Rafflecopter giveaway](http://www.rafflecopter.com/rafl/display/64ecfa13/)
 

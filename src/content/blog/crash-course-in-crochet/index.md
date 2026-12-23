@@ -24,19 +24,11 @@ tags:
     name: "terminology"
 ---
 
-So you’ve decided to take up crocheting. Congrats! You’ve picked a great time to start: March is National Crochet Month, and it’s coming up fast! Before you pick up your hook, you’ll need to understand the pattern you are reading. To ready yourself for a month of crochet hooks and yarn, I’ve put together a
-
-~~small~~
-
-crash course in crochet: how to read a pattern and things every beginner should know!
+So you’ve decided to take up crocheting. Congrats! You’ve picked a great time to start: March is National Crochet Month, and it’s coming up fast! Before you pick up your hook, you’ll need to understand the pattern you are reading. To ready yourself for a month of crochet hooks and yarn, I’ve put together a ~~small~~ crash course in crochet: how to read a pattern and things every beginner should know!
 
 > Please note: This post is an informative one. That means rather than a step-by-step how-to, I’ll be explaining terminology to you and going over basics like what kind of yarn to use for your first project or what the different hook sizes mean. There is a tutorial video included to help you get started, but you won’t find any patterns in this post. You should still bookmark it for later, though, because it will help you read future patterns and is an all around great guide!
 
-Reading a crochet pattern for the first time can be a bit like reading another language. It gets tricky and overwhelming for someone who doesn’t know what the many, many abbreviations stand for. At the beginning of most crochet patterns, you’ll see a small key listing what each crochet short hand stands for, but you may not know what those terms mean. To help you on your way to crochet-stardom, I’ve put together a list of some basic abbreviations, terminology and definitions. This alphabetical list includes the most common things you’ll see (
-
-**in bold**
-
-), along with other terms your pattern may refer to.
+Reading a crochet pattern for the first time can be a bit like reading another language. It gets tricky and overwhelming for someone who doesn’t know what the many, many abbreviations stand for. At the beginning of most crochet patterns, you’ll see a small key listing what each crochet short hand stands for, but you may not know what those terms mean. To help you on your way to crochet-stardom, I’ve put together a list of some basic abbreviations, terminology and definitions. This alphabetical list includes the most common things you’ll see (**in bold**), along with other terms your pattern may refer to.
 
 ## What do these terms mean?
 
@@ -58,103 +50,47 @@ beg = beginning
 
 bet = between
 
-ch = chain;
-
-Used to begin most crochet projects, and so usually the first thing you see on a pattern. When several chain stitches are grouped together at the start of a project, it’s called a
-
-**“starting chain”, “base chain”, or a “foundation chain.”\&#xA;**
+ch = chain; Used to begin most crochet projects, and so usually the first thing you see on a pattern. When several chain stitches are grouped together at the start of a project, it’s called a **“starting chain”, “base chain”, or a “foundation chain.”**
 
 cont = continue
 
-dc = double crochet;
-
-Tall, versatile stitch and most commonly found in many patterns.
+dc = double crochet; Tall, versatile stitch and most commonly found in many patterns.
 
 dc2tog = double crochet 2 stitches together
 
-dec = decrease;
-
-Subtract one or more stitches.
+dec = decrease; Subtract one or more stitches.
 
 dtr = double treble
 
-hdc = half double crochet; This stitch is shorter than a
+hdc = half double crochet; This stitch is shorter than a **double crochet**, but taller than a **single crochet.**
 
-**double crochet**
+inc = increase; Add one or more stitches.
 
-, but taller than a
-
-**single crochet.**
-
-inc = increase;
-
-Add one or more stitches.
-
-join = join;
-
-Join together two stitches (usually done with a
-
-**slip stitch**
-
-).
+join = join; Join together two stitches (usually done with a **slip stitch**).
 
 prev = previous
 
 rep = repeat
 
-rnd(s) = round(s); There are two ways to work a crochet project: in rows and in rounds.
+rnd(s) = round(s); There are two ways to work a crochet project: in rows and in rounds. **Rows** refer to a straight project with straight rows- like a scarf or blanket. **Rounds** are round projects like a hat.
 
-**Rows**
+row \= row of stitches; Pattern instructions can be broken down in to what to do on each row, e.g. Row 1 (instructions go here), Rows 2-7 (instructions go here), etc.
 
-refer to a straight project with straight rows- like a scarf or blanket.
-
-**Rounds**
-
-are round projects like a hat.
-
-row
-
-\= row of stitches; Pattern instructions can be broken down in to what to do on each row, e.g. Row 1 (instructions go here), Rows 2-7 (instructions go here), etc.
-
-sc = single crochet;
-
-Basic short crochet stitch found in most patterns.
+sc = single crochet; Basic short crochet stitch found in most patterns.
 
 sc2tog = single crochet 2 stitches together
 
 sk = skip
 
-sl st = slip stitch;
-
-Used to join one crocheted point to another, e.g. forming a ring. This is the
-
-**very first stitch**
-
-you will ever do, as it’s how you get the yarn on to your hook. It isn’t usually listed on your pattern as the pattern begins assuming your yarn is already on your hook.
-
-**Fun fact**
-
-: Before it’s tightened, this stitch looks like a pretzel!
+sl st = slip stitch; Used to join one crocheted point to another, e.g. forming a ring. This is the **very first stitch** you will ever do, as it’s how you get the yarn on to your hook. It isn’t usually listed on your pattern as the pattern begins assuming your yarn is already on your hook. **Fun fact**: Before it’s tightened, this stitch looks like a pretzel!
 
 st = stitch
 
-tch (or t-ch) = turning chain = used between
-
-**rows**
-
-of crochet stitches
+tch (or t-ch) = turning chain = used between **rows** of crochet stitches
 
 tog = together
 
-tr (or trc) = triple (or treble) crochet;
-
-taller than the
-
-**double crochet**
-
-and a little trickier to make, but beautiful for blankets and the like.
-
-**\&#xA;**
+tr (or trc) = triple (or treble) crochet; taller than the **double crochet** and a little trickier to make, but beautiful for blankets and the like.
 
 turn = Turn your work so you may begin working back the next row.
 
@@ -178,21 +114,9 @@ Make sure your hook is facing slightly towards you and not away. Grip it tight e
 
 ## What about the yarn?
 
-For your first try (or even first few tries), begin with a
+For your first try (or even first few tries), begin with a [**light to medium worsted-weight yarn**](http://crochet.about.com/od/learntocrochet/a/Beginner-Crochet-Yarn.htm "Learn More About Yarn Types Here!"). These are easiest to work with and you don’t want to give yourself any other impediments right off the bat. Practice all the stitches you’ve learned several times before beginning a pattern.
 
-[**light to medium worsted-weight yarn**](http://crochet.about.com/od/learntocrochet/a/Beginner-Crochet-Yarn.htm "Learn More About Yarn Types Here!")
-
-. These are easiest to work with and you don’t want to give yourself any other impediments right off the bat. Practice all the stitches you’ve learned several times before beginning a pattern.
-
-Learning how to first hold, loop and begin using your yarn is easier shown. Until I get the time (and nerve!) to make my own tutorial videos, I’ve found a fantastic tutorial for beginner crocheters from
-
-**Mikey Sellick**
-
-at
-
-[**The Crochet Crowd**](http://www.youtube.com/user/mikeyssmail "The Crochet Crowd Mikey Sellick")
-
-, where he shows you very clearly how-to’s on hook holding, yarn holding, and doing a simple chain that eventually progresses into an easy way to remember a double crochet stitch (wrap-through-2-and-2!) Be sure to watch the full video to get a better sense of these basics!
+Learning how to first hold, loop and begin using your yarn is easier shown. Until I get the time (and nerve!) to make my own tutorial videos, I’ve found a fantastic tutorial for beginner crocheters from **Mikey Sellick** at [**The Crochet Crowd**](http://www.youtube.com/user/mikeyssmail "The Crochet Crowd Mikey Sellick"), where he shows you very clearly how-to’s on hook holding, yarn holding, and doing a simple chain that eventually progresses into an easy way to remember a double crochet stitch (wrap-through-2-and-2!) Be sure to watch the full video to get a better sense of these basics!
 
 ## What is this “J Hook” he’s talking about?
 
@@ -200,13 +124,9 @@ You watched the video! Great! Isn’t he helpful? The “J Hook” he talks abou
 
 Different crochet hook sizes will give you different results. A very small hook, like the E 4, will make small tight knots, while the large Q will make large bulky loose knots. In the US, crochet hooks are marked by mm size, with a number and/or letter combo.
 
-Millimeter size Hook size
+Millimeter size Hook size (number)
 
-(number)
-
-Hook size
-
-(letter)
+Hook size (letter)
 
 2.25 mm 1 B
 
@@ -246,11 +166,7 @@ Hook size
 
 25 mm 50 —
 
-It’s very possible after this not-at-all-short-now-that-I’ve-finished-it post that I’ve put you in a state of panic, deterring you from taking a jab at crocheting. Please, reconsider! Find a simple pattern to start with, (like my
-
-[**5 Minute Crocheted Hearts**](/blog/5-minute-crocheted-hearts/ "5 Minute Crocheted Hearts")
-
-), look at the abbreviations in it and what they mean here, and try it out. You only need to learn a few stitches to begin crocheting- and it’s such a relaxing hobby.
+It’s very possible after this not-at-all-short-now-that-I’ve-finished-it post that I’ve put you in a state of panic, deterring you from taking a jab at crocheting. Please, reconsider! Find a simple pattern to start with, (like my [**5 Minute Crocheted Hearts**](/blog/5-minute-crocheted-hearts/ "5 Minute Crocheted Hearts")), look at the abbreviations in it and what they mean here, and try it out. You only need to learn a few stitches to begin crocheting- and it’s such a relaxing hobby.
 
 Once you’ve mastered the basics, you can move on to cluster stitches, lace work, shell stitches, fringe and all the lovely textured fancy-pants stitches you like! Before you know it, you’ll be making afghans like a pro, crocheting cute toys for your kids, and perhaps even coming up with your own patterns.
 

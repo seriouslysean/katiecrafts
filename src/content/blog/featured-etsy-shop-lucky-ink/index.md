@@ -41,15 +41,7 @@ tags:
     name: "store credit"
 ---
 
-Our featured artist today is Holly over at Lucky Ink. You’ll find gorgeous stationary, prints, notebooks and more in her
-
-[Etsy shop](https://www.etsy.com/shop/LuckyInkDesign "Lucky Ink Design on Etsy")
-
-, and tons of inspiration over at her
-
-[blog](http://luckyink.org/ "Lucky Ink")
-
-! I adore the clean lines and simple beauty of Holly’s items, and I know you will too! I also know you’ll totally flip for the amazing giveaway she has in store for us below… 😉
+Our featured artist today is Holly over at Lucky Ink. You’ll find gorgeous stationary, prints, notebooks and more in her [Etsy shop](https://www.etsy.com/shop/LuckyInkDesign "Lucky Ink Design on Etsy"), and tons of inspiration over at her [blog](http://luckyink.org/ "Lucky Ink")! I adore the clean lines and simple beauty of Holly’s items, and I know you will too! I also know you’ll totally flip for the amazing giveaway she has in store for us below… 😉
 
 ## Tell us a little about yourself…
 
@@ -83,29 +75,9 @@ _Don’t doubt yourself! The reason it took me so long to open my store is becau
 
 [![Featured Etsy Shop: Lucky Ink](./greetingcards.png)](https://www.etsy.com/listing/176091497/feather-quills-modern-greeting-card?ref=shop_home_active_13)
 
-Please check out Holly on
+Please check out Holly on [her blog](http://luckyink.org/ "Lucky Ink"), [Instagram](http://instagram.com/luckyinkdesign# "Lucky Ink Design on Instagram"), [Twitter](https://twitter.com/LuckyInkDesign "Lucky Ink Design on Twitter") and [Facebook](https://www.facebook.com/LuckyInkDesign "Lucky Ink Design on Facebook") accounts, too!
 
-[her blog](http://luckyink.org/ "Lucky Ink")
-
-,
-
-[Instagram](http://instagram.com/luckyinkdesign# "Lucky Ink Design on Instagram")
-
-,
-
-[Twitter](https://twitter.com/LuckyInkDesign "Lucky Ink Design on Twitter")
-
-and
-
-[Facebook](https://www.facebook.com/LuckyInkDesign "Lucky Ink Design on Facebook")
-
-accounts, too!
-
-Holly is giving one lucky Katie Crafts reader a really great gift: $30 store credit
-
-_OR_
-
-3 art prints! We want everyone to have a chance to enter this special raffle, so we’re extending it right off the bat- you until April 28th at 11:59PM to enter to win this wonderful prize!
+Holly is giving one lucky Katie Crafts reader a really great gift: $30 store credit _OR_ 3 art prints! We want everyone to have a chance to enter this special raffle, so we’re extending it right off the bat- you until April 28th at 11:59PM to enter to win this wonderful prize!
 
 \*This raffle is open internationally. Please check terms and conditions for details. Good luck!
 

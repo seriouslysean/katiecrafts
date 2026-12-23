@@ -21,11 +21,7 @@ tags:
     name: "wordless wednesday"
 ---
 
-This past Sunday, November 1st, was the
-
-**[Race for Hope Philadelphia](/blog/join-us-in-the-race-for-hope/)**
-
-! It’s an annual race held by the National Brain Tumor Society which raises awareness and money for research in the fight against brain tumors. This year was their 10th year in Philly!
+This past Sunday, November 1st, was the **[Race for Hope Philadelphia](/blog/join-us-in-the-race-for-hope/)**! It’s an annual race held by the National Brain Tumor Society which raises awareness and money for research in the fight against brain tumors. This year was their 10th year in Philly!
 
 ![Wordless Wednesday: Race For Hope](./img-0820.jpg)
 

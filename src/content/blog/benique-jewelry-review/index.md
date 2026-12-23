@@ -25,15 +25,7 @@ tags:
     name: "shopping"
 ---
 
-I’m a winner! No, not of the Powerball (though that would surely be nice), but of a gift card to
-
-[Benique](http://benique.com/)
-
-.com.
-
-[La Vie en May](http://www.lavieenmay.com/)
-
-had lots of great giveaways going on during the Christmas season, and one was a gift certificate to Benique. I hadn’t heard of them before, but after checking out their products I was in love! When I found out I won $10 towards my purchase, I jumped right on their site and picked out my favorite earrings.
+I’m a winner! No, not of the Powerball (though that would surely be nice), but of a gift card to [Benique](http://benique.com/).com. [La Vie en May](http://www.lavieenmay.com/) had lots of great giveaways going on during the Christmas season, and one was a gift certificate to Benique. I hadn’t heard of them before, but after checking out their products I was in love! When I found out I won $10 towards my purchase, I jumped right on their site and picked out my favorite earrings.
 
 I took about a week to decide. It was between these heart ones and little flower ones, but with Valentine’s coming up I opted for the hearts- and I’m so glad I did! They are SO pretty and sparkly in person!
 
@@ -59,8 +51,6 @@ These heart earrings are my new favorites and I’ve worn them every day this we
 
 _Thanks for introducing me to them, May!_
 
-If you want to
-
-[shop Benique.com too, click here!](http://benique.com/)
+If you want to [shop Benique.com too, click here!](http://benique.com/)
 
 Do you ever buy jewelry online? What are your favorite stores?

@@ -23,11 +23,7 @@ tags:
     name: "summer"
 ---
 
-If you remember anything about last year, you may recall my obsession with
-
-**[anchors](/blog/anchors-away-etsy-picks/)**
-
-during the Summer months. I thought it would be cute to do a quick nail art look based on them using some fun aquatic colors!
+If you remember anything about last year, you may recall my obsession with **[anchors](/blog/anchors-away-etsy-picks/)** during the Summer months. I thought it would be cute to do a quick nail art look based on them using some fun aquatic colors!
 
 ## Materials:
 
@@ -45,11 +41,7 @@ during the Summer months. I thought it would be cute to do a quick nail art look
 
 ## Instructions:
 
-- Begin with the teal nail polish as your base. I used Insta-Dri by Sally Hansen in the color
-
-  _[“Re-Teal Therapy”](http://amzn.to/1MYccez)_
-
-  and only needed one coat! If your polish needs two, let dry in between coats.
+- Begin with the teal nail polish as your base. I used Insta-Dri by Sally Hansen in the color _[“Re-Teal Therapy”](http://amzn.to/1MYccez)_ and only needed one coat! If your polish needs two, let dry in between coats.
 
 ![Anchors Nail Art Design by](./anchor-nails.jpg)
 
@@ -57,15 +49,7 @@ during the Summer months. I thought it would be cute to do a quick nail art look
 
 ![Anchors Nail Art Design by](./anchor-nails-4.jpg)
 
-- Use the nail art brush dipped in yellow polish to draw a straight line halfway down the middle of your accent nail to create the shank. Then draw an arch under it to make the bottom of the anchor, or the
-
-  _arm_
-
-  . Paint the little arrows (also known as the
-
-  _flukes_
-
-  ) at either end of the arm.
+- Use the nail art brush dipped in yellow polish to draw a straight line halfway down the middle of your accent nail to create the shank. Then draw an arch under it to make the bottom of the anchor, or the _arm_. Paint the little arrows (also known as the _flukes_) at either end of the arm.
 
 - Use the large end of the dotting tool to make a yellow circle on the top of the anchor. Let dry.
 

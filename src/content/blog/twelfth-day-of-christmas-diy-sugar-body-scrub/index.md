@@ -31,17 +31,9 @@ tags:
 
 _♫ On the twelfth day of Christmas, Katie Crafts gave to me- a make-at-home sugar scrub recipe! ♫_
 
-It’s our last day of
+It’s our last day of _Katie Crafts’ 12 Days of Christmas_ daily posts! Don’t worry, it isn’t the end of posts for the year entirely. In fact, I already have a few ready for next week! 🙂 Today’s post is a simple three ingredient sugar body scrub that you can make for your own dry wintery skin, or put in a mason jar and gift to someone this holiday season!
 
-_Katie Crafts’ 12 Days of Christmas_
-
-daily posts! Don’t worry, it isn’t the end of posts for the year entirely. In fact, I already have a few ready for next week! 🙂 Today’s post is a simple three ingredient sugar body scrub that you can make for your own dry wintery skin, or put in a mason jar and gift to someone this holiday season!
-
-Let me preface this by saying,
-
-**I. Love. This. Scrub.**
-
-I keep a tub of it in my shower and use it for my dry skin. As I mentioned before, there are only three ingredients in it so it’s a quick recipe too.
+Let me preface this by saying, **I. Love. This. Scrub.** I keep a tub of it in my shower and use it for my dry skin. As I mentioned before, there are only three ingredients in it so it’s a quick recipe too.
 
 ## Ingredients:
 
@@ -63,9 +55,7 @@ I’m leaving the exact proportions out because it’s up to you how much you wa
 
 That’s it! The above recipe will yield a small amount of scrub that will give you a couple of showers worth. You can make a bigger batch by adding more of each ingredient. The great thing about this recipe is that you can just keep adding to your bowl and making the batch bigger with very little effort. If you add too much sugar to your initial recipe and it begins to clump, just add a smidge more oil to it. You don’t want it TOO thick because the sugar will already exfoliate your skin enough as it is. Too much sugar may just aggravate skin.
 
-To use:
-
-Wet skin. Take small amount of scrub in palm and add a pinch of water, rubbing between palms. Scrub skin in circular motion for a few minutes to rid yourself of dry flaky skin. After letting oil soak in for a couple extra minutes (or until your skin is happy!), rinse off well with cool or luke warm water and blot with damp towel. Use your favorite lotion to lock in moisture.
+To use: Wet skin. Take small amount of scrub in palm and add a pinch of water, rubbing between palms. Scrub skin in circular motion for a few minutes to rid yourself of dry flaky skin. After letting oil soak in for a couple extra minutes (or until your skin is happy!), rinse off well with cool or luke warm water and blot with damp towel. Use your favorite lotion to lock in moisture.
 
 Voila! Soft and silky skin!
 

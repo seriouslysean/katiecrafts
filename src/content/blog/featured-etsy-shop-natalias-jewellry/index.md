@@ -31,11 +31,7 @@ tags:
     name: "shopping"
 ---
 
-Today’s featured Wednesday artist is one you all know and love:
-
-[**Natalia Khon**](https://www.etsy.com/shop/nataliasjewellery "Natalia's Jewellry on Etsy")
-
-! I’ve loved Natalia’s fine jewelry since the first time I saw it a few months ago, and am very excited to host a giveaway of one of her unique pieces! Learn more about Natalia below, and find out how you can sign up to win!
+Today’s featured Wednesday artist is one you all know and love: [**Natalia Khon**](https://www.etsy.com/shop/nataliasjewellery "Natalia's Jewellry on Etsy")! I’ve loved Natalia’s fine jewelry since the first time I saw it a few months ago, and am very excited to host a giveaway of one of her unique pieces! Learn more about Natalia below, and find out how you can sign up to win!
 
 ## Tell us a little about yourself…
 
@@ -55,13 +51,7 @@ _I love working with the metal. It is a long term passion that did not come over
 What item was your favorite to make so far?
 -------------------------------------------
 
-_I had to think for a few seconds. There are so many interesting designs that have a story behind them! I enjoyed making all of them. I think, though, my_
-
-_[squirrel design](https://www.etsy.com/listing/160531749/sterling-silver-squirrel-necklace-wild "Sterling Silver Squirrel Necklace by Natalia Khon on Etsy")will be my forever favorite_
-
-\[pictured above.]
-
-_I knew I would make it a long time before I had the skills for it. I had my grandma’s book about housekeeping. In 1950s that was a great book about everything: recipes, knitting, sawing, wood carving, etc. The squirrels (and deer, that I also made into jewelry) were part of a design for a wooden jewelry box. I still do not know what I would be making if it was not for those squirrels and deer. They made a great impact on my jewelry design!_
+_I had to think for a few seconds. There are so many interesting designs that have a story behind them! I enjoyed making all of them. I think, though, my [squirrel design](https://www.etsy.com/listing/160531749/sterling-silver-squirrel-necklace-wild "Sterling Silver Squirrel Necklace by Natalia Khon on Etsy") will be my forever favorite_ \[pictured above.] _I knew I would make it a long time before I had the skills for it. I had my grandma’s book about housekeeping. In 1950s that was a great book about everything: recipes, knitting, sawing, wood carving, etc. The squirrels (and deer, that I also made into jewelry) were part of a design for a wooden jewelry box. I still do not know what I would be making if it was not for those squirrels and deer. They made a great impact on my jewelry design!_
 
 ## Where do you find your creative inspiration?
 
@@ -79,48 +69,16 @@ _Etsy is a great place that lets you start even if you have just a few things to
 
 [![Featured Etsy Shop: Natalia's Jewellry](./il-570xn-301206977.jpg)](https://www.etsy.com/listing/190117109/organic-statement-ring-with-australian?ref=shop_home_active_21)
 
-Follow
+Follow [Natalia](https://www.etsy.com/shop/nataliasjewellery "Natalia's Jewellry on Etsy") on all her social media sites below!
 
-[Natalia](https://www.etsy.com/shop/nataliasjewellery "Natalia's Jewellry on Etsy")
-
-on all her social media sites below!
-
-[Blog](http://magicjewellerybox.blogspot.ca/ "Natalia Khon's Blog")
-
-♥︎
-
-[Facebook](https://www.facebook.com/natalia.khon.jewellery "Natalia Khon Jewellry on Facebook")
-
-♥︎
-
-[Twitter](https://twitter.com/nataliakhon "Natalia Khon on Twitter")
-
-♥︎
-
-[Pinterest](http://www.pinterest.com/jewelleryfan/ "Natalia Khon Jewellry on Pinterest")
+[Blog](http://magicjewellerybox.blogspot.ca/ "Natalia Khon's Blog") ♥︎ [Facebook](https://www.facebook.com/natalia.khon.jewellery "Natalia Khon Jewellry on Facebook") ♥︎ [Twitter](https://twitter.com/nataliakhon "Natalia Khon on Twitter") ♥︎ [Pinterest](http://www.pinterest.com/jewelleryfan/ "Natalia Khon Jewellry on Pinterest")
 
 ![Featured Etsy Shop: Natalia's Jewellry](./giveaway-pendant-2.jpg)
 
 You can win this!!
 
-Now is your chance to get one of Natalia’s wearing works of art for yourself! This
-
-[unique pendant](https://www.etsy.com/ca/listing/161601763/wire-wrapped-necklace-made-of-copper/ "Wire Wrapped Necklace from Natalia Khon")
-
-\[above] is a wire wrapped Botswana agate bead. The metals are copper and brass. This is one of a kind pendant! This giveaway is open for anyone
-
-_18 and older, worldwide_
-
-! Will run until
-
-_11:59PM ET on August 5th_
-
-! Please read contest rules for all details. Good luck!
+Now is your chance to get one of Natalia’s wearing works of art for yourself! This [unique pendant](https://www.etsy.com/ca/listing/161601763/wire-wrapped-necklace-made-of-copper/ "Wire Wrapped Necklace from Natalia Khon") \[above] is a wire wrapped Botswana agate bead. The metals are copper and brass. This is one of a kind pendant! This giveaway is open for anyone _18 and older, worldwide_! Will run until _11:59PM ET on August 5th_! Please read contest rules for all details. Good luck!
 
 [a Rafflecopter giveaway](http://www.rafflecopter.com/rafl/display/64ecfabc18/)
 
-Don’t forget about the other
-
-[giveaway](/blog/giveaway-chelsea-victoria/ "Giveaway with Chelsea Victoria")
-
-going on this week, too! Two giveaways in three days- must be a lucky week!
+Don’t forget about the other [giveaway](/blog/giveaway-chelsea-victoria/ "Giveaway with Chelsea Victoria") going on this week, too! Two giveaways in three days- must be a lucky week!

@@ -27,11 +27,7 @@ tags:
 
 Yesterday we celebrated Good Friday. Sunday we celebrate Easter. Today we celebrate my oldest friend: it’s her wedding day! While you are curled up at home reading this awesome post about awesome Etsy shops and their awesome Easter items, I’ve already got my hair done up all fancy and am currently toasting the bride in her suite as we don our bridesmaids dresses and chat about the big day ahead!
 
-In celebration of tomorrow, I’ve put together a
-
-[really fun treasury on Etsy](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyMzQ4OTgzNw/have-a-hoppy-etsy-easter "Have A Hoppy Etsy Easter!")
-
-of some great shops with colorful Easter themed items! Drop by their shops, check out their items, and give them a little love!
+In celebration of tomorrow, I’ve put together a [really fun treasury on Etsy](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyMzQ4OTgzNw/have-a-hoppy-etsy-easter "Have A Hoppy Etsy Easter!") of some great shops with colorful Easter themed items! Drop by their shops, check out their items, and give them a little love!
 
 See something you like? Here are the links to each of the shops above!
 

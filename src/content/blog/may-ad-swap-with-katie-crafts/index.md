@@ -23,11 +23,7 @@ tags:
     name: "sponsorships"
 ---
 
-May is in just a few days, so it’s time to seek out new cute blogs to swap ads with again! We also have some new choices for sponsorships, if that is something you are looking for. Read on below for more details if you want to sponsor or swap ads with
-
-**Katie Crafts**
-
-this month!
+May is in just a few days, so it’s time to seek out new cute blogs to swap ads with again! We also have some new choices for sponsorships, if that is something you are looking for. Read on below for more details if you want to sponsor or swap ads with **Katie Crafts** this month!
 
 As always, Katie Crafts will continue to feature fellow Etsy shops on Wednesdays, but since all the spots are already filled up for May (woo hoo!), we have some new options!
 
@@ -41,20 +37,8 @@ Third, there are a couple choices for small businesses to advertise on Katie Cra
 
 2. For $5 a week, you can purchase a large leaderboard ad \[728 x 90] under the first post.
 
-If you’re interested in sponsoring or swapping ads with
+If you’re interested in sponsoring or swapping ads with **Katie Crafts**, [_please contact me here_](mailto:hello@www.katiecrafts.com?Subject=I%27m%20interested%20in%20Sponsoring/Ad%20Swapping%20for%20May%21)!
 
-**Katie Crafts**
-
-,
-
-[_please contact me here_](mailto:hello@www.katiecrafts.com?Subject=I%27m%20interested%20in%20Sponsoring/Ad%20Swapping%20for%20May%21)
-
-!
-
-Additionally, you can read more info and grab one of my buttons at any time from my
-
-_Sponsors page_
-
-.
+Additionally, you can read more info and grab one of my buttons at any time from my _Sponsors page_.
 
 Wondering why you should advertise with Katie Crafts? Here are my stats from just this past month!

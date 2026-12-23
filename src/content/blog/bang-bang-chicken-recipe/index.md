@@ -23,31 +23,11 @@ tags:
     name: "recipe"
 ---
 
-Oh. My. Gosh. A few weeks ago, I was
-
-~~diligently working~~
-
-scouring Pinterest when I saw
-
-**[May](http://www.lavieenmay.com/ "La Vie en May")**
-
-pin this recipe. I immediately repinned it to my “Things To Eat” board and kept it in the back of my mind for future reference. When I was making my shopping list last week, I looked up the recipe from
-
-[**Damn Delicious**](http://damndelicious.net/2014/06/06/bang-bang-chicken/ "Damn Delicious Bang Bang Chicken Recipe")
-
-and added the ingredients to my list. I’m
-
-**_so_**
-
-glad I did!
+Oh. My. Gosh. A few weeks ago, I was ~~diligently working~~ scouring Pinterest when I saw **[May](http://www.lavieenmay.com/ "La Vie en May")** pin this recipe. I immediately repinned it to my “Things To Eat” board and kept it in the back of my mind for future reference. When I was making my shopping list last week, I looked up the recipe from [**Damn Delicious**](http://damndelicious.net/2014/06/06/bang-bang-chicken/ "Damn Delicious Bang Bang Chicken Recipe") and added the ingredients to my list. I’m **_so_** glad I did!
 
 This was the best and crispiest chicken recipe I’ve ever tried. It was also insanely simple and QUICK! I’ve fried up Panko crusted chicken before, but it was never ever this crunchy. I guess it’s the combo of ingredients. Or magic. I don’t know. All I know is that Husband and I were freaking out at how good it was and will be making this recipe a staple.
 
-I only made one change to
-
-[**Damn Delicious**](http://damndelicious.net/2014/06/06/bang-bang-chicken/ "Damn Delicious Bang Bang Chicken Recipe")
-
-‘s perfect recipe, and that’s simply because I had the wrong ingredient. Instead of sweet chili sauce in the dipping sauce, I had chili garlic sauce. I still used it, and just added a little bit more honey to it to make it sweeter. That’s all. Everything else I followed to the letter, and it was great. Here’s her recipe verbatim below, but be sure to read it on her site too, where she shares even more about it!
+I only made one change to [**Damn Delicious**](http://damndelicious.net/2014/06/06/bang-bang-chicken/ "Damn Delicious Bang Bang Chicken Recipe")‘s perfect recipe, and that’s simply because I had the wrong ingredient. Instead of sweet chili sauce in the dipping sauce, I had chili garlic sauce. I still used it, and just added a little bit more honey to it to make it sweeter. That’s all. Everything else I followed to the letter, and it was great. Here’s her recipe verbatim below, but be sure to read it on her site too, where she shares even more about it!
 
 ## Ingredients:
 

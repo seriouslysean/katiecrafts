@@ -21,15 +21,7 @@ tags:
     name: "shopping"
 ---
 
-Fact: The first Friday in June is
-
-_National Donut Day._
-
-How delicious! That means depending on where you live, you can go out and grab a free donut (or doughnut, if you prefer) today to enjoy with your afternoon coffee. If you aren’t in to eating the sugary treats but still enjoy the idea of them, you can check out how
-
-[Paper Source](http://www.paper-source.com/ "Paper Source")
-
-is celebrating with their array of donut themed crafty items!
+Fact: The first Friday in June is _National Donut Day._ How delicious! That means depending on where you live, you can go out and grab a free donut (or doughnut, if you prefer) today to enjoy with your afternoon coffee. If you aren’t in to eating the sugary treats but still enjoy the idea of them, you can check out how [Paper Source](http://www.paper-source.com/ "Paper Source") is celebrating with their array of donut themed crafty items!
 
 There used to be a Krispy Kreme right by our apartment, which gave out a free donut with no strings attached to commemorate the holiday. Now that it’s gone, perhaps we’ll head over to Dunkin Donuts for a freebie- though theirs are only free with purchase of a beverage. That’s fine- Husband (being the coffee fiend that he is) will buy a cup, I’m sure. Either way, let’s move on to cute drawn donuts that aren’t as edible!
 
@@ -69,8 +61,4 @@ OBSESSED with this iPhone case! And the magnets and garland are cute too!
 
 If you need 480 donut sticky notes, I know where to get them! Also a cute little zipper pouch to put them in!
 
-Well, that’s everything! My favorite is definitely the iPhone case, but I’m holding out. They have so many cute designs in their shop and I’m hoping one of the other ones makes it on to a case soon! You can purchase some of the above items (plus a mega adorb apron!)
-
-[right here, on Paper-Source.com](https://search.paper-source.com/index/_/N-/Ntt-donut "Paper Source Donuts")
-
-! Hope you enjoy your Donut Day!
+Well, that’s everything! My favorite is definitely the iPhone case, but I’m holding out. They have so many cute designs in their shop and I’m hoping one of the other ones makes it on to a case soon! You can purchase some of the above items (plus a mega adorb apron!) [right here, on Paper-Source.com](https://search.paper-source.com/index/_/N-/Ntt-donut "Paper Source Donuts")! Hope you enjoy your Donut Day!

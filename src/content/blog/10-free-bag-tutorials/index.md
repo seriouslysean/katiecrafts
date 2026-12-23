@@ -29,11 +29,7 @@ tags:
     name: "tutorial"
 ---
 
-I love finding blog posts that host a whole array of free patterns all together in one list, so I figured,
-
-_“Why not do that myself?”_
-
-One of the very first things I ever tried to sew was a reversible tote bag, and it’s still one of my favorite ones to date. Here are even more great bag patterns so that you have your pick at bunch!
+I love finding blog posts that host a whole array of free patterns all together in one list, so I figured, _“Why not do that myself?”_ One of the very first things I ever tried to sew was a reversible tote bag, and it’s still one of my favorite ones to date. Here are even more great bag patterns so that you have your pick at bunch!
 
 I scoured the webs and found these wonderful blogs with free bag tutorials for their readers. I can’t wait to try each of these tutorials out, because who can have too many bags?! Be sure to check each of them out below!
 

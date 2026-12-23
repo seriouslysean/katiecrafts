@@ -33,11 +33,7 @@ A few weeks ago, I stole a good amount of sour cherries from my Dad’s cherry t
 
 ![Cherry Pie Filling Recipe by](./img-2166.jpg)
 
-Fact: I don’t like cherries. I never order cherry pie or cherry flavored things, but I wanted to make a red, white and blue dessert for 4th of July and I really wanted to use Dad’s fresh cherries to do it. When I tried the filling, I just about died. It’s so delicious! Turns out I
-
-_do_
-
-like cherries, but only if they are fresh! I hope you’ll love this recipe too!
+Fact: I don’t like cherries. I never order cherry pie or cherry flavored things, but I wanted to make a red, white and blue dessert for 4th of July and I really wanted to use Dad’s fresh cherries to do it. When I tried the filling, I just about died. It’s so delicious! Turns out I _do_ like cherries, but only if they are fresh! I hope you’ll love this recipe too!
 
 ![Cherry Pie Filling Recipe by](./img-2167.jpg)
 

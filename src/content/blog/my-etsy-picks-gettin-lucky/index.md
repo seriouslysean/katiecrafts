@@ -35,11 +35,7 @@ Fun Fact: While a week from today is Saint Patrick’s Day, a week from yesterda
 
 Saint Patrick’s Day always makes me think of my little fuzzball, and obviously partly my heritage. I’m only a quarter Irish, but my husband is about 50% Irish, so our future children will definitely have it in them. We always celebrated with bright green outfits and soda bread, and today I’ll honor the upcoming holiday with some awesome handmade items from Etsy!
 
-You can see the
-
-[**full treasury right here**](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNDc3MzQ0MQ/gettin-lucky "Gettin' Lucky on Etsy")
-
-. Check out each of the shops below!
+You can see the [**full treasury right here**](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNDc3MzQ0MQ/gettin-lucky "Gettin' Lucky on Etsy"). Check out each of the shops below!
 
 1. [**Noodles Nail Polish**](https://www.etsy.com/listing/179658936/erin-go-bragh-saint-patricks-day?ref=sr_gallery_11\&ga_search_query=saint+patricks+day\&ga_order=most_relevant\&ga_ref=auto2\&ga_explicit_scope=1\&ga_search_type=handmade\&ga_view_type=gallery "Noodles Nail Polish on Etsy")
 2. [**DayDogDesigns**](https://www.etsy.com/listing/223906740/green-shamrock-dog-collar-irish-saint?ref=sr_gallery_29\&ga_search_query=saint+patricks+day\&ga_order=most_relevant\&ga_explicit_scope=1\&ga_page=3\&ga_search_type=handmade\&ga_view_type=gallery "DayDogDesigns on Etsy")

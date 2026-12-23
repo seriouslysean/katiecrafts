@@ -37,11 +37,7 @@ This weekend was a busy one! I can’t believe it’s already Monday- I feel lik
 
 I told my dad to measure the big boys, but I’m not sure if he did yet or not. They were at LEAST 7 inches across, if not more. Seriously gigantic monster crabs. I don’t eat them, and neither does my sister, so my dad is left to eating all 70 himself. He doesn’t mind, though! Plus he shares with our cat who loves them. 🙂 We had a good time, though I pulled something in my back pulling up the traps and have been pretty miserable since. The sunburn/windburn on my face and chest definitely aren’t helping, either. That’s okay, ’cause TRADITION!
 
-Sissy came back with me to Philly late Saturday night and she, Husband and I went to
-
-[Spruce Street Harbor Park](/blog/spruce-street-harbor-park/ "Spruce Street Harbor Park")
-
-. Having only gone during the day when it was totally dead, going at night on a weekend was like a whole different world! It was PACKED and all the lights on the trees and on the water twinkled all different colors. We took in the sights of the water and the boats and it was really pretty!
+Sissy came back with me to Philly late Saturday night and she, Husband and I went to [Spruce Street Harbor Park](/blog/spruce-street-harbor-park/ "Spruce Street Harbor Park"). Having only gone during the day when it was totally dead, going at night on a weekend was like a whole different world! It was PACKED and all the lights on the trees and on the water twinkled all different colors. We took in the sights of the water and the boats and it was really pretty!
 
 ![My Weekend](./img-2179.jpeg)
 

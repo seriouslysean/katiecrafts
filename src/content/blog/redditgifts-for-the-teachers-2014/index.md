@@ -20,11 +20,7 @@ tags:
     name: "teachers"
 ---
 
-Every year, the Husband and I buy various school supplies and drop them off in donation bins at local coffee shops and the like. This year, I’m doing things a little differently! I’ve signed up to send a care package of goodies to a teacher in need via
-
-[**redditgifts**](http://redditgifts.com/exchanges/manage/#/exchange/redditgifts-teachers-2014/ "Redditgifts")
-
-!
+Every year, the Husband and I buy various school supplies and drop them off in donation bins at local coffee shops and the like. This year, I’m doing things a little differently! I’ve signed up to send a care package of goodies to a teacher in need via [**redditgifts**](http://redditgifts.com/exchanges/manage/#/exchange/redditgifts-teachers-2014/ "Redditgifts")!
 
 For the third year in a row, redditgifts is holding a special gift drive for all teachers who sign up! Similar to our fun handmade swap, in that anyone who signs up as a gifter is responsible for sending out a care package filled with whatever goodies you deem worthy for a teacher in need. Signups close on August 18th, so register today to help a school in need!
 

@@ -63,21 +63,13 @@ If you want to be more accurate, you can measure during the beginning steps as I
 
 - Lay the slip/skirt flat on top of it.
 
-* Using a measuring tape, figure out length of slip. Add 3 inches to that number. (e.g. A slip that measures 19″ long will have a new length of 22″)
-
-  _\*\*NOTE: If you plan on wearing your actual slip UNDER this new skirt you are making, be sure to add at least two extra inches to the length, or else your slip will be showing!_
+* Using a measuring tape, figure out length of slip. Add 3 inches to that number. (e.g. A slip that measures 19″ long will have a new length of 22″) _\*\*NOTE: If you plan on wearing your actual slip UNDER this new skirt you are making, be sure to add at least two extra inches to the length, or else your slip will be showing!_
 
 * Stretch out the elastic top of the slip til it lines up with the bottom of the slip forming a square, and measure the width as well. Add 2 inches to that number. (e.g. A slip that measures 22″ wide will have a new width of 24″)
 
 * Cut two squares of fabric length x width (e.g. 22″ x 24″)
 
-* **Alternatively,**
-
-  if you
-
-  **do not want to measure**
-
-  at all: Line the slip up against the edge of the fabric that it is laid out on. Stretch the elastic until the skirt forms a square (like above) and mark the spot on the fabric. Mark the length of the fabric as well. Then eyeball the extra two inches of width and three inches of length and sketch it on to the fabric, using the slip as a guide. Cut out the two square panels.
+* **Alternatively,** if you **do not want to measure** at all: Line the slip up against the edge of the fabric that it is laid out on. Stretch the elastic until the skirt forms a square (like above) and mark the spot on the fabric. Mark the length of the fabric as well. Then eyeball the extra two inches of width and three inches of length and sketch it on to the fabric, using the slip as a guide. Cut out the two square panels.
 
 * Face the squares of fabric right sides facing each other and pin up both length sides of the skirt.
 

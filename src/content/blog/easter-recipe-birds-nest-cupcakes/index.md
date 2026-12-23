@@ -39,31 +39,15 @@ tags:
 
 Easter Recipe: Bird’s Nest Cupcakes (+ cream cheese frosting recipe!)
 
-I really enjoyed sharing the idea last week for
+I really enjoyed sharing the idea last week for [chocolate dipped Peeps](/blog/chocolate-covered-easter-peeps/ "Chocolate Covered Easter Peeps"), and wanted to keep the Easter recipes rolling! This is one I’ve been making for years and is a favorite of kids and adults alike! The cake recipe itself doesn’t matter (I do my aunt’s top secret carrot cake recipe, but you can do whatever you like!) but the cream cheese frosting and toppings are what make these little nests special!
 
-[chocolate dipped Peeps](/blog/chocolate-covered-easter-peeps/ "Chocolate Covered Easter Peeps")
-
-, and wanted to keep the Easter recipes rolling! This is one I’ve been making for years and is a favorite of kids and adults alike! The cake recipe itself doesn’t matter (I do my aunt’s top secret carrot cake recipe, but you can do whatever you like!) but the cream cheese frosting and toppings are what make these little nests special!
-
-As I said, the cake can be whatever you want it to be. That said, I’m not including a recipe or ingredients list for cake. I’ll continue on as if you have already baked (and cooled!) plain cupcakes ready to frost and decorate! First, I’ll share how to make my
-
-_a-m-a-z-i-n-g_
-
-cream cheese frosting, and then on to the nest itself!
+As I said, the cake can be whatever you want it to be. That said, I’m not including a recipe or ingredients list for cake. I’ll continue on as if you have already baked (and cooled!) plain cupcakes ready to frost and decorate! First, I’ll share how to make my _a-m-a-z-i-n-g_ cream cheese frosting, and then on to the nest itself!
 
 ## Frosting Ingredients:
 
-- 1 stick (1/2 cup) of
+- 1 stick (1/2 cup) of **softened** butter
 
-  **softened**
-
-  butter
-
-- 1 package (8 oz.) of
-
-  **softened**
-
-  cream cheese
+- 1 package (8 oz.) of **softened** cream cheese
 
 - Up to 1 box (16 oz.) confectioner’s sugar
 
@@ -75,11 +59,7 @@ cream cheese frosting, and then on to the nest itself!
 
 - Beat butter and cream cheese together in your stand mixer or with a hand mixer until it’s nice and smooth.
 
-- Add confectioner’s sugar
-
-  **ONE CUP**
-
-  at a time and mix. You can use up to the entire box for this recipe, depending on how sweet you want it AND on the texture/thickness you want it. Always add just a bit at a time, mix, and test. Stop when YOU think it’s good. No need to add all the sugar just because you can!
+- Add confectioner’s sugar **ONE CUP** at a time and mix. You can use up to the entire box for this recipe, depending on how sweet you want it AND on the texture/thickness you want it. Always add just a bit at a time, mix, and test. Stop when YOU think it’s good. No need to add all the sugar just because you can!
 
 - Mix in vanilla.
 

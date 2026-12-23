@@ -25,10 +25,6 @@ I feel like we all may need a little motivation this Monday! Some people have al
 
 > “It’s Monday, don’t forget to be awesome!”
 
-I thought the photo of the grass and sky was a pretty good fit for this quote. I took it at
-
-[Longwood Gardens](/blog/wordless-for-wednesday-bliss/)
-
-(seriously, a photo post of my trip IS coming soon, I swear!) and I didn’t use a single filter. It was really just that gorgeous there! Can’t wait for you to see the rest!
+I thought the photo of the grass and sky was a pretty good fit for this quote. I took it at [Longwood Gardens](/blog/wordless-for-wednesday-bliss/) (seriously, a photo post of my trip IS coming soon, I swear!) and I didn’t use a single filter. It was really just that gorgeous there! Can’t wait for you to see the rest!
 
 What are you up to this Monday?

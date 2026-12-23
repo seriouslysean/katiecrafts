@@ -29,11 +29,7 @@ tags:
     name: "tutorial"
 ---
 
-I told you in my
-
-**[Crab nail art](/blog/crab-nail-art/)**
-
-post last week that I’d be continuing on with the Sea Theme until Summer was over, and here is the next installment! These are by far my favorite nails to date, and I’ll be doing them again in the future. I probably won’t even wait until the Summer! They were fun to paint and came out adorably!
+I told you in my **[Crab nail art](/blog/crab-nail-art/)** post last week that I’d be continuing on with the Sea Theme until Summer was over, and here is the next installment! These are by far my favorite nails to date, and I’ll be doing them again in the future. I probably won’t even wait until the Summer! They were fun to paint and came out adorably!
 
 These nails look involved, but I promise you they were not. It was a regular coat of polish, then I used a nail art brush to simply paint the sea creature on. That’s it! So cute!
 
@@ -79,11 +75,7 @@ The below horrifying picture is all the fingers quickly photoshopped next to eac
 
 ![Octopus Nail Art Tutorial by](./img-3189.jpg)
 
-- Seal in look with clear top coat after everything is
-
-  _100% dry._
-
-  Add gems to octopus head for a 3D look, or draw on little eyes with black polish and the dotting tool.
+- Seal in look with clear top coat after everything is _100% dry._ Add gems to octopus head for a 3D look, or draw on little eyes with black polish and the dotting tool.
 
 ![Octopus Nail Art Tutorial by](./img-3198.jpg)
 

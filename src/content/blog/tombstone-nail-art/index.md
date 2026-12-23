@@ -31,11 +31,7 @@ tags:
     name: "tutorial"
 ---
 
-Halloween is in just two weeks! That means I have at least one more chance (maybe two!) to try out some
-
-[Halloween nail art](/blog/boo-tiful-halloween-nails/)
-
-designs to go with my costume. This week I’m rocking some tombstone nail art that was SUPER easy to do, since I used a Sharpie!
+Halloween is in just two weeks! That means I have at least one more chance (maybe two!) to try out some [Halloween nail art](/blog/boo-tiful-halloween-nails/) designs to go with my costume. This week I’m rocking some tombstone nail art that was SUPER easy to do, since I used a Sharpie!
 
 If I’d had gray nail polish, I would have used that for the graves, but silver would have to do this time! They still came out really cute, don’t you think!?
 
@@ -51,11 +47,7 @@ If I’d had gray nail polish, I would have used that for the graves, but silver
 
 - [Black crackle nail polish](http://amzn.to/1Ljbdmz)
 
-- Black extra fine tipped marker (
-
-  [I used this Sharpie](http://amzn.to/1RQzcfb)
-
-  )
+- Black extra fine tipped marker ([I used this Sharpie](http://amzn.to/1RQzcfb))
 
 - Matte top coat
 
@@ -63,11 +55,7 @@ If I’d had gray nail polish, I would have used that for the graves, but silver
 
 - Starting with clean, dry nails, paint a layer of clear base coat on each fingernail. Let dry.
 
-* Paint one layer of white polish on each nail and let dry.
-
-  _If you are using a silver or gray polish on the translucent side, using white will make the silver/gray more opaque later. If you are using gray that is already quite opaque, you can skip painting the tombstone nails white and only paint the nails you will be using crackle polish on. If the latter is the case, do one coat of your gray right now so it can dry too! Got it?! Good!_
-
-  Let dry completely.
+* Paint one layer of white polish on each nail and let dry. _If you are using a silver or gray polish on the translucent side, using white will make the silver/gray more opaque later. If you are using gray that is already quite opaque, you can skip painting the tombstone nails white and only paint the nails you will be using crackle polish on. If the latter is the case, do one coat of your gray right now so it can dry too! Got it?! Good!_ Let dry completely.
 
 - Paint a second layer of white polish on each nail. Choose which nails you want to be your crackle nails right now, because you need to do the next step before the white on those dry!
 
@@ -75,9 +63,7 @@ If I’d had gray nail polish, I would have used that for the graves, but silver
 
 ![Tombstone Nail Art Tutorial for Halloween](./tombstone-nail-art-4.jpg)
 
-- Once all your other nails are dry, you can paint one to two layers of the silver or gray on top of the white. Let dry
-
-  _completely._
+- Once all your other nails are dry, you can paint one to two layers of the silver or gray on top of the white. Let dry _completely._
 
 ![Tombstone Nail Art Tutorial for Halloween](./tombstone-nail-art-5.jpg)
 

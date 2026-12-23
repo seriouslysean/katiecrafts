@@ -31,9 +31,7 @@ tags:
 
 I may not be a giant sports fan- football is something I watch once a year, during Super Bowl, for the commercials- but I can certainly appreciate the energy surrounding it! Football fans are passionate about their teams, and live on the edges of their seats, whilst shouting (a lot), during each and every game. They’re also always decked out in their team’s colors and logos- which is definitely something I can get behind! I’ve seen tons of amazing football themed products on Etsy before, so I thought I’d go through them and put them all in one place for you!
 
-Each of these Etsy artisans have created awesome football or team themed items that you will love! Click each of their links below to check them out and give them some love! Check out the
-
-[**_full treasury right here!_**](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNDIwMTc2NQ/its-football-season "Football Season! Treasury by Katie Crafts on Etsy")
+Each of these Etsy artisans have created awesome football or team themed items that you will love! Click each of their links below to check them out and give them some love! Check out the [**_full treasury right here!_**](https://www.etsy.com/treasury/MTAzNjM3NjF8MjcyNDIwMTc2NQ/its-football-season "Football Season! Treasury by Katie Crafts on Etsy")
 
 1. [Functional Sculpture](https://www.etsy.com/listing/96756450/new-york-giants-3d-wall-art-metal-emblem?ref=sr_gallery_33\&ga_search_query=football+giants\&ga_page=2\&ga_search_type=all\&ga_view_type=gallery "Functional Sculpture on Etsy")
 2. [Kountry Kreations](https://www.etsy.com/listing/78679544/crochet-baby-football-hat-newborn?ref=sr_gallery_2\&ga_search_query=football+hat\&ga_ref=auto1\&ga_search_type=all\&ga_view_type=gallery "Kountry Kreations on Etsy")

@@ -29,17 +29,11 @@ tags:
     name: "shopping"
 ---
 
-Yay! Our Etsy Features posts are finally back with a new permanent day: Thursdays! We pick back up tradition with a fabulous Etsysian named Lia and her shop called
-
-[Me and Mama Creations](https://www.etsy.com/shop/MeandMamaCreations "Me and Mama Creations")
-
-. Check out Lia’s interview below and find out how you can enter to win one of her awesome items!
+Yay! Our Etsy Features posts are finally back with a new permanent day: Thursdays! We pick back up tradition with a fabulous Etsysian named Lia and her shop called [Me and Mama Creations](https://www.etsy.com/shop/MeandMamaCreations "Me and Mama Creations"). Check out Lia’s interview below and find out how you can enter to win one of her awesome items!
 
 ## Tell us a little about yourself…
 
-_As the shop name suggests “me and mama creations” all the jewelry and accessories you will find in our shop are handmade by me and my mother. My mother specifies in crochet projects, while I prefer the bead work. The idea of making jewelry started in 2008 when I took beading lessons. When I show my mothers a few techniques we both agreed that we liked that hobby that it finally ended in making so much of them that we started to sell to our colleagues and friends, until I found “_
-
-_[etsy.com](http://etsy.com/).“_
+_As the shop name suggests “me and mama creations” all the jewelry and accessories you will find in our shop are handmade by me and my mother. My mother specifies in crochet projects, while I prefer the bead work. The idea of making jewelry started in 2008 when I took beading lessons. When I show my mothers a few techniques we both agreed that we liked that hobby that it finally ended in making so much of them that we started to sell to our colleagues and friends, until I found “[etsy.com](http://etsy.com/).“_
 
 ## What do you love about your craft?
 
@@ -49,17 +43,13 @@ _Ever since I decided to make jewellery and accessories I had the opportunity to
 
 ## What item was your favorite to make so far?
 
-_A colourful, playful long necklace with crochet miniature tops (_
-
-_[pictured below](https://www.etsy.com/listing/157629406/handmade-crochet-jewelry-colorful-long?ref=shop_home_feat_4 "Crochet Long Necklace from Me and Mama Creations on Etsy"))_
+_A colourful, playful long necklace with crochet miniature tops ([pictured below](https://www.etsy.com/listing/157629406/handmade-crochet-jewelry-colorful-long?ref=shop_home_feat_4 "Crochet Long Necklace from Me and Mama Creations on Etsy"))_
 
 ![Featured Etsy Shop: Me and Mama Creations](./il-570xn-628613028-fbby.jpg)
 
 ## Where do you find your creative inspiration?
 
-_Inspiration has no limits. Sometimes I get inspired from the nature, a painting but most of the times from the materials I have in my cupboard_
-
-_._
+_Inspiration has no limits. Sometimes I get inspired from the nature, a painting but most of the times from the materials I have in my cupboard._
 
 ![Featured Etsy Shop: Me and Mama Creations](./il-570xn-420066264-22pq.jpg)
 
@@ -75,23 +65,9 @@ _Have faith at their work and patience, because it needs a lot of time and hard 
 
 Be sure to check out Me and Mama Creations on their social media accounts!
 
-[Etsy](https://www.etsy.com/shop/MeandMamaCreations "Me and Mama Creations on Etsy")
+[Etsy](https://www.etsy.com/shop/MeandMamaCreations "Me and Mama Creations on Etsy") **♥ [Pinterest](http://www.pinterest.com/eoikonom/ "Me and Mama Creations on Pinterest")** ♥ **[Facebook](https://www.facebook.com/meandmamacreations "Facebook Me and Mama Creations")**
 
-**♥[Pinterest](http://www.pinterest.com/eoikonom/ "Me and Mama Creations on Pinterest")**♥**[Facebook](https://www.facebook.com/meandmamacreations "Facebook Me and Mama Creations")**
-
-Ready to win one of
-
-_Me and Mama’s Creations_
-
-? You can enter to win this beautiful hot pink bow ring with lace! This giveaway is open for anyone
-
-_18 and older, worldwide_
-
-! It will run until
-
-_11:59PM ET on November 16th_
-
-! Please read contest rules for all details. Good luck!
+Ready to win one of _Me and Mama’s Creations_? You can enter to win this beautiful hot pink bow ring with lace! This giveaway is open for anyone _18 and older, worldwide_! It will run until _11:59PM ET on November 16th_! Please read contest rules for all details. Good luck!
 
 [a Rafflecopter giveaway](http://www.rafflecopter.com/rafl/display/64ecfabc22/)
 

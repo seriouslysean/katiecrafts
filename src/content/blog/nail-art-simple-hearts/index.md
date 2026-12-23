@@ -30,8 +30,6 @@ tags:
 
 Project: Simple Hearts Nail Art Design
 
-**\&#xA;**
-
 There are an abundance of nail art designs depicting Valentine’s Day, love, romance and more. I decided to keep it simple this week with just a single little heart on each nail. These nails were very easy and quick to do if you want something to celebrate the holiday but don’t have a lot of time to devote to a fancy design!
 
 Materials:
@@ -52,11 +50,7 @@ Instructions:
 
 ![sally hansen double duty](./img-0610.jpg "Nail Art: Simple Heart Nail Design by Katie Crafts; ")
 
-Clean up your nails and cuticles with your clippers and nail file. Wash and dry hands so they are ready to go! Start with a coat of top coat. I love
-
-[**Sally Hansen’s Double Duty**](http://amzn.to/1fzqv5d "Sally Hansen Double Duty")
-
-! It doesn’t say fast drying but it totally is. It’s also not super thick and gross like lots of other top coats are.
+Clean up your nails and cuticles with your clippers and nail file. Wash and dry hands so they are ready to go! Start with a coat of top coat. I love [**Sally Hansen’s Double Duty**](http://amzn.to/1fzqv5d "Sally Hansen Double Duty")! It doesn’t say fast drying but it totally is. It’s also not super thick and gross like lots of other top coats are.
 
 ![red](./img-0529.jpg "Nail Art: Simple Heart Nail Design by Katie Crafts; ")
 
@@ -64,19 +58,7 @@ Next, paint a coat of red polish on each of your ring fingers. I used to leave t
 
 ![shiny](./img-0535.jpg "Nail Art: Simple Heart Nail Design by Katie Crafts; ")
 
-Now paint the other nails with your lilac or pink polish. I picked
-
-[**Rapid Red**](http://amzn.to/1eYHPiF "Sally Hansen Rapid Red")
-
-and
-
-[**Lively Lilac**](http://amzn.to/1g78UlK "Sally Hansen Lively Lilac")**Insta-Dri**
-
-by
-
-**Sally Hansen**
-
-. They give nice opaque coats right off the bat, so if you’re in a rush you can pull off just one coat. Let dry completely. Don’t worry about any polish you get on your skin- you can clean that at the end!
+Now paint the other nails with your lilac or pink polish. I picked [**Rapid Red**](http://amzn.to/1eYHPiF "Sally Hansen Rapid Red") and [**Lively Lilac**](http://amzn.to/1g78UlK "Sally Hansen Lively Lilac") **Insta-Dri** by **Sally Hansen**. They give nice opaque coats right off the bat, so if you’re in a rush you can pull off just one coat. Let dry completely. Don’t worry about any polish you get on your skin- you can clean that at the end!
 
 ![skin](./img-0534.jpg "Nail Art: Simple Heart Nail Design by Katie Crafts; ")
 
@@ -88,11 +70,7 @@ Now for the hearts! I went with red hearts on the lilac nails and a black one on
 
 Pre-cleaning-polish-off-skin shot
 
-When your nails are totally and completely
-
-**110% dry**
-
-, wash them with soap and water. Gently scrape any rogue nail polish off your skin. This is a better solution for cleaning your nails than to try to target the nail polish bits with a q-tip and nail polish remover- this way there isn’t a chance of you accidentally messing up your perfectly finished nails.
+When your nails are totally and completely **110% dry**, wash them with soap and water. Gently scrape any rogue nail polish off your skin. This is a better solution for cleaning your nails than to try to target the nail polish bits with a q-tip and nail polish remover- this way there isn’t a chance of you accidentally messing up your perfectly finished nails.
 
 That’s it- all done!
 

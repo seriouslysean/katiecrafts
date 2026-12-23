@@ -25,21 +25,13 @@ tags:
     name: "shopping"
 ---
 
-Hello all! I am Natalia from
-
-[Natalia’s Jewellery](https://www.etsy.com/ca/shop/nataliasjewellery)
-
-and this is my guest post at Katie Crafts.
+Hello all! I am Natalia from [Natalia’s Jewellery](https://www.etsy.com/ca/shop/nataliasjewellery) and this is my guest post at Katie Crafts.
 
 I always struggled to come up with gift ideas for men. This year, I decided to do research and find a few great ideas.
 
 I went on Etsy and indeed have found some fantastic ideas! Why could I not think of them myself? 🙂 I hope this may help anybody else. Check all the shops below!
 
-Visit this
-
-[treasury on Etsy](https://www.etsy.com/treasury/NTE4MDE4MHwyNzIzNjk3OTk5/fathers-day-gift-ideas "Father's Day Gift Ideas on Etsy")
-
-to comment and fave your favorite items! Let me know in the comments what you like the best!
+Visit this [treasury on Etsy](https://www.etsy.com/treasury/NTE4MDE4MHwyNzIzNjk3OTk5/fathers-day-gift-ideas "Father's Day Gift Ideas on Etsy") to comment and fave your favorite items! Let me know in the comments what you like the best!
 
 Have a great day!
 

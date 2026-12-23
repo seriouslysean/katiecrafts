@@ -21,38 +21,26 @@ tags:
     name: "what are you doing?"
 ---
 
-It’s the last What Are You Doing? blog hop of September! I’ve had fun participating as a co-host this month and maybe I’ll give it another go in the future, too! Special thanks to Sara from
-
-[Content in the Meantime](http://contentemeant.blogspot.com/)
-
-for hosting! For now, check out the last featured post for the month and add your links to the bottom of the page to be featured for the first linky in October!
+It’s the last What Are You Doing? blog hop of September! I’ve had fun participating as a co-host this month and maybe I’ll give it another go in the future, too! Special thanks to Sara from [Content in the Meantime](http://contentemeant.blogspot.com/) for hosting! For now, check out the last featured post for the month and add your links to the bottom of the page to be featured for the first linky in October!
 
 ### Welcome to this week’s blog hop!
-
-****
 
 **This blog hop runs from Monday 12:00 PM through Friday 11:59 PM EST.**
 
 ### Your hosts:
 
-Sara from
+Sara from [Content in the Meantime](http://contentemeant.blogspot.com/)
 
-[Content in the Meantime](http://contentemeant.blogspot.com/)
-
-Kassandra from
-
-[Coffee and Their Kisses](http://coffeeandtheirkisses.com/)
+Kassandra from [Coffee and Their Kisses](http://coffeeandtheirkisses.com/)
 
 ### [Meet your co-hosts for the Month of September:](http://coffeeandtheirkisses.com/)
 
 [\
-Katie from](http://coffeeandtheirkisses.com/)[Katie Crafts](/)\
-[Pinterest](https://www.pinterest.com/imkatiecrafts/)[Twitter](https://twitter.com/imkatiecrafts)[G+](https://plus.google.com/+Katiecrafts215/posts)[Instagram](https://instagram.com/imkatiecrafts/)[Bloglovin](https://www.bloglovin.com/blogs/katie-crafts-crafting-sewing-recipes-more-11771265)[Facebook](https://www.facebook.com/imkatiecrafts)!
+Katie from](http://coffeeandtheirkisses.com/) [Katie Crafts](/)\
+[Pinterest](https://www.pinterest.com/imkatiecrafts/) [Twitter](https://twitter.com/imkatiecrafts) [G+](https://plus.google.com/+Katiecrafts215/posts) [Instagram](https://instagram.com/imkatiecrafts/) [Bloglovin](https://www.bloglovin.com/blogs/katie-crafts-crafting-sewing-recipes-more-11771265) [Facebook](https://www.facebook.com/imkatiecrafts)!
 
-Joan from
-
-[Starting Over…Again](http://www.jrrmblog.com/)\
-[Pinterest](https://www.pinterest.com/jmerrell81/)[Twitter](https://twitter.com/jrrmblog)[G+](https://plus.google.com/+JoanMerrell/posts)[Instagram](https://instagram.com/jmerrell81)[Bloglovin](https://www.bloglovin.com/blogs/starting-over-again-13770881)[Facebook](https://www.facebook.com/jrrmblog)
+Joan from [Starting Over…Again](http://www.jrrmblog.com/)\
+[Pinterest](https://www.pinterest.com/jmerrell81/)[Twitter](https://twitter.com/jrrmblog) [G+](https://plus.google.com/+JoanMerrell/posts) [Instagram](https://instagram.com/jmerrell81) [Bloglovin](https://www.bloglovin.com/blogs/starting-over-again-13770881) [Facebook](https://www.facebook.com/jrrmblog)
 
 ### Featured posts of the week:
 
@@ -60,11 +48,7 @@ Posted below is the featured blog post of the week. I love to find unique blogs 
 
 [![Cheesy Chili Dip Makes an Easy Meal by Crafty Journal](./cheesy-chili-dip-05wb.jpg)](http://craftyjournal.com/cheesy-chili-dip-gluten-free/)
 
-This
-
-[Cheesy Chili Dip recipe from CraftyJournal](http://craftyjournal.com/cheesy-chili-dip-gluten-free/)
-
-looks great to make for a any sports watch party, and it’s gluten free! Thanks for sharing, Noreen!
+This [Cheesy Chili Dip recipe from CraftyJournal](http://craftyjournal.com/cheesy-chili-dip-gluten-free/) looks great to make for a any sports watch party, and it’s gluten free! Thanks for sharing, Noreen!
 
 **Congratulations to the featured blogs!**
 
@@ -78,47 +62,29 @@ Don’t forget to check out the other blogs from last week!
 
 ### What have I been doing?
 
-Sara’s Post:
+Sara’s Post: [Content in the Meantime – Lorenzo’s New Home](http://contentemeant.blogspot.com/2015/09/lorenzos-new-home.html)
 
-[Content in the Meantime – Lorenzo’s New Home](http://contentemeant.blogspot.com/2015/09/lorenzos-new-home.html)
+Joan’s Post: [Starting Over Again – Crock Pot Chicken Recipes](http://www.jrrmblog.com/recipe-2/crock-pot-chicken-recipes/)
 
-Joan’s Post:
-
-[Starting Over Again – Crock Pot Chicken Recipes](http://www.jrrmblog.com/recipe-2/crock-pot-chicken-recipes/)
-
-Katie’s Post:
-
-[Katie Crafts – Motivation Monday: Let’s Do This!](/blog/motivation-monday-lets-do-this/)
+Katie’s Post: [Katie Crafts – Motivation Monday: Let’s Do This!](/blog/motivation-monday-lets-do-this/)
 
 [a Rafflecopter giveaway](http://www.rafflecopter.com/rafl/display/9948790e10/)
 
 ### Now it’s your turn! What have you been doing this week?
 
-- - - - **Please post the link to a specific blog entry, not just the blog.**
+- - - - **Please post the link to a specific blog entry, not just the blog.** I look at every link posted,and I comment in every entry. If you don’t post a specific entry I can’t comment!
 
-        I look at every link posted,and I comment in every entry. If you don’t post a specific entry I can’t comment!
-
-* * * **Adding your email address will add you to my blog hop email list.**
-
-      I will only send you an email once a week informing you of the blog hop. If you don’t want to be emailed, just
-
-      [let me know](mailto:silverluna316@gmail.com)
-
-      .
+* * * **Adding your email address will add you to my blog hop email list.** I will only send you an email once a week informing you of the blog hop. If you don’t want to be emailed, just [let me know](mailto:silverluna316@gmail.com).
 
 - - - **If your blog is featured on this blog hop, I will be using the picture you posted on the linky.**
 
-* * * **All blog posts will also be pinned on my[What Are You Doing? Pinterest board](http://pinterest.com/saracraft/what-are-you-doing-blog-hop-entries/), so others can see the awesome things you are doing!**
+* * * **All blog posts will also be pinned on my [What Are You Doing? Pinterest board](http://pinterest.com/saracraft/what-are-you-doing-blog-hop-entries/), so others can see the awesome things you are doing!**
 
 - - - **Family friendly posts, please!**
 
-* * * **\*NEW\* I also added a LIKE feature to the list, so make sure you check out the other blogs and like your favorite!**
+* * * **\*NEW\* I also added a LIKE feature to the list, so make sure you check out the other blogs and like your favorite!** Help me choose the featured blogs for the week! You only get one choice for a favorite though, but if you have other favorites, let me know in the comments!
 
-      Help me choose the featured blogs for the week! You only get one choice for a favorite though, but if you have other favorites, let me know in the comments!
-
-[Follow Sara @ Content in the Meantime’s board What Are You Doing? Blog Hop Entries on Pinterest.](http://www.pinterest.com/saracraft/what-are-you-doing-blog-hop-entries/)
-
-**Grab a Button!**![Content in the Meantime](./wayd.png)
+[Follow Sara @ Content in the Meantime’s board What Are You Doing? Blog Hop Entries on Pinterest.](http://www.pinterest.com/saracraft/what-are-you-doing-blog-hop-entries/) **Grab a Button!**![Content in the Meantime](./wayd.png)
 
 <http://contentemeant.blogspot.com/search/label/WAYD%3F%20Wednesdays”>
 

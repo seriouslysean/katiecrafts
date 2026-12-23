@@ -41,11 +41,7 @@ tags:
 
 Project: How To Make Baby Headbands
 
-Last week, you learned how to make those adorable
-
-_**[5 minute tulle pom pom flowers](/blog/5-minute-tulle-pom-pom-flowers/ "5 Minute Tulle Pom Pom Flowers")**_
-
-… and now you know why! It is so that you can make your very own super sweet baby headbands! (But let’s be honest, you can make one for yourself, too, if you really want!) My bestie from home is due to have her second child, this time a little girl, in about three weeks. Obviously, she needed some newborn headbands to rock in the nursery. I felt I had to step in and help!
+Last week, you learned how to make those adorable _**[5 minute tulle pom pom flowers](/blog/5-minute-tulle-pom-pom-flowers/ "5 Minute Tulle Pom Pom Flowers")**_… and now you know why! It is so that you can make your very own super sweet baby headbands! (But let’s be honest, you can make one for yourself, too, if you really want!) My bestie from home is due to have her second child, this time a little girl, in about three weeks. Obviously, she needed some newborn headbands to rock in the nursery. I felt I had to step in and help!
 
 I started out with the idea of making two different headbands in different sizes, and ended up making three just so I could use more of the cute flowers I had made. Newborn head sizes range from 11 inches to 14 inches, so I made three different sizes- 11″, 12″ and 13″. I figure, one of them is bound to fit, plus it’s soft elastic that will stretch! That means that even the 13″ one I made should fit on the baby girl for awhile.
 
@@ -67,15 +63,7 @@ I started out with the idea of making two different headbands in different sizes
 
 ### Instructions:
 
-- First, you must make your flowers! Make
-
-  [**tulle pom pom flowers**](/blog/5-minute-tulle-pom-pom-flowers/ "5 Minute Tulle Pom Pom Flowers")
-
-  ,
-
-  **[ribbon rosettes](/blog/diy-shabby-chic-rosettes/ "DIY Shabby Chic Rosettes")**
-
-  , and/or little lace bows and adorn them with buttons, beads and whatever else you can dream up! Use your glue gun to make certain said buttons and beads are well secured.
+- First, you must make your flowers! Make [**tulle pom pom flowers**](/blog/5-minute-tulle-pom-pom-flowers/ "5 Minute Tulle Pom Pom Flowers"), **[ribbon rosettes](/blog/diy-shabby-chic-rosettes/ "DIY Shabby Chic Rosettes")**, and/or little lace bows and adorn them with buttons, beads and whatever else you can dream up! Use your glue gun to make certain said buttons and beads are well secured.
 
 * Once all your flowers are made, set them aside and determine the size you want your headbands.
 
@@ -137,10 +125,6 @@ I love the little shiny beads and button I adorned to the middles of these pom p
 
 Satin and lace may be the winners!
 
-Enjoy your new baby headbands, and stay tuned for later this week/early next week when I share what other DIY I made to go with the gift of headbands! If you try out this tutorial, be sure to share photos with me on
-
-[**Facebook**](https://www.facebook.com/imkatiecrafts "Katie Crafts Blog on Facebook")
-
-! I’d love to see them and repost them to my friends!
+Enjoy your new baby headbands, and stay tuned for later this week/early next week when I share what other DIY I made to go with the gift of headbands! If you try out this tutorial, be sure to share photos with me on [**Facebook**](https://www.facebook.com/imkatiecrafts "Katie Crafts Blog on Facebook")! I’d love to see them and repost them to my friends!
 
 Which headband is your favorite?
