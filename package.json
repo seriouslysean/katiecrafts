@@ -55,7 +55,7 @@
     "remark-gfm": "^4.0.1",
     "remark-stringify": "^11.0.0",
     "tsx": "^4.23.16",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "unist-util-visit": "^5.2.0",
     "yargs": "^18.2.1"
   }
