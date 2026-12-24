@@ -20,7 +20,6 @@ export default defineConfig({
         '~layouts': '/src/layouts',
         '~utils': '/src/utils',
         '~styles': '/src/styles',
-        '~data': '/data',
         '~tools': '/tools',
       },
     },
