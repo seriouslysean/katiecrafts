@@ -1,13 +1,16 @@
 ---
 import Search from '~components/Search.astro';
+
+// On the home page the logo is the main heading. Every other page has a title of its own.
+const Logo = Astro.url.pathname === '/' ? 'h1' : 'div';
 ---
 
 <header class="header">
-    <div class="header__logo">
+    <Logo class="header__logo">
         <a href="/" title="Go to Katie Crafts' homepage">
             <img
                 src="/katie-crafts-logo.svg"
-                alt="Katie Crafts logo"
+                alt="Katie Crafts"
                 height="247"
                 width="600"
                 loading="eager"
@@ -15,7 +18,7 @@ import Search from '~components/Search.astro';
                 decoding="async"
             >
         </a>
-    </div>
+    </Logo>
     <Search />
 </header>
 
@@ -26,7 +29,7 @@ import Search from '~components/Search.astro';
   }
 
   .header__logo {
-    margin-inline: auto;
+    margin: 0 auto;
     text-align: center;
     width: min(37.5rem, 100%);
   }
