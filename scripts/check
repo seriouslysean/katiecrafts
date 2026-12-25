@@ -1,6 +1,16 @@
 #!/bin/sh
 # Runs what CI runs; prints one line per step and exits nonzero if any step failed.
 status=0
+# The packages package-lock.json names, as CI installs them: a new worktree has none, and after a merge the old ones can be here.
+if ! [ node_modules/.package-lock.json -nt package-lock.json ]; then
+  if out=$(npm ci 2>&1); then
+    echo "ok   packages"
+  else
+    echo "FAIL packages"
+    echo "$out"
+    exit 1
+  fi
+fi
 if ! command -v lychee >/dev/null 2>&1; then
   echo "FAIL lychee: not on PATH (brew install lychee; CI pins v0.24.2)"
   exit 1
