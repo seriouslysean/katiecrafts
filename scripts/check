@@ -1,17 +1,26 @@
 #!/bin/sh
-# Runs what CI runs; prints one line per step and exits nonzero if any step failed.
+# Runs what CI runs; prints one line per step with its seconds and exits nonzero if any step failed.
+# After a failure no slow step starts. In CI all of them run.
+cd "$(dirname "$0")/.." || exit 1
 status=0
+step() {
+  name=$1 start=$(date +%s)
+  shift
+  out=$("$@" 2>&1)
+  code=$?
+  if [ "$code" -eq 0 ]; then result='ok  '; else result=FAIL status=1; fi
+  echo "$result $name ($(($(date +%s) - start)) s)"
+  [ "$code" -eq 0 ] || echo "$out"
+  return "$code"
+}
+# The packages package-lock.json names, as CI installs them: a new worktree has none, and after a merge the old ones can be here.
+[ node_modules/.package-lock.json -nt package-lock.json ] || step packages npm ci || exit 1
 if ! command -v lychee >/dev/null 2>&1; then
   echo "FAIL lychee: not on PATH (brew install lychee; CI pins v0.24.2)"
   exit 1
 fi
-for step in lint typecheck audit:content build audit:html audit:links; do
-  if out=$(npm run --silent "$step" 2>&1); then
-    echo "ok   $step"
-  else
-    echo "FAIL $step"
-    echo "$out"
-    status=1
-  fi
+for script in lint typecheck audit:content; do step "$script" npm run --silent "$script"; done
+for script in build audit:html audit:links; do
+  if [ "$status" -eq 0 ]; then step "$script" npm run --silent "$script"; else echo "NOT RUN $script"; fi
 done
-exit $status
+exit "$status"
